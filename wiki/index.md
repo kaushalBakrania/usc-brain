@@ -1,12 +1,12 @@
-Next IDs: D-076 R-153 Q-051 P-129
+Next IDs: D-077 R-158 Q-051 P-132
 
 # Index
 
 ## Core pages
 - [overview.md](overview.md): current state of the project, one line per module and the top open issues.
 - [calendar.md](calendar.md): every meeting by month, newest first.
-- [decisions.md](decisions.md): every decision, grouped by module (D-001 to D-075).
-- [open.md](open.md): open questions and promises both ways (Q-001 to Q-050, P-001 to P-128).
+- [decisions.md](decisions.md): every decision, grouped by module (D-001 to D-076).
+- [open.md](open.md): open questions and promises both ways (Q-001 to Q-050, P-001 to P-131).
 - [people.md](people.md): everyone who speaks, side, role, speaker-label aliases.
 - [glossary.md](glossary.md): USC terms, product terms, supplier names.
 - [log.md](log.md): append-only list of operations.
@@ -30,6 +30,7 @@ Next IDs: D-076 R-153 Q-051 P-129
 - [meetings/2026-10-12-test-quote-po-client-invoice-review.md](meetings/2026-10-12-test-quote-po-client-invoice-review.md): Test quote, PO and client invoice walkthrough
 - [meetings/2026-10-13-client-invoice-feedback-confirm-test.md](meetings/2026-10-13-client-invoice-feedback-confirm-test.md): Client invoice feedback and confirmed order test
 - [meetings/2026-10-16-quote-to-invoice-test-walkthrough.md](meetings/2026-10-16-quote-to-invoice-test-walkthrough.md): Quote to client invoice test walkthrough
+- [meetings/2026-10-19-partial-deliveries-and-demo-scheduling.md](meetings/2026-10-19-partial-deliveries-and-demo-scheduling.md): Partial delivery needs and demo timing
 
 ## Modules
 - [modules/vendor-bill.md](modules/vendor-bill.md): vendor invoice upload, allocation to inventory or vessel, links to client invoices.

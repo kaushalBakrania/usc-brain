@@ -63,6 +63,7 @@
 - Change match: prompt shown when replacing the AI's catalogue match on a quote line [src: 2026-10-16-quote-to-invoice-test-walkthrough L207-214]
 - Invoice reconciliation: action on a vendor PO used to attach a vendor invoice [src: 2026-10-16-quote-to-invoice-test-walkthrough L320]
 - Import vendor bill: option under confirmed order, invoice flow, that pulls a vendor bill into the client invoice, for traceability [src: 2026-10-16-quote-to-invoice-test-walkthrough L341-343, L353]
+- Delivery slip: the document sent with a delivery; for a partial delivery it lists only the items going out. [src: 2026-10-19-partial-deliveries-and-demo-scheduling L17]
 
 ## USC terms
 - Assorted yoghurt, assorted cookies: items ordered without flavour; the supplier mixes flavours. [src: 2026-08-03-vendor-invoice-price-list-demo L151-153, L158, L164]
@@ -107,6 +108,7 @@
 - Whole case: USC means the full vendor case, for example 12 x 500 ml [src: 2026-10-16-quote-to-invoice-test-walkthrough L134, L238]
 - Vessel colour tag: colour per vessel so warehouse staff find its goods [src: 2026-10-16-quote-to-invoice-test-walkthrough L535-539]
 - Provisions (food), cabin stores and bonded stores: the goods categories supplied to a vessel [src: 2026-10-16-quote-to-invoice-test-walkthrough L16-18]
+- Partial delivery: part of an order goes out first (for example vegetables and frozen items) and the rest the next day, while the invoice stays one document for the whole order. [src: 2026-10-19-partial-deliveries-and-demo-scheduling L17, L19]
 
 ## Suppliers
 - LJ Williams: supplies yoghurt (transcript also reads "LG" at L164). [src: 2026-08-03-vendor-invoice-price-list-demo L147, L153, L164]

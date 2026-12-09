@@ -13,6 +13,7 @@
 - Review, accounts and reports are the parts not ready yet; the rest is ready but untested on real USC data. [src: 2026-10-05-live-rfq-ifs-pricing-plan L115-119]
 - D-064 2026-10-12 Change requests beyond the list Kaushal noted today go in through the report-a-bug screen. [src: 2026-10-12-test-quote-po-client-invoice-review L589-590]
 - Vendor invoices must be uploaded first so the system learns each vendor's unit before POs come out in cases. [src: 2026-10-16-quote-to-invoice-test-walkthrough L267]
+- Tidal is not yet ready to show as of this call; Agility says it should be ready the next day. [src: 2026-10-19-partial-deliveries-and-demo-scheduling L10, L16]
 
 ## Requirements
 - R-019 Deborah wants a status column on her Google Sheet showing which issues are completed. (first raised 2026-08-20, last 2026-08-20, 1 meeting) [src: 2026-08-20-vendor-bill-units-per-case-review L598]
@@ -36,6 +37,8 @@
 - P-112 Take about one hour to list what he wants to see on each screen. (status in open.md)
 - P-114 Test with two or three items built from real vendor invoices, as JP asked. (status in open.md)
 - P-120 Finish the changes by Friday and tell Deborah on WhatsApp whether the full flow call is Friday or Monday. (status in open.md)
+- P-129 Give USC a proper tour of the system tomorrow. (status in open.md)
+- P-131 USC will be available to meet tomorrow for the system tour, although JP and Matthew are busy now. (status in open.md)
 
 ## History
 - 2026-10-12 D-064 agreed: Change requests beyond the list Kaushal noted today go in through the report-a-bug screen. [src: 2026-10-12-test-quote-po-client-invoice-review L589-590]

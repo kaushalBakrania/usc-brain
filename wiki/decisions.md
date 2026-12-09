@@ -100,6 +100,7 @@
 ## delivery-slip
 - D-069 2026-10-13 Packing list page breaks follow the invoice page breaks. [src: 2026-10-13-client-invoice-feedback-confirm-test L348, L355]
 - D-074 2026-10-16 The delivery slip will let staff choose per line to ship the exact amount, ship extra bottles, or break a case or not. It waits until the client invoice is finished. [src: 2026-10-16-quote-to-invoice-test-walkthrough L471-473]
+- D-076 2026-10-19 Agility will build delivery slips with partial deliveries in mind. [src: 2026-10-19-partial-deliveries-and-demo-scheduling L26]
 
 ## purchase-orders
 - D-072 2026-10-16 The system learns each vendor's billing unit from uploaded vendor invoices and makes POs in that unit. Lines are not all forced into cases up front. [src: 2026-10-16-quote-to-invoice-test-walkthrough L281]

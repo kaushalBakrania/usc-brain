@@ -142,6 +142,8 @@
 - P-126 2026-10-16 Agility to USC: Kaushal Bakrania: Add a way to know for sure which vendor invoice matches which vendor PO. OPEN [src: 2026-10-16-quote-to-invoice-test-walkthrough L337]
 - P-127 2026-10-16 Agility to USC: Preet Dave: Let the new UI link a vendor invoice to a quotation by dragging it. OPEN [src: 2026-10-16-quote-to-invoice-test-walkthrough L525]
 - P-128 2026-10-16 Agility to USC: Kaushal Bakrania: Finish the client invoice with cost from the vendor invoice price and TT shown next to USD, then build the delivery slip options. OPEN [src: 2026-10-16-quote-to-invoice-test-walkthrough L406, L452]
+- P-129 2026-10-19 Agility to USC: Kaushal Bakrania: Give USC a proper tour of the system tomorrow. Due 2026-10-20. OPEN [src: 2026-10-19-partial-deliveries-and-demo-scheduling L16]
+- P-130 2026-10-19 Agility to USC: Kaushal Bakrania: Build delivery slips and the invoice flow with partial deliveries in mind. OPEN [src: 2026-10-19-partial-deliveries-and-demo-scheduling L26]
 
 ## Promises: USC owes Agility
 - P-008 2026-08-03 USC to Agility: Deborah to use the vendor invoice module for two or three days and send any additions. OPEN [src: 2026-08-03-vendor-invoice-price-list-demo L174-175]
@@ -183,3 +185,4 @@
 - P-113 2026-10-12 USC to Agility: Deborah: After the dummy invoices arrive, upload them, assign them to ships, and check inventory and the client invoice. OPEN [src: 2026-10-12-test-quote-po-client-invoice-review L598-604]
 - P-114 2026-10-12 USC to Agility: Deborah: Test with two or three items built from real vendor invoices, as JP asked. OPEN [src: 2026-10-12-test-quote-po-client-invoice-review L658-663]
 - P-118 2026-10-13 USC to Agility: Deborah Abraham: Send sample delivery slips and packing lists. DONE 2026-10-16 [src: 2026-10-13-client-invoice-feedback-confirm-test L366; 2026-10-16-quote-to-invoice-test-walkthrough L36-39]
+- P-131 2026-10-19 USC to Agility: Deborah: USC will be available to meet tomorrow for the system tour, although JP and Matthew are busy now. Due 2026-10-20. OPEN [src: 2026-10-19-partial-deliveries-and-demo-scheduling L27]
