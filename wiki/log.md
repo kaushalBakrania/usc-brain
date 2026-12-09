@@ -35,3 +35,4 @@
 2026-12-09 ingest | 2026-11-27-inbox-invoice-packs-ifs-pricing
 2026-12-09 ingest | 2026-12-01-real-bill-test-pack-ocado-pricesmart
 2026-12-09 ingest | 2026-12-07-bill-scans-ifs-pricesmart-update
+2026-12-09 overview | rewritten for 34 meetings, 2671 citations checked against raw line counts
