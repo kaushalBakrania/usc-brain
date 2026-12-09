@@ -1,0 +1,1 @@
+Prepare for the next USC meeting. Topic, if any: $ARGUMENTS. Use wiki/overview.md, wiki/open.md and only the module pages the topic needs. List: open questions to ask, promises due or overdue (both ways), decisions that changed recently and need confirming. Under 30 lines, each with its ID and date. Save to wiki/prep/<today>.md only if I say so.

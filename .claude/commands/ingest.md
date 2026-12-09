@@ -1,0 +1,1 @@
+Ingest meetings into the USC Brain, following the Ingest section of CLAUDE.md. Source: $ARGUMENTS (a file or folder). If empty, take every file in inbox/. Oldest first, one meeting at a time, commit after each, then report.
