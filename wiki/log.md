@@ -18,3 +18,4 @@
 2026-12-09 ingest | 2026-10-05-live-rfq-ifs-pricing-plan
 2026-12-09 ingest | 2026-10-12-test-quote-po-client-invoice-review
 2026-12-09 ingest | 2026-10-13-client-invoice-feedback-confirm-test
+2026-12-09 ingest | 2026-10-16-quote-to-invoice-test-walkthrough

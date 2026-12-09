@@ -75,6 +75,9 @@
 - An item can be added to a quote with a unit, and a fetch price button gets the price. [src: 2026-10-12-test-quote-po-client-invoice-review L319]
 - The markup applies automatically on a quote, and a custom expense can be entered; Deborah set it at 175 in the test. [src: 2026-10-12-test-quote-po-client-invoice-review L324]
 - The email the system sends with a quote reads like a quote for a request, which confused Deborah when she tested as a client. [src: 2026-10-13-client-invoice-feedback-confirm-test L174]
+- A quotation with an unresolved line cannot be confirmed. JP saw this for the BBQ sauce line. [src: 2026-10-16-quote-to-invoice-test-walkthrough L76]
+- After replacing the line, the screen still said one of 18 lines needs confirmation. [src: 2026-10-16-quote-to-invoice-test-walkthrough L217]
+- Preet says the check shown when changing a match is there to stop replacements USC does not want. [src: 2026-10-16-quote-to-invoice-test-walkthrough L207]
 
 ## Requirements
 - R-008 The client sees description, unit of measure, quantity, unit price, extension and remarks. Staff also see source (which supplier's price) and last updated. (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L281-295]
@@ -134,6 +137,7 @@
 - Q-040 Deborah had not looked at whether the RFQ screen already shows a markup percentage over cost; Kaushal began to say it is in the RFQ (cut off). (status in open.md)
 - P-100 Compare Tidal's quote for the live RFQ with the live quote USC made and report which prices differ. (status in open.md)
 - P-102 Send Agility the information on JP's vessel quotations (what exactly is unclear). (status in open.md)
+- P-123 Check whether the change match prompt after replacing a line is a glitch. (status in open.md)
 
 ## History
 - 2026-10-05 D-058 agreed: The two Friday test quotes will be small, around 40 to 50 lines, not the 203 line quote. [src: 2026-10-05-live-rfq-ifs-pricing-plan L305-307] R-111 raised: When IFS fixed prices are entered against a quote line, show the markup percentage over USC cost price. R-112 raised: Highlight quote lines whose markup is under 20 percent so USC can review them. R-114 raised: Compare USC cost price against IFS fixed prices and let USC override any line where the markup is too low. Q-038 opened: If Deborah enters prices for the missing items, will they go on the review so USC can compare them? Q-040 opened: Deborah had not looked at whether the RFQ screen already shows a markup percentage over cost; Kaushal began t...

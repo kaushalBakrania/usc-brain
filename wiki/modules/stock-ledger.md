@@ -15,6 +15,7 @@
 - D-059 2026-10-05 Pantry and ship chandlery stock will be kept as two separate inventories. Deborah agreed. [src: 2026-10-05-live-rfq-ifs-pricing-plan L25-26]
 - Inventory today mixes vendor invoice stock with pantry items that arrive through the pantry API without invoices. [src: 2026-10-05-live-rfq-ifs-pricing-plan L147]
 - Inventory is zero after the data was cleared. [src: 2026-10-12-test-quote-po-client-invoice-review L600]
+- Extra units from a full case go to stock; JP expects 6 mustard in stock after the upload and Kaushal said yes. [src: 2026-10-16-quote-to-invoice-test-walkthrough L362-367]
 
 ## Requirements
 - R-004 Weight lines: cases differ in weight (9.5 to 10.1 kg), so allocate to a vessel by the actual weighed quantity; the balance stays for the next vessel (100 kg: 50.1 to one ship, 49.9 to the next). (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L72-83]
@@ -24,13 +25,17 @@
 - R-046 Vegetables are not kept in stock; they must be assigned to a ship. (first raised 2026-09-08, last 2026-09-08, 1 meeting) [src: 2026-09-08-master-catalog-vegetables-pack-conversions L154]
 - R-049 Stock must not show goods USC did not physically receive (7 on hand, not 8). (first raised 2026-09-14, last 2026-09-14, 1 meeting) [src: 2026-09-14-bug-review-bills-returns-pricing L200]
 - R-108 Pantry purchases must be kept separate from ship chandlery stock. (first raised 2026-10-05, last 2026-10-05, 1 meeting) [src: 2026-10-05-live-rfq-ifs-pricing-plan L150]
+- R-151 Allow moving goods from one vessel to another vessel and replacing them later. (first raised 2026-10-16, last 2026-10-16, 1 meeting) [src: 2026-10-16-quote-to-invoice-test-walkthrough L488]
 
 ## Open
 - None recorded yet.
 - P-038 Build the vegetable supplier rule: goods assigned straight to a ship, no inventory sync. (status in open.md)
 - P-041 Put vegetables through the system to see how the direct-to-ship flow works. (status in open.md)
+- Q-048 How should stock and POs handle goods taken from other vessels' stock to cover a late delivery: a transfer, or buying back? (status in open.md)
+- P-124 Look at how to handle goods borrowed between vessels and get back to Deborah. (status in open.md)
 
 ## History
+- 2026-10-16 R-151 raised: Allow moving goods from one vessel to another vessel and replacing them later. Q-048 opened: How should stock and POs handle goods taken from other vessels' stock to cover a late delivery: a transfer, o...
 - 2026-10-05 D-059 agreed: Pantry and ship chandlery stock will be kept as two separate inventories. Deborah agreed. [src: 2026-10-05-live-rfq-ifs-pricing-plan L25-26] R-108 raised: Pantry purchases must be kept separate from ship chandlery stock.
 - 2026-09-30 D-054 agreed: Once stock is in inventory the quantity is locked; to change it, make a vendor return. [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L478-481]
 - 2026-09-14 R-049 raised: Stock must not show goods USC did not physically receive (7 on hand, not 8).

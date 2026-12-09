@@ -53,6 +53,10 @@
 - For sugar, 100 pieces of 1 kg with a 25 kg case pack shows as 4 cases. [src: 2026-09-25-vendor-invoice-quotation-demo-review L142]
 - With a 2 kg pack, 100 pieces become 200 kg. [src: 2026-09-25-vendor-invoice-quotation-demo-review L169]
 - USC puts pack size in the invoice description so the crew can check goods, for example bags of 10 pounds. [src: 2026-10-13-client-invoice-feedback-confirm-test L314]
+- D-070 2026-10-16 Pieces, tins, cans, jars and bottles are treated as the same as pieces automatically, so a price set per can also works for an order in pieces. [src: 2026-10-16-quote-to-invoice-test-walkthrough L183-189]
+- D-071 2026-10-16 Case and box are not treated as equal automatically. The user sets one case equals one box on the item when needed. [src: 2026-10-16-quote-to-invoice-test-walkthrough L152-156]
+- The unit dropdown is long because vendors use different names for the same packaging and the AI keeps the vendor's word. [src: 2026-10-16-quote-to-invoice-test-walkthrough L112]
+- A box or case has no fixed size. [src: 2026-10-16-quote-to-invoice-test-walkthrough L131]
 
 ## Requirements
 - R-014 The system should calculate the per kg price itself when the line is entered in kg, instead of staff dividing by hand. (first raised 2026-08-20, last 2026-08-20, 1 meeting) [src: 2026-08-20-vendor-bill-units-per-case-review L183]
@@ -66,6 +70,8 @@
 - R-065 When an item is not bought in a case, the actual unit bought (for example roll) must be specified. (first raised 2026-09-17, last 2026-09-17, 1 meeting) [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L139]
 - R-066 Cups need no per kg or per pound price. The ounce size only identifies the cup size, because a 6 ounce request cannot be filled with a 12 ounce cup. (first raised 2026-09-17, last 2026-09-17, 1 meeting) [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L177-179]
 - R-119 When the requested quantity does not fit whole vendor packs, Deborah wants to be able to supply as close as possible with two pack sizes (for example 2 bags of 10 kg plus 2 packs of 2 kg) and wants to test this through POs. (first raised 2026-10-12, last 2026-10-12, 1 meeting) [src: 2026-10-12-test-quote-po-client-invoice-review L212-216]
+- R-146 Keep the unit list short and let case mean a whole case. (first raised 2026-10-16, last 2026-10-16, 1 meeting) [src: 2026-10-16-quote-to-invoice-test-walkthrough L115]
+- R-147 Let the master file say that one bottle equals one pack, one can equals one tin, one case equals one box, per item. (first raised 2026-10-16, last 2026-10-16, 1 meeting) [src: 2026-10-16-quote-to-invoice-test-walkthrough L170]
 
 ## Open
 - P-010 Look into converting the per case price to a per kg price automatically. (status in open.md)
@@ -85,6 +91,7 @@
 - Q-041 How should a 25 kg request be quoted and bought when the vendor sells 10 kg bags and the PO needs whole bags? (status in open.md)
 
 ## History
+- 2026-10-16 D-070 agreed: Pieces, tins, cans, jars and bottles are treated as the same as pieces automatically, so a price set per can also works... [src: 2026-10-16-quote-to-invoice-test-walkthrough L183-189] D-071 agreed: Case and box are not treated as equal automatically. The user sets one case equals one box on the item when needed. [src: 2026-10-16-quote-to-invoice-test-walkthrough L152-156] R-146 raised: Keep the unit list short and let case mean a whole case. R-147 raised: Let the master file say that one bottle equals one pack, one can equals one tin, one case equals one box, per...
 - 2026-10-12 R-119 raised: When the requested quantity does not fit whole vendor packs, Deborah wants to be able to supply as close as p... Q-041 opened: How should a 25 kg request be quoted and bought when the vendor sells 10 kg bags and the PO needs whole bags?
 - 2026-10-05 Q-039 opened: On Friday, check whether the vendor POs use the supplier's preferred units, and the same for client documents...
 - 2026-09-17 D-033 agreed: An item bought in rolls is entered with roll as the case unit and one roll as the pack unit, so one case equals one rol... [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L146-153] D-034 agreed: For cups, per kg, per pound and per ounce prices are shown but not used for pricing. [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L182-190] R-065 raised: When an item is not bought in a case, the actual unit bought (for example roll) must be specified. R-066 raised: Cups need no per kg or per pound price. The ounce size only identifies the cup size, because a 6 ounce reques... Q-026 opened: Whether a case of plain ripple cups is 20 packs of 25 is not confirmed. Deborah says she is not 100% sure, th...

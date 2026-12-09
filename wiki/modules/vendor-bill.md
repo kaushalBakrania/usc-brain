@@ -74,6 +74,11 @@
 - An existing price-change alert triggers only above 100 percent change today. [src: 2026-10-12-test-quote-po-client-invoice-review L126]
 - Vendor invoices must be uploaded; there is no way to enter a no-bill purchase as a vendor invoice. [src: 2026-10-12-test-quote-po-client-invoice-review L384]
 - Agility has no real vendor invoices for testing and uses dummy invoices. [src: 2026-10-12-test-quote-po-client-invoice-review L642]
+- Split by vessel is for dividing one vendor invoice into two vessels, not for assigning one vessel. [src: 2026-10-16-quote-to-invoice-test-walkthrough L306]
+- A vendor invoice can be attached from the vendor PO using an invoice reconciliation option. [src: 2026-10-16-quote-to-invoice-test-walkthrough L320]
+- Deborah asked how the right vendor invoice is picked on the PO. Kaushal said by the date. [src: 2026-10-16-quote-to-invoice-test-walkthrough L326-328]
+- Importing a vendor bill into the client invoice gives traceability if goods are recalled or sent back. [src: 2026-10-16-quote-to-invoice-test-walkthrough L358]
+- The current vendor invoice screen cannot link an invoice to a vessel or quotation. [src: 2026-10-16-quote-to-invoice-test-walkthrough L525]
 
 ## Requirements
 - R-003 USC wants vendor invoices linked to client invoice numbers (U0001 and up), shown both ways, so it can see where a purchase went. (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L65-70, L130-134]
@@ -81,7 +86,7 @@
 - R-015 A Westco vendor invoice should be left identical to the supplier's wording when uploaded; conversion to kg or packs happens later in inventory. (first raised 2026-08-20, last 2026-08-20, 1 meeting) [src: 2026-08-20-vendor-bill-units-per-case-review L252-259]
 - R-020 Deborah wants staff to be able to fix unit terms at invoice upload instead of the administrator editing the master file afterwards. (first raised 2026-08-31, last 2026-08-31, 1 meeting) [src: 2026-08-31-vendor-invoice-units-meat-boxes L20]
 - R-024 Deborah expected a warning to check an entry that was stored with the wrong unit, and got none. (first raised 2026-08-31, last 2026-08-31, 1 meeting) [src: 2026-08-31-vendor-invoice-units-meat-boxes L266]
-- R-028 Vendor invoice assignment should offer vessel name, not only client name. (first raised 2026-09-04, last 2026-09-04, 1 meeting) [src: 2026-09-04-case-counts-po-linking-shipserv L170]
+- R-028 Vendor invoice assignment should offer vessel name, not only client name. (first raised 2026-09-04, last 2026-10-16, 2 meetings) [src: 2026-09-04-case-counts-po-linking-shipserv L170; 2026-10-16-quote-to-invoice-test-walkthrough L517]
 - R-035 The validation pop-up must leave the item names readable so each message can be checked without closing it. (first raised 2026-09-04, last 2026-09-04, 1 meeting) [src: 2026-09-04-case-counts-po-linking-shipserv L308]
 - R-036 Show a note on the screen explaining the copy and paste keyboard shortcuts. (first raised 2026-09-04, last 2026-09-04, 1 meeting) [src: 2026-09-04-case-counts-po-linking-shipserv L324]
 - R-047 At vendor invoice upload, record how it is paid (charge account, check, debit, credit card, cash) so a charge account goes straight to charge. (first raised 2026-09-08, last 2026-09-08, 1 meeting) [src: 2026-09-08-master-catalog-vegetables-pack-conversions L184-192]
@@ -94,6 +99,7 @@
 - R-094 The line total (extension) should recalculate automatically when the reviewer changes the unit price, to cut mistakes. (first raised 2026-09-25, last 2026-09-25, 1 meeting) [src: 2026-09-25-vendor-invoice-quotation-demo-review L360]
 - R-109 Company purchases that are not for ships or pantry (truck parts, stationery, renovations) must be catered for in the system without going into ship stock. (first raised 2026-10-05, last 2026-10-05, 1 meeting) [src: 2026-10-05-live-rfq-ifs-pricing-plan L30-32]
 - R-117 When staff enter an invoice, the system should flag a price that moved sharply from the catalogue price, because staff do not check prices themselves. (first raised 2026-10-12, last 2026-10-12, 1 meeting) [src: 2026-10-12-test-quote-po-client-invoice-review L121]
+- R-149 Matching a vendor invoice to a vendor PO should use the invoice number, not only the date. (first raised 2026-10-16, last 2026-10-16, 1 meeting) [src: 2026-10-16-quote-to-invoice-test-walkthrough L332]
 
 ## Open
 - Q-001 OPEN Very long receipts. See [open.md](../open.md).
@@ -127,8 +133,11 @@
 - P-104 Set the price-change alert threshold to 25 percent. (status in open.md)
 - P-109 Send Deborah dummy vendor invoices for the five POs of today's test order on WhatsApp and upload them. (status in open.md)
 - P-113 After the dummy invoices arrive, upload them, assign them to ships, and check inventory and the client invoice. (status in open.md)
+- P-126 Add a way to know for sure which vendor invoice matches which vendor PO. (status in open.md)
+- P-127 Let the new UI link a vendor invoice to a quotation by dragging it. (status in open.md)
 
 ## History
+- 2026-10-16 R-149 raised: Matching a vendor invoice to a vendor PO should use the invoice number, not only the date.
 - 2026-10-12 D-061 agreed: The price-change alert threshold will be 25 percent instead of the current level above 100 percent. Kaushal also floate... [src: 2026-10-12-test-quote-po-client-invoice-review L176-177] D-063 agreed: For now a purchase with no vendor bill is entered by hand as a client invoice line, not as a vendor invoice. Custom or ... [src: 2026-10-12-test-quote-po-client-invoice-review L390-392, L397, L400] R-117 raised: When staff enter an invoice, the system should flag a price that moved sharply from the catalogue price, beca... Q-042 opened: How should purchases from small suppliers that give no bill be recorded? Deborah floated creating bills by ha... Q-043 opened: Should the price-change alert threshold differ by category, since some items such as meat change price often?
 - 2026-10-05 R-109 raised: Company purchases that are not for ships or pantry (truck parts, stationery, renovations) must be catered for... Q-037 opened: How will purchases that are not for the ship (office, vehicles, online grocery) be handled? Deborah did not k...
 - 2026-09-30 Q-036 opened: JP was unsure whether, once the real vendor invoice arrives from the supplier, it still has to be uploaded to...

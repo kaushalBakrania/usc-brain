@@ -1,6 +1,7 @@
 # Calendar
 
 ## 2026-10
+- 2026-10-16 | Quote to client invoice test walkthrough | test feedback | Transcript starts mid-call. Deborah asked for per-category invoices to be linked per vessel and for an order status per ship. JP then walked the test... | [summary](meetings/2026-10-16-quote-to-invoice-test-walkthrough.md)
 - 2026-10-13 | Client invoice feedback and confirmed order test | test feedback and working session | Deborah gave feedback on the client invoice price section, description and packing display, and PDF layout. Kaushal agreed to follow USC's existing i... | [summary](meetings/2026-10-13-client-invoice-feedback-confirm-test.md)
 - 2026-10-12 | Test quote, PO and client invoice walkthrough | test feedback | Kaushal walked Deborah and JP through a test quote, confirm order and purchase orders, then the client invoice screen, and noted many change requests. | [summary](meetings/2026-10-12-test-quote-po-client-invoice-review.md)
 - 2026-10-05 | Live RFQ test, IFS pricing and Friday plan | working session | Deborah forwarded a live RFQ to test Tidal. Kaushal found JP had already uploaded it, and 20 to 30 items in it have no prices yet, so Deborah will co... | [summary](meetings/2026-10-05-live-rfq-ifs-pricing-plan.md)

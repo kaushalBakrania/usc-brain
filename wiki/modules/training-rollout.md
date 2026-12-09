@@ -12,6 +12,7 @@
 - Tidal has 12 modules: eight core ones plus four admin settings. [src: 2026-10-05-live-rfq-ifs-pricing-plan L115]
 - Review, accounts and reports are the parts not ready yet; the rest is ready but untested on real USC data. [src: 2026-10-05-live-rfq-ifs-pricing-plan L115-119]
 - D-064 2026-10-12 Change requests beyond the list Kaushal noted today go in through the report-a-bug screen. [src: 2026-10-12-test-quote-po-client-invoice-review L589-590]
+- Vendor invoices must be uploaded first so the system learns each vendor's unit before POs come out in cases. [src: 2026-10-16-quote-to-invoice-test-walkthrough L267]
 
 ## Requirements
 - R-019 Deborah wants a status column on her Google Sheet showing which issues are completed. (first raised 2026-08-20, last 2026-08-20, 1 meeting) [src: 2026-08-20-vendor-bill-units-per-case-review L598]

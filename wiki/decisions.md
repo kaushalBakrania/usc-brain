@@ -36,6 +36,7 @@
 - D-066 2026-10-13 The bill-to on the client invoice follows the sender of the order email (agent if the agent sent it, otherwise the owner). [src: 2026-10-13-client-invoice-feedback-confirm-test L281-282]
 - D-067 2026-10-13 The client invoice PDF follows USC's current invoice format exactly. [src: 2026-10-13-client-invoice-feedback-confirm-test L319]
 - D-068 2026-10-13 Invoice font is the normal size and is reduced only when a description is long. [src: 2026-10-13-client-invoice-feedback-confirm-test L323]
+- D-075 2026-10-16 Kaushal agreed the client invoice should bill the correct delivered amount, such as 12 bottles for a full case, not the amount first asked. [src: 2026-10-16-quote-to-invoice-test-walkthrough L478-481]
 
 ## units
 - D-004 2026-08-20 Units per case is left empty, not 1, for items counted individually. It is filled only when the pack unit is case. [src: 2026-08-20-vendor-bill-units-per-case-review L21]
@@ -50,6 +51,8 @@
 - D-024 2026-09-14 1 gallon is fixed at 4 liters, with no option to change it. [src: 2026-09-14-bug-review-bills-returns-pricing L143-146]
 - D-033 2026-09-17 An item bought in rolls is entered with roll as the case unit and one roll as the pack unit, so one case equals one roll. Deborah accepts it. [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L146-153]
 - D-034 2026-09-17 For cups, per kg, per pound and per ounce prices are shown but not used for pricing. [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L182-190]
+- D-070 2026-10-16 Pieces, tins, cans, jars and bottles are treated as the same as pieces automatically, so a price set per can also works for an order in pieces. [src: 2026-10-16-quote-to-invoice-test-walkthrough L183-189]
+- D-071 2026-10-16 Case and box are not treated as equal automatically. The user sets one case equals one box on the item when needed. [src: 2026-10-16-quote-to-invoice-test-walkthrough L152-156]
 
 ## stock-ledger
 - D-009 2026-08-20 For meat, the exact billed weight (38.7 kg), not the nominal 40 kg, goes into inventory. [src: 2026-08-20-vendor-bill-units-per-case-review L314-315]
@@ -96,3 +99,8 @@
 
 ## delivery-slip
 - D-069 2026-10-13 Packing list page breaks follow the invoice page breaks. [src: 2026-10-13-client-invoice-feedback-confirm-test L348, L355]
+- D-074 2026-10-16 The delivery slip will let staff choose per line to ship the exact amount, ship extra bottles, or break a case or not. It waits until the client invoice is finished. [src: 2026-10-16-quote-to-invoice-test-walkthrough L471-473]
+
+## purchase-orders
+- D-072 2026-10-16 The system learns each vendor's billing unit from uploaded vendor invoices and makes POs in that unit. Lines are not all forced into cases up front. [src: 2026-10-16-quote-to-invoice-test-walkthrough L281]
+- D-073 2026-10-16 Vendor PO gets an optional convert-to-cases action. It uses the vendor invoice unit where known and the master catalogue case conversion otherwise. Users choose per PO, so case-breaking vendors can be left as is. [src: 2026-10-16-quote-to-invoice-test-walkthrough L286-296]

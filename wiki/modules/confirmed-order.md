@@ -13,6 +13,7 @@
 - A manually made confirm order has a button to change quantities. [src: 2026-10-12-test-quote-po-client-invoice-review L343]
 - Kaushal says confirmation is picked up from the client's reply to the quote email. [src: 2026-10-13-client-invoice-feedback-confirm-test L173]
 - Kaushal says automatic confirmation from email is already in place and worked in internal tests. [src: 2026-10-13-client-invoice-feedback-confirm-test L201]
+- The confirmed order view shows how many vendor POs were issued and that no invoices have come in yet. [src: 2026-10-16-quote-to-invoice-test-walkthrough L21]
 
 ## Requirements
 - None recorded yet.
@@ -20,6 +21,9 @@
 - R-032 Provision and cabin orders should follow the client's PO split. (first raised 2026-09-04, last 2026-09-04, 1 meeting) [src: 2026-09-04-case-counts-po-linking-shipserv L208]
 - R-087 The confirmed order should read the supplier and packaging that were chosen on the quote. (first raised 2026-09-24, last 2026-09-24, 1 meeting) [src: 2026-09-24-quotation-price-vat-bill-status L266]
 - R-143 A client email confirming a quote should turn into a confirmed order that shows in Confirmed orders. (first raised 2026-10-13, last 2026-10-13, 1 meeting) [src: 2026-10-13-client-invoice-feedback-confirm-test L186]
+- R-144 Link or show side by side the separate invoices per goods category for one vessel delivery, so staff see every category for the truck. (first raised 2026-10-16, last 2026-10-16, 1 meeting) [src: 2026-10-16-quote-to-invoice-test-walkthrough L10]
+- R-145 Show a status per ship at a glance: POs issued and invoices received. (first raised 2026-10-16, last 2026-10-16, 1 meeting) [src: 2026-10-16-quote-to-invoice-test-walkthrough L21-28]
+- R-152 Show the vessel colour tag on confirmed orders so goods can be found in the warehouse by colour. (first raised 2026-10-16, last 2026-10-16, 1 meeting) [src: 2026-10-16-quote-to-invoice-test-walkthrough L535]
 
 ## Open
 - None recorded yet.
@@ -27,8 +31,11 @@
 - P-039 Keep building confirm order, vendor purchase order and client invoices (he also says 'four modules') while Deborah tests for about a week. (status in open.md)
 - Q-045 Why did the confirmation email in the test not create a confirmed order, when internal tests did? (status in open.md)
 - P-115 Check why the test confirmation email did not create a confirmed order. (status in open.md)
+- Q-049 Is it feasible to link separate per-category invoices for one vessel delivery? (status in open.md)
+- P-122 Look into linking per-category invoices for one vessel and the same-vendor PO question, check with Kaushal, and report back on the next call. (status in open.md)
 
 ## History
+- 2026-10-16 R-144 raised: Link or show side by side the separate invoices per goods category for one vessel delivery, so staff see ever... R-145 raised: Show a status per ship at a glance: POs issued and invoices received. R-152 raised: Show the vessel colour tag on confirmed orders so goods can be found in the warehouse by colour. Q-049 opened: Is it feasible to link separate per-category invoices for one vessel delivery?
 - 2026-10-13 R-143 raised: A client email confirming a quote should turn into a confirmed order that shows in Confirmed orders. Q-045 opened: Why did the confirmation email in the test not create a confirmed order, when internal tests did?
 - 2026-09-24 R-087 raised: The confirmed order should read the supplier and packaging that were chosen on the quote.
 - 2026-09-04 D-014 agreed: Quote, confirmed order and vendor PO lists drop the email column and show client, vessel, category and the confirm orde... [src: 2026-09-04-case-counts-po-linking-shipserv L255, L259] R-031 raised: Food, cabin and safety orders with different POs must link to one delivery so none is missed. R-032 raised: Provision and cabin orders should follow the client's PO split.

@@ -60,6 +60,9 @@
 - Client remarks: the remarks on the quote that the client sees. Deborah first read the field as internal. [src: 2026-10-13-client-invoice-feedback-confirm-test L52, L212]
 - Inbox: the Tidal screen where RFQ emails arrive. [src: 2026-10-13-client-invoice-feedback-confirm-test L148]
 - Confirmed orders: the Tidal list where an order should appear once the client confirms a quote. [src: 2026-10-13-client-invoice-feedback-confirm-test L159]
+- Change match: prompt shown when replacing the AI's catalogue match on a quote line [src: 2026-10-16-quote-to-invoice-test-walkthrough L207-214]
+- Invoice reconciliation: action on a vendor PO used to attach a vendor invoice [src: 2026-10-16-quote-to-invoice-test-walkthrough L320]
+- Import vendor bill: option under confirmed order, invoice flow, that pulls a vendor bill into the client invoice, for traceability [src: 2026-10-16-quote-to-invoice-test-walkthrough L341-343, L353]
 
 ## USC terms
 - Assorted yoghurt, assorted cookies: items ordered without flavour; the supplier mixes flavours. [src: 2026-08-03-vendor-invoice-price-list-demo L151-153, L158, L164]
@@ -100,6 +103,10 @@
 - Balance carried forward and brought forward: running totals at the end and start of invoice pages, checked back in the ship owner's office. [src: 2026-10-13-client-invoice-feedback-confirm-test L302]
 - Owner and local agent: the foreign owner company may pay, or the Trinidad local agent may pay, so the bill-to differs. [src: 2026-10-13-client-invoice-feedback-confirm-test L258-264]
 - Navarro (also heard as Novaro): local agent in Trinidad who forwards the foreign owner's RFQ to USC. Spelling garbled. [src: 2026-10-13-client-invoice-feedback-confirm-test L275-281]
+- Master catalogue or master file: USC's item list, loaded from Excel, not from vendor invoices [src: 2026-10-16-quote-to-invoice-test-walkthrough L261]
+- Whole case: USC means the full vendor case, for example 12 x 500 ml [src: 2026-10-16-quote-to-invoice-test-walkthrough L134, L238]
+- Vessel colour tag: colour per vessel so warehouse staff find its goods [src: 2026-10-16-quote-to-invoice-test-walkthrough L535-539]
+- Provisions (food), cabin stores and bonded stores: the goods categories supplied to a vessel [src: 2026-10-16-quote-to-invoice-test-walkthrough L16-18]
 
 ## Suppliers
 - LJ Williams: supplies yoghurt (transcript also reads "LG" at L164). [src: 2026-08-03-vendor-invoice-price-list-demo L147, L153, L164]
@@ -128,9 +135,14 @@
 - Flanders: frozen cauliflower item in the catalogue (as transcribed, 'Flanders best'). [src: 2026-10-12-test-quote-po-client-invoice-review L182]
 - A Trinidad vendor that is also a ship chandler: USC never puts the vessel name on POs to him. [src: 2026-10-12-test-quote-po-client-invoice-review L440]
 - Brussels sprouts seller and mango seller: small local suppliers who give no bill and are paid cash or cheque. [src: 2026-10-12-test-quote-po-client-invoice-review L382, L402]
+- AP Scott (heard as EP Scott) and Roshan (heard as Bhushan): suppliers that break cases and give exact quantities. Names as heard [src: 2026-10-16-quote-to-invoice-test-walkthrough L278-280]
+- A vendor heard as Ocado, Carro, Cado, Arcado and SoCal distribution that bills in whole cases. Name garbled, possibly one vendor [src: 2026-10-16-quote-to-invoice-test-walkthrough L223-225, L320, L345, L517]
+- El Brosco (also heard as Rosco): vendor name garbled; JP had not uploaded its invoice [src: 2026-10-16-quote-to-invoice-test-walkthrough L106, L435]
 
 ## Vessels and ports
 - Corn ship: vessel name read as a bill line, spelled 'count ship', 'can't ship' and 'conship' elsewhere in the transcript [src: 2026-09-14-bug-review-bills-returns-pricing L127, L131, L188, L192]
 - Hulk: vessel name as transcribed; JP's RFQs for it went to the error section. [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L155]
 - ABC vessel: placeholder vessel name Deborah used as an example. [src: 2026-10-12-test-quote-po-client-invoice-review L434]
 - Pacific Star: vessel in the demo order, heard as MV Pacific store and FV Pacific Star. [src: 2026-10-13-client-invoice-feedback-confirm-test L106, L112]
+- Atlantic Provider: vessel used as the example for multi-category orders (spelled 'Atlantic provider' in the transcript) [src: 2026-10-16-quote-to-invoice-test-walkthrough L10, L16]
+- Professor X: name used for the test vessel in the demo, inferred from the way it is used [src: 2026-10-16-quote-to-invoice-test-walkthrough L300, L535]

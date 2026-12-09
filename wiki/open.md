@@ -48,6 +48,9 @@
 - Q-045 2026-10-13 OPEN Why did the confirmation email in the test not create a confirmed order, when internal tests did? Asked by Kaushal Bakrania. [src: 2026-10-13-client-invoice-feedback-confirm-test L197]
 - Q-046 2026-10-13 OPEN Should the order page refuse to generate the client invoice until POs are uploaded? Asked by Kaushal Bakrania. [src: 2026-10-13-client-invoice-feedback-confirm-test L111]
 - Q-047 2026-10-13 OPEN How to fit the logo, page header and a three line description while keeping 25 lines per page? Asked by Deborah Abraham. [src: 2026-10-13-client-invoice-feedback-confirm-test L334-338]
+- Q-048 2026-10-16 OPEN How should stock and POs handle goods taken from other vessels' stock to cover a late delivery: a transfer, or buying back? Asked by deborah. [src: 2026-10-16-quote-to-invoice-test-walkthrough L414-417]
+- Q-049 2026-10-16 OPEN Is it feasible to link separate per-category invoices for one vessel delivery? Asked by Preet Dave. [src: 2026-10-16-quote-to-invoice-test-walkthrough L13]
+- Q-050 2026-10-16 OPEN Can the same vendor get separate POs for different categories on one vessel? (transcript says 'vendor peers') Asked by Preet Dave. [src: 2026-10-16-quote-to-invoice-test-walkthrough L19]
 
 ## Promises: Agility owes USC
 - P-001 2026-08-03 Agility to USC: plan for assorted items, tomorrow (2026-08-04). Kaushal. OPEN [src: 2026-08-03-vendor-invoice-price-list-demo L167-169]
@@ -127,11 +130,18 @@
 - P-109 2026-10-12 Agility to USC: Kaushal Bakrania: Send Deborah dummy vendor invoices for the five POs of today's test order on WhatsApp and upload them. OPEN [src: 2026-10-12-test-quote-po-client-invoice-review L597, L636]
 - P-110 2026-10-12 Agility to USC: Kaushal Bakrania: Make the requested changes by Friday once USC sends the list; date is the Friday after this Monday meeting. Due 2026-10-16. OPEN [src: 2026-10-12-test-quote-po-client-invoice-review L629]
 - P-115 2026-10-13 Agility to USC: Kaushal Bakrania: Check why the test confirmation email did not create a confirmed order. OPEN [src: 2026-10-13-client-invoice-feedback-confirm-test L199]
-- P-116 2026-10-13 Agility to USC: Kaushal Bakrania: Configure the client invoice PDF from the sample invoices Deborah sent. OPEN [src: 2026-10-13-client-invoice-feedback-confirm-test L257]
+- P-116 2026-10-13 Agility to USC: Kaushal Bakrania: Configure the client invoice PDF from the sample invoices Deborah sent. DONE 2026-10-16 [src: 2026-10-13-client-invoice-feedback-confirm-test L257; 2026-10-16-quote-to-invoice-test-walkthrough L41]
 - P-117 2026-10-13 Agility to USC: Kaushal Bakrania: Work out how header, logo and long descriptions fit on a page, and ask if questions come up. OPEN [src: 2026-10-13-client-invoice-feedback-confirm-test L341-343]
 - P-119 2026-10-13 Agility to USC: Kaushal Bakrania: Configure the delivery slip and packing list once the samples arrive. OPEN [src: 2026-10-13-client-invoice-feedback-confirm-test L355]
 - P-120 2026-10-13 Agility to USC: Kaushal Bakrania: Finish the changes by Friday and tell Deborah on WhatsApp whether the full flow call is Friday or Monday. Due 2026-10-16. OPEN [src: 2026-10-13-client-invoice-feedback-confirm-test L383]
 - P-121 2026-10-13 Agility to USC: Kaushal Bakrania: Build the one-page order view, which he said will take some time. OPEN [src: 2026-10-13-client-invoice-feedback-confirm-test L81]
+- P-122 2026-10-16 Agility to USC: Preet Dave: Look into linking per-category invoices for one vessel and the same-vendor PO question, check with Kaushal, and report back on the next call. OPEN [src: 2026-10-16-quote-to-invoice-test-walkthrough L13]
+- P-123 2026-10-16 Agility to USC: Preet Dave: Check whether the change match prompt after replacing a line is a glitch. OPEN [src: 2026-10-16-quote-to-invoice-test-walkthrough L220]
+- P-124 2026-10-16 Agility to USC: Kaushal Bakrania: Look at how to handle goods borrowed between vessels and get back to Deborah. OPEN [src: 2026-10-16-quote-to-invoice-test-walkthrough L418]
+- P-125 2026-10-16 Agility to USC: Kaushal Bakrania: Add an optional button on the vendor PO to put all lines into cases. OPEN [src: 2026-10-16-quote-to-invoice-test-walkthrough L291]
+- P-126 2026-10-16 Agility to USC: Kaushal Bakrania: Add a way to know for sure which vendor invoice matches which vendor PO. OPEN [src: 2026-10-16-quote-to-invoice-test-walkthrough L337]
+- P-127 2026-10-16 Agility to USC: Preet Dave: Let the new UI link a vendor invoice to a quotation by dragging it. OPEN [src: 2026-10-16-quote-to-invoice-test-walkthrough L525]
+- P-128 2026-10-16 Agility to USC: Kaushal Bakrania: Finish the client invoice with cost from the vendor invoice price and TT shown next to USD, then build the delivery slip options. OPEN [src: 2026-10-16-quote-to-invoice-test-walkthrough L406, L452]
 
 ## Promises: USC owes Agility
 - P-008 2026-08-03 USC to Agility: Deborah to use the vendor invoice module for two or three days and send any additions. OPEN [src: 2026-08-03-vendor-invoice-price-list-demo L174-175]
@@ -172,4 +182,4 @@
 - P-112 2026-10-12 USC to Agility: JP: Take about one hour to list what he wants to see on each screen. OPEN [src: 2026-10-12-test-quote-po-client-invoice-review L627-631]
 - P-113 2026-10-12 USC to Agility: Deborah: After the dummy invoices arrive, upload them, assign them to ships, and check inventory and the client invoice. OPEN [src: 2026-10-12-test-quote-po-client-invoice-review L598-604]
 - P-114 2026-10-12 USC to Agility: Deborah: Test with two or three items built from real vendor invoices, as JP asked. OPEN [src: 2026-10-12-test-quote-po-client-invoice-review L658-663]
-- P-118 2026-10-13 USC to Agility: Deborah Abraham: Send sample delivery slips and packing lists. OPEN [src: 2026-10-13-client-invoice-feedback-confirm-test L366]
+- P-118 2026-10-13 USC to Agility: Deborah Abraham: Send sample delivery slips and packing lists. DONE 2026-10-16 [src: 2026-10-13-client-invoice-feedback-confirm-test L366; 2026-10-16-quote-to-invoice-test-walkthrough L36-39]

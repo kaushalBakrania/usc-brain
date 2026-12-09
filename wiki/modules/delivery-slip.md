@@ -3,17 +3,21 @@
 ## Current state
 - D-069 2026-10-13 Packing list page breaks follow the invoice page breaks. [src: 2026-10-13-client-invoice-feedback-confirm-test L348, L355]
 - Export of the delivery slip and packing list is not configured yet. [src: 2026-10-13-client-invoice-feedback-confirm-test L353]
+- D-074 2026-10-16 The delivery slip will let staff choose per line to ship the exact amount, ship extra bottles, or break a case or not. It waits until the client invoice is finished. [src: 2026-10-16-quote-to-invoice-test-walkthrough L471-473]
+- USC uses the packing list to pack trucks in the office and the delivery slip for the vessel to check goods at port. [src: 2026-10-16-quote-to-invoice-test-walkthrough L38]
 
 ## Requirements
 - R-133 Take packing details for the delivery slip and packing list from the invoice, one source only. (first raised 2026-10-13, last 2026-10-13, 1 meeting) [src: 2026-10-13-client-invoice-feedback-confirm-test L74]
 - R-141 The delivery slip carries the same number as the invoice. (first raised 2026-10-13, last 2026-10-13, 1 meeting) [src: 2026-10-13-client-invoice-feedback-confirm-test L362]
 - R-142 Packing list page breaks match the invoice page breaks, so page one of each lists the same items. (first raised 2026-10-13, last 2026-10-13, 1 meeting) [src: 2026-10-13-client-invoice-feedback-confirm-test L348]
+- R-150 Allow changing a line from 10 bottles to the whole case at delivery, as a one-time choice per line. (first raised 2026-10-16, last 2026-10-16, 1 meeting) [src: 2026-10-16-quote-to-invoice-test-walkthrough L470]
 
 ## Open
 - P-118 Send sample delivery slips and packing lists. (status in open.md)
 - P-119 Configure the delivery slip and packing list once the samples arrive. (status in open.md)
 
 ## History
+- 2026-10-16 D-074 agreed: The delivery slip will let staff choose per line to ship the exact amount, ship extra bottles, or break a case or not. ... [src: 2026-10-16-quote-to-invoice-test-walkthrough L471-473] R-150 raised: Allow changing a line from 10 bottles to the whole case at delivery, as a one-time choice per line.
 - 2026-10-13 D-069 agreed: Packing list page breaks follow the invoice page breaks. [src: 2026-10-13-client-invoice-feedback-confirm-test L348, L355] R-133 raised: Take packing details for the delivery slip and packing list from the invoice, one source only. R-141 raised: The delivery slip carries the same number as the invoice. R-142 raised: Packing list page breaks match the invoice page breaks, so page one of each lists the same items.
 
 ## Related
