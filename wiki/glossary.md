@@ -18,6 +18,10 @@
 - Unit size: size of one unit (for example 15 kg or 1.5 kg); only recognized units are accepted. [src: 2026-08-20-vendor-bill-units-per-case-review L34, L383]
 - Splitting logic: breaking a stocked case into its packs in inventory, one layer only. [src: 2026-08-20-vendor-bill-units-per-case-review L170, L345]
 - Units in a case: the count per case (for example 12 or 8) that Deborah enters when she uploads the file. [src: 2026-08-24-units-in-case-upload-fragment L11]
+- Item memory: stores unit and pack settings per item so the next invoice with that item fills them automatically. [src: 2026-08-31-vendor-invoice-units-meat-boxes L40, L44]
+- Confirm and sync: the step that posts a reviewed vendor invoice into inventory. [src: 2026-08-31-vendor-invoice-units-meat-boxes L113]
+- Quotation generator: builds quotes and lists packaging options in the supplier drop down. [src: 2026-08-31-vendor-invoice-units-meat-boxes L237]
+- Report a bug: sidebar button that takes a screenshot with box, arrow, draw and blackout tools. [src: 2026-08-31-vendor-invoice-units-meat-boxes L487, L494]
 
 ## USC terms
 - Assorted yoghurt, assorted cookies: items ordered without flavour; the supplier mixes flavours. [src: 2026-08-03-vendor-invoice-price-list-demo L151-153, L158, L164]
@@ -26,6 +30,9 @@
 - Stockman: USC staff member who picks cases to reach a quantity. [src: 2026-08-03-vendor-invoice-price-list-demo L74]
 - Bulk case: a solid frozen case (for example 15 kg chicken) that cannot be broken by hand. [src: 2026-08-20-vendor-bill-units-per-case-review L31, L288]
 - Sync to inventory: confirming a vendor bill so its lines enter stock. [src: 2026-08-20-vendor-bill-units-per-case-review L25, L36]
+- C24: a unit code seen on a vendor invoice that staff should enter as case. [src: 2026-08-31-vendor-invoice-units-meat-boxes L14, L34]
+- Packing list: list used by stock staff to pull boxes for a ship, found by ship name and colour. [src: 2026-08-31-vendor-invoice-units-meat-boxes L409, L416]
+- Pack unit and unit size: price is per pack unit (case, box), and unit size is a measurable unit such as LBS or kg. [src: 2026-08-31-vendor-invoice-units-meat-boxes L273, L349]
 
 ## Suppliers
 - LJ Williams: supplies yoghurt (transcript also reads "LG" at L164). [src: 2026-08-03-vendor-invoice-price-list-demo L147, L153, L164]

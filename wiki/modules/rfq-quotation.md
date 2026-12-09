@@ -9,15 +9,20 @@
 - Export downloads an Excel file; on 2026-08-03 it was the same file the client receives. Ayushi said she removed the markup column and would rename extension price to total selling price. [src: 2026-08-03-vendor-invoice-price-list-demo L274, L284-286, L306]
 - Price list versus quotation: a price list has about 700 items and the client picks; its prices are used 6 to 12 months and run a little higher. A quotation answers the client's own list with exact quantities, is more current, and is valid one month. [src: 2026-08-03-vendor-invoice-price-list-demo L329-335, L340-342]
 - D-001 2026-08-03 The client view shows the selling price only, no VAT column. [src: 2026-08-03-vendor-invoice-price-list-demo L228-229]
+- The stored unit conversion is checked when a new RFQ comes in, to get the right per kg and per case prices. [src: 2026-08-31-vendor-invoice-units-meat-boxes L129-131]
+- The quotation generator fetches one packaging price and offers other packaging in the supplier drop down. [src: 2026-08-31-vendor-invoice-units-meat-boxes L237]
+- Preferred vendors are set on the client record and get priority on that client's RFQs. [src: 2026-08-31-vendor-invoice-units-meat-boxes L505-507]
 
 ## Requirements
 - R-008 The client sees description, unit of measure, quantity, unit price, extension and remarks. Staff also see source (which supplier's price) and last updated. (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L281-295]
 - R-009 Export is for the client only; staff get a separate internal view, and can preview what the client will get before sending, because an email cannot be recalled. (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L305-316]
+- R-022 The quotation must show which packaging is used, because packaging changes the price and how it is bought from the supplier. (first raised 2026-08-31, last 2026-08-31, 1 meeting) [src: 2026-08-31-vendor-invoice-units-meat-boxes L234]
 
 ## Open
 - Q-004 OPEN Client export versus internal view. Q-005 OPEN Missing remark. P-004, P-005 OPEN. See [open.md](../open.md).
 
 ## History
+- 2026-08-31 R-022 raised: The quotation must show which packaging is used, because packaging changes the price and how it is bought fro...
 - 2026-08-03 First meeting: D-001 agreed; R-008, R-009 raised. [src: 2026-08-03-vendor-invoice-price-list-demo L200-316]
 
 ## Related
