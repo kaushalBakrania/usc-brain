@@ -40,6 +40,8 @@
 - D-077 2026-10-20 Markup is not changed automatically when cost changes. Staff review the selling price themselves, mainly when a different pack size was bought. [src: 2026-10-20-client-invoice-cost-and-customs-review L218-219]
 - D-078 2026-10-20 Client invoice cost comes from the actual vendor invoice and updates automatically so profitability is correct, with a flag when markup falls below 30%. [src: 2026-10-20-client-invoice-cost-and-customs-review L218]
 - D-085 2026-10-23 Items no vendor can supply are deleted by hand from the client invoice; the system does not delete them. [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L359-360]
+- D-092 2026-11-03 Edits will save automatically and the save button is replaced by an undo button. Deb agreed. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L240-241]
+- D-095 2026-11-03 The case count (17 cases of milk) will show on the client invoice through remarks carried forward from the quotation. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L583-584]
 
 ## units
 - D-004 2026-08-20 Units per case is left empty, not 1, for items counted individually. It is filled only when the pack unit is case. [src: 2026-08-20-vendor-bill-units-per-case-review L21]
@@ -78,6 +80,7 @@
 - D-079 2026-10-20 A confirmed and synced vendor invoice updates the master catalog price, and the next quotation uses that price. [src: 2026-10-20-client-invoice-cost-and-customs-review L147]
 - D-084 2026-10-23 When a supplier has an item that is not in the catalogue, pack info is added by hand on the PO. The later vendor invoice upload adds the item to the master catalogue. [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L267-269]
 - D-088 2026-10-29 Agility will drop the exact word-for-word item name match as the way vendor invoice cost reaches the client invoice, shipping Friday 2026-10-30. The replacement matching rule was not stated. [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L44, L46]
+- D-093 2026-11-03 After Deb explained which specs matter (shrimp count, lobster and clam sizes) and which do not (thickness, general spec column), Kaushal said Agility will implement it that way. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L109-112]
 
 ## confirmed-order
 - D-014 2026-09-04 Quote, confirmed order and vendor PO lists drop the email column and show client, vessel, category and the confirm order number instead of the quotation number. [src: 2026-09-04-case-counts-po-linking-shipserv L255, L259]
@@ -118,6 +121,7 @@
 - D-072 2026-10-16 The system learns each vendor's billing unit from uploaded vendor invoices and makes POs in that unit. Lines are not all forced into cases up front. [src: 2026-10-16-quote-to-invoice-test-walkthrough L281]
 - D-073 2026-10-16 Vendor PO gets an optional convert-to-cases action. It uses the vendor invoice unit where known and the master catalogue case conversion otherwise. Users choose per PO, so case-breaking vendors can be left as is. [src: 2026-10-16-quote-to-invoice-test-walkthrough L286-296]
 - D-087 2026-10-26 Unit changes such as pack, case or kg apply only to the vendor PO. The confirmed order goes back to the client's units. [src: 2026-10-26-vendor-po-unit-change-rules L40, L44]
+- D-094 2026-11-03 Order lines filled from stock will be labelled inventory instead of showing no supplier. Deb agreed. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L302-304]
 
 ## commercial
 - D-081 2026-10-21 Agility will push the pending changes, including the cost price fix, on Friday 2026-10-23. [src: 2026-10-21-cost-price-order-flow-walkthrough L30]

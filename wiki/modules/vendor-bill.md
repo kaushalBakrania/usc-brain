@@ -93,6 +93,8 @@
 - PriceSmart vendor bills list only item codes, with no item description. [src: 2026-10-26-vendor-po-unit-change-rules L15]
 - The 'cost from the PO' label means the PO cost was kept because the vendor invoice price was the same. [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L267]
 - The vendor invoice upload already asks whether the goods go to a ship or to company expense. [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L307]
+- A PO for about 100 lb of chicken drumsticks received 96.4 lb on the vendor bill, and the client quantity was cut to 96.4 on the user's confirmation. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L278]
+- Adding a bill for the missing 4 lb brings the quantity back to 100. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L286]
 
 ## Requirements
 - R-003 USC wants vendor invoices linked to client invoice numbers (U0001 and up), shown both ways, so it can see where a purchase went. (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L65-70, L130-134]

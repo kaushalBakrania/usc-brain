@@ -84,6 +84,8 @@
 - USC cannot change a client's units to packs on a quotation when the client asks for cans or tins. [src: 2026-10-26-vendor-po-unit-change-rules L44]
 - Each RFQ has an internal remarks column that only USC sees. [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L252]
 - The review section is still being built. [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L191]
+- An RFQ can run to 150 to 200 items. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L125]
+- Deb entered a customs charge in the quote. It goes in as an added item below the lines. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L380]
 
 ## Requirements
 - R-008 The client sees description, unit of measure, quantity, unit price, extension and remarks. Staff also see source (which supplier's price) and last updated. (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L281-295]
@@ -115,6 +117,7 @@
 - R-114 Compare USC cost price against IFS fixed prices and let USC override any line where the markup is too low. (first raised 2026-10-05, last 2026-10-05, 1 meeting) [src: 2026-10-05-live-rfq-ifs-pricing-plan L232]
 - R-161 Quotes should take prices from the most current vendor invoice, which lives in the master file. (first raised 2026-10-20, last 2026-10-20, 1 meeting) [src: 2026-10-20-client-invoice-cost-and-customs-review L213]
 - R-187 On a client quotation the client's own units must stay. USC cannot switch them to packs when the client asks for cans or tins. (first raised 2026-10-26, last 2026-10-26, 1 meeting) [src: 2026-10-26-vendor-po-unit-change-rules L44]
+- R-201 Freeze the top information block of the review screen while scrolling a long RFQ. (first raised 2026-11-03, last 2026-11-03, 1 meeting) [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L23]
 
 ## Open
 - Q-004 OPEN Client export versus internal view. Q-005 OPEN Missing remark. P-004, P-005 OPEN. See [open.md](../open.md).
@@ -147,8 +150,10 @@
 - P-102 Send Agility the information on JP's vessel quotations (what exactly is unclear). (status in open.md)
 - P-123 Check whether the change match prompt after replacing a line is a glitch. (status in open.md)
 - P-156 Have the client module and the full RFQ, confirmed order, Vendor PO and client invoice journey sorted by Friday (inventory not included). (status in open.md)
+- P-165 Freeze the top information block on the review screen. (status in open.md)
 
 ## History
+- 2026-11-03 R-201 raised: Freeze the top information block of the review screen while scrolling a long RFQ.
 - 2026-10-26 R-187 raised: On a client quotation the client's own units must stay. USC cannot switch them to packs when the client asks ...
 - 2026-10-20 R-161 raised: Quotes should take prices from the most current vendor invoice, which lives in the master file.
 - 2026-10-05 D-058 agreed: The two Friday test quotes will be small, around 40 to 50 lines, not the 203 line quote. [src: 2026-10-05-live-rfq-ifs-pricing-plan L305-307] R-111 raised: When IFS fixed prices are entered against a quote line, show the markup percentage over USC cost price. R-112 raised: Highlight quote lines whose markup is under 20 percent so USC can review them. R-114 raised: Compare USC cost price against IFS fixed prices and let USC override any line where the markup is too low. Q-038 opened: If Deborah enters prices for the missing items, will they go on the review so USC can compare them? Q-040 opened: Deborah had not looked at whether the RFQ screen already shows a markup percentage over cost; Kaushal began t...

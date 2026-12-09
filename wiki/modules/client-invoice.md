@@ -57,6 +57,11 @@
 - The client invoice item list shows the cost price used and the selling price. [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L95]
 - Until a vendor invoice is uploaded the client invoice uses the quotation cost. [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L41]
 - The ordered quantity currently goes into the bill, not the received quantity. [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L133]
+- D-092 2026-11-03 Edits will save automatically and the save button is replaced by an undo button. Deb agreed. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L240-241]
+- D-095 2026-11-03 The case count (17 cases of milk) will show on the client invoice through remarks carried forward from the quotation. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L583-584]
+- A cost edit updates markup live in the demo but is not stored until saved. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L196]
+- Once vendor invoices are uploaded, the order has an option to create the client invoice. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L558]
+- The cost source label read PO although invoices existed. Kaushal said it should say invoice. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L572]
 
 ## Requirements
 - R-002 The client invoice worksheet shows, per line, whether it came from stock or which vendor (short supplier code), so USC can trace quality problems back to a supplier. (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L120-124]
@@ -107,6 +112,9 @@
 - R-192 Show total profit margin amount and percent at the end of the client invoice, on current prices, before the invoice is closed. (first raised 2026-10-29, last 2026-10-29, 1 meeting) [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L51]
 - R-193 The billed quantity must equal the delivered quantity, not the ordered quantity. (first raised 2026-10-29, last 2026-10-29, 1 meeting) [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L145]
 - R-194 Alert when the supplied quantity does not match the confirmed order, so USC can choose between buying more or accepting the shortfall. (first raised 2026-10-29, last 2026-10-29, 1 meeting) [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L158]
+- R-206 Bill quantity should be blank until the actual vendor bill is entered. (first raised 2026-11-03, last 2026-11-03, 1 meeting) [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L173]
+- R-209 The invoice quantity must be editable to the weight actually picked from stock. (first raised 2026-11-03, last 2026-11-03, 1 meeting) [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L309]
+- R-210 Show the case count (17 cases) beside the liters on the client invoice. (first raised 2026-11-03, last 2026-11-03, 1 meeting) [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L583]
 
 ## Open
 - Q-002 OPEN How vendor invoice assignment shows in client invoice quantities. See [open.md](../open.md).
@@ -133,8 +141,10 @@
 - Q-061 Who should see the profit margin on the client invoice: everyone, or only owners and managers? (status in open.md)
 - P-157 Look into the client invoice billing the ordered quantity instead of the vendor invoice quantity. (status in open.md)
 - P-158 Agreed to the red/green cost colours on the client invoice (transcript reads 'definitely'); no date given. (status in open.md)
+- P-167 Replace the save button on invoice unit edits. (status in open.md)
 
 ## History
+- 2026-11-03 D-092 agreed: Edits will save automatically and the save button is replaced by an undo button. Deb agreed. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L240-241] D-095 agreed: The case count (17 cases of milk) will show on the client invoice through remarks carried forward from the quotation. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L583-584] R-206 raised: Bill quantity should be blank until the actual vendor bill is entered. R-209 raised: The invoice quantity must be editable to the weight actually picked from stock. R-210 raised: Show the case count (17 cases) beside the liters on the client invoice.
 - 2026-10-29 R-191 raised: Show cost from the quotation in red and cost from a vendor invoice in green on the client invoice, to spot li... R-192 raised: Show total profit margin amount and percent at the end of the client invoice, on current prices, before the i... R-193 raised: The billed quantity must equal the delivered quantity, not the ordered quantity. R-194 raised: Alert when the supplied quantity does not match the confirmed order, so USC can choose between buying more or... Q-061 opened: Who should see the profit margin on the client invoice: everyone, or only owners and managers?
 - 2026-10-23 D-085 agreed: Items no vendor can supply are deleted by hand from the client invoice; the system does not delete them. [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L359-360] R-180 raised: Markup must reflect the real purchase cost, because prices change often and the real markup can be higher or ... R-181 raised: Show cost price in both TT and the other currency (transcribed as US); USC recognises the cost in TT. Transcr... R-182 raised: Keep a record, available as a list, of items deleted because they were not supplied, so USC can tell the capt... R-186 raised: Client invoice must be quick to produce on short notice (order Friday, delivery Monday); automatic vendor inv... Q-055 opened: How will USC see the list of items deleted from a client invoice? Preet said they are only in the backend. No...
 - 2026-10-21 R-166 raised: The cost price from the uploaded vendor invoice must flow into the client invoice as the actual cost. R-167 raised: Quantities from the vendor invoice should flow into the client invoice automatically, including the case-brea... R-170 raised: USC must be able to edit the line description on the client invoice to say the pack supplied is different, fo... R-171 raised: When a different pack is supplied, the line total (extension) stays the same as the confirmed order. R-172 raised: Profit margin on the client invoice must be worked out from actual purchase costs. R-173 raised: USC needs totals, percentages and values for the whole client invoice to judge overall margin. Q-052 opened: Does the system give a total comparing the confirmed order with what is billed on the client invoice? No answ...

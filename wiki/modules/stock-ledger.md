@@ -24,6 +24,7 @@
 - Uploading a vendor invoice and syncing it puts the goods into inventory in cases with their units. [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L171]
 - Changing a case conversion in the master catalogue leaves inventory out of line with the bill. [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L171-173]
 - Inventory work is on hold pending a decision on case conversion changes. [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L175]
+- Confirming the vendor invoices syncs them to inventory. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L548]
 
 ## Requirements
 - R-004 Weight lines: cases differ in weight (9.5 to 10.1 kg), so allocate to a vessel by the actual weighed quantity; the balance stays for the next vessel (100 kg: 50.1 to one ship, 49.9 to the next). (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L72-83]
@@ -34,6 +35,7 @@
 - R-049 Stock must not show goods USC did not physically receive (7 on hand, not 8). (first raised 2026-09-14, last 2026-09-14, 1 meeting) [src: 2026-09-14-bug-review-bills-returns-pricing L200]
 - R-108 Pantry purchases must be kept separate from ship chandlery stock. (first raised 2026-10-05, last 2026-10-05, 1 meeting) [src: 2026-10-05-live-rfq-ifs-pricing-plan L150]
 - R-151 Allow moving goods from one vessel to another vessel and replacing them later. (first raised 2026-10-16, last 2026-10-16, 1 meeting) [src: 2026-10-16-quote-to-invoice-test-walkthrough L488]
+- R-208 A pick list of items to take from inventory, to hand to the stock man. (first raised 2026-11-03, last 2026-11-03, 1 meeting) [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L305]
 
 ## Open
 - None recorded yet.
@@ -44,6 +46,7 @@
 - P-161 Finish the inventory module, expected next week (stated as 'should'). (status in open.md)
 
 ## History
+- 2026-11-03 R-208 raised: A pick list of items to take from inventory, to hand to the stock man.
 - 2026-10-29 D-089 agreed: Case conversion changes are allowed but apply only to goods that come in later, not to stock already in inventory. Debo... [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L187-188]
 - 2026-10-16 R-151 raised: Allow moving goods from one vessel to another vessel and replacing them later. Q-048 opened: How should stock and POs handle goods taken from other vessels' stock to cover a late delivery: a transfer, o...
 - 2026-10-05 D-059 agreed: Pantry and ship chandlery stock will be kept as two separate inventories. Deborah agreed. [src: 2026-10-05-live-rfq-ifs-pricing-plan L25-26] R-108 raised: Pantry purchases must be kept separate from ship chandlery stock.

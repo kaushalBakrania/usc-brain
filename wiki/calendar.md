@@ -1,5 +1,8 @@
 # Calendar
 
+## 2026-11
+- 2026-11-03 | Pack Choice, Profitability and Order Confirm Demo | working session and demo | Deborah (USC) walked Kaushal through her price lists: several pack options per item, how she picks the pack nearest the order at an acceptable price,... | [summary](meetings/2026-11-03-pack-choice-profitability-confirm-order-demo.md)
+
 ## 2026-10
 - 2026-10-29 | USC feedback on client invoice, inventory, confirmed order | test feedback and Q&A | Deborah (USC) went through her bug reports with Kaushal and Preet (Agility). Vendor invoice cost missed the client invoice because item names had to ... | [summary](meetings/2026-10-29-client-invoice-cost-quantity-inventory-review.md)
 - 2026-10-26 | Vendor PO unit changes and bill uploads | check-in | Short call between Jp and Preet Dave. Jp checked whether the code-only (PriceSmart) vendor bills were uploaded and deployed. Preet was pretty sure th... | [summary](meetings/2026-10-26-vendor-po-unit-change-rules.md)

@@ -68,6 +68,8 @@
 - D-086 2026-10-26 Solid items get a conversion: kg to grams and grams to ounces, using the earlier formula. Jp accepted this. [src: 2026-10-26-vendor-po-unit-change-rules L31-32]
 - Solid items use grams by default, and kg and grams are converted by formula (kg to grams, grams to ounces). Built in QA, being tested, not yet on master. [src: 2026-10-26-vendor-po-unit-change-rules L31]
 - The solid-item conversion is being tested in QA to see if it works. [src: 2026-10-26-vendor-po-unit-change-rules L33]
+- Shrimp size is a count per pound. A smaller count means bigger shrimp. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L97]
+- Vendors bill vegetables in pounds and vessels order in kg. The system converts internally. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L249, L254]
 
 ## Requirements
 - R-014 The system should calculate the per kg price itself when the line is entered in kg, instead of staff dividing by hand. (first raised 2026-08-20, last 2026-08-20, 1 meeting) [src: 2026-08-20-vendor-bill-units-per-case-review L183]
@@ -89,6 +91,7 @@
 - R-179 An item must be able to hold ounces and grams together, because some suppliers book in imperial and some in metric. (first raised 2026-10-23, last 2026-10-23, 1 meeting) [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L386-390]
 - R-189 The system should work out item quantities from the pack or case conversion so a vendor price that does not add up can be checked. The audio is garbled. (first raised 2026-10-26, last 2026-10-26, 1 meeting) [src: 2026-10-26-vendor-po-unit-change-rules L34-37]
 - R-195 When an order is smaller than a whole case of a slow-moving item, USC sends the whole case; the system should point it out and USC decides. (first raised 2026-10-29, last 2026-10-29, 1 meeting) [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L160]
+- R-204 Prefer whole cases over breaking a case, even if slightly over the quantity ordered. (first raised 2026-11-03, last 2026-11-03, 1 meeting) [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L61]
 
 ## Open
 - P-010 Look into converting the per case price to a per kg price automatically. (status in open.md)
@@ -111,6 +114,7 @@
 - P-153 Retest the Friday and today's fixes once Agility says they are corrected. (status in open.md)
 
 ## History
+- 2026-11-03 R-204 raised: Prefer whole cases over breaking a case, even if slightly over the quantity ordered.
 - 2026-10-29 R-195 raised: When an order is smaller than a whole case of a slow-moving item, USC sends the whole case; the system should...
 - 2026-10-26 D-086 agreed: Solid items get a conversion: kg to grams and grams to ounces, using the earlier formula. Jp accepted this. [src: 2026-10-26-vendor-po-unit-change-rules L31-32] R-189 raised: The system should work out item quantities from the pack or case conversion so a vendor price that does not a... Q-059 opened: What is the solution for converting ounces to litres? Preet answered for solid items only (kg to grams to oun...
 - 2026-10-23 R-176 raised: Weight based requests (kg, oz, g) must convert to a case quantity automatically, as the price conversion alre... R-177 raised: Include weights in the case split logic (transcript is garbled). R-178 raised: The ounce is always the solid ounce: 16 ounces equals 454 grams, even when converting to litres. R-179 raised: An item must be able to hold ounces and grams together, because some suppliers book in imperial and some in m...

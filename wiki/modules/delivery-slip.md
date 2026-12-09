@@ -14,6 +14,7 @@
 - Delivery and packing figures stay at zero until something is dispatched. [src: 2026-10-20-client-invoice-cost-and-customs-review L104]
 - The screen has a print delivery slip and packing list action, and a packing list was exported in the demo. [src: 2026-10-20-client-invoice-cost-and-customs-review L106]
 - The packing list is not 100% there yet. [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L457]
+- On the production link, no delivery slip was produced for the demo order. Kaushal tied this to lines typed as stock and short. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L562]
 
 ## Requirements
 - R-133 Take packing details for the delivery slip and packing list from the invoice, one source only. (first raised 2026-10-13, last 2026-10-13, 1 meeting) [src: 2026-10-13-client-invoice-feedback-confirm-test L74]

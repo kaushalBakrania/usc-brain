@@ -27,6 +27,8 @@
 - P-098 Add automatic loading of IFS fixed prices into the competitor price field, after the 12-module test. (status in open.md)
 - P-110 Make the requested changes by Friday once USC sends the list; date is the Friday after this Monday meeting. (status in open.md)
 - P-139 Build any further USC requests that arrive in time for the Friday meeting. (status in open.md)
+- P-168 Give Agility a few of his clients to approach in Singapore. (status in open.md)
+- P-169 Work on a video explaining what the service has done for USC. Agility asked for one each from Matthew, Deborah and JP. (status in open.md)
 
 ## History
 - 2026-10-21 D-081 agreed: Agility will push the pending changes, including the cost price fix, on Friday 2026-10-23. [src: 2026-10-21-cost-price-order-flow-walkthrough L30] D-083 agreed: USC and Agility will talk again on Friday after testing; Preet agreed. [src: 2026-10-21-cost-price-order-flow-walkthrough L225-226]

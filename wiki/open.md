@@ -62,6 +62,8 @@
 - Q-059 2026-10-26 OPEN What is the solution for converting ounces to litres? Preet answered for solid items only (kg to grams to ounces), so liquids are not clearly covered. Asked by Jp. [src: 2026-10-26-vendor-po-unit-change-rules L30-31]
 - Q-060 2026-10-26 OPEN Can the price mod bill shown today be uploaded? Preet said it should work and to try it with a quotation or two. Asked by Jp. [src: 2026-10-26-vendor-po-unit-change-rules L64-65]
 - Q-061 2026-10-29 OPEN Who should see the profit margin on the client invoice: everyone, or only owners and managers? Asked by Deborah Abraham. [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L67-69]
+- Q-062 2026-11-03 OPEN Why did the confirmation reply from JP's Gmail still not auto-confirm? Kaushal asked whether the file was attached and the cause was not settled in the call. Asked by Kaushal Bakrania. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L461-463]
+- Q-063 2026-11-03 OPEN Why was an item matched to the wrong catalogue entry, giving a wrong PO pack quantity, even after the check step? Cause not found in the call. Asked by Kaushal Bakrania. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L529-531, L537]
 
 ## Promises: Agility owes USC
 - P-001 2026-08-03 Agility to USC: plan for assorted items, tomorrow (2026-08-04). Kaushal. OPEN [src: 2026-08-03-vendor-invoice-price-list-demo L167-169]
@@ -181,6 +183,9 @@
 - P-160 2026-10-29 Agility to USC: Kaushal Bakrania: Carry the RFQ internal remarks forward to the confirmed order. OPEN [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L253]
 - P-161 2026-10-29 Agility to USC: Kaushal Bakrania: Finish the inventory module, expected next week (stated as 'should'). OPEN [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L213]
 - P-162 2026-10-29 Agility to USC: Kaushal Bakrania: Record the walkthrough video and share it so USC can show it to employees. OPEN [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L295]
+- P-165 2026-11-03 Agility to USC: Kaushal Bakrania: Freeze the top information block on the review screen. OPEN [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L156]
+- P-166 2026-11-03 Agility to USC: Kaushal Bakrania: Try to show the real-time profitability based on actual bills the next day. Due 2026-11-04. OPEN [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L266]
+- P-167 2026-11-03 Agility to USC: Kaushal Bakrania: Replace the save button on invoice unit edits. OPEN [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L314]
 
 ## Promises: USC owes Agility
 - P-008 2026-08-03 USC to Agility: Deborah to use the vendor invoice module for two or three days and send any additions. OPEN [src: 2026-08-03-vendor-invoice-price-list-demo L174-175]
@@ -230,3 +235,5 @@
 - P-153 2026-10-26 USC to Agility: Jp: Retest the Friday and today's fixes once Agility says they are corrected. OPEN [src: 2026-10-26-vendor-po-unit-change-rules L60]
 - P-163 2026-10-29 USC to Agility: Deborah Abraham: Review all her reported bugs and Agility's answers in the report bug section. OPEN [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L256]
 - P-164 2026-10-29 USC to Agility: Jp: Be available for the Friday demo; Jp said that sounds good. Due 2026-10-30. OPEN [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L283-286]
+- P-168 2026-11-03 USC to Agility: JP: Give Agility a few of his clients to approach in Singapore. OPEN [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L599]
+- P-169 2026-11-03 USC to Agility: JP: Work on a video explaining what the service has done for USC. Agility asked for one each from Matthew, Deborah and JP. OPEN [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L601-602]

@@ -1,12 +1,12 @@
-Next IDs: D-092 R-201 Q-062 P-165
+Next IDs: D-096 R-213 Q-064 P-170
 
 # Index
 
 ## Core pages
 - [overview.md](overview.md): current state of the project, one line per module and the top open issues.
 - [calendar.md](calendar.md): every meeting by month, newest first.
-- [decisions.md](decisions.md): every decision, grouped by module (D-001 to D-091).
-- [open.md](open.md): open questions and promises both ways (Q-001 to Q-061, P-001 to P-164).
+- [decisions.md](decisions.md): every decision, grouped by module (D-001 to D-095).
+- [open.md](open.md): open questions and promises both ways (Q-001 to Q-063, P-001 to P-169).
 - [people.md](people.md): everyone who speaks, side, role, speaker-label aliases.
 - [glossary.md](glossary.md): USC terms, product terms, supplier names.
 - [log.md](log.md): append-only list of operations.
@@ -36,6 +36,7 @@ Next IDs: D-092 R-201 Q-062 P-165
 - [meetings/2026-10-23-case-conversion-vendor-invoice-price-demo.md](meetings/2026-10-23-case-conversion-vendor-invoice-price-demo.md): Case conversion bug and vendor invoice price demo
 - [meetings/2026-10-26-vendor-po-unit-change-rules.md](meetings/2026-10-26-vendor-po-unit-change-rules.md): Vendor PO unit changes and bill uploads
 - [meetings/2026-10-29-client-invoice-cost-quantity-inventory-review.md](meetings/2026-10-29-client-invoice-cost-quantity-inventory-review.md): USC feedback on client invoice, inventory, confirmed order
+- [meetings/2026-11-03-pack-choice-profitability-confirm-order-demo.md](meetings/2026-11-03-pack-choice-profitability-confirm-order-demo.md): Pack Choice, Profitability and Order Confirm Demo
 
 ## Modules
 - [modules/vendor-bill.md](modules/vendor-bill.md): vendor invoice upload, allocation to inventory or vessel, links to client invoices.

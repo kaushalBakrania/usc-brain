@@ -33,6 +33,10 @@
 - Per Preet, quantity calculation from conversions is already in place in the vendor PO view, with the new conversion to be added. [src: 2026-10-26-vendor-po-unit-change-rules L37-39]
 - Admin-side items, such as the vendor PO side, can be changed to whatever USC wants. [src: 2026-10-26-vendor-po-unit-change-rules L46]
 - A Vendor PO has an invoice reconciliation section; attached vendor invoices are listed there with a link to each. [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L84]
+- D-094 2026-11-03 Order lines filled from stock will be labelled inventory instead of showing no supplier. Deb agreed. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L302-304]
+- Stock on hand is deducted before POs, for example 8.3 kg in stock leaves 11.69 to buy. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L477]
+- A beef line already in stock had no vendor and no PO. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L298]
+- Five POs were created from the demo order. The send-to-vendor button is disabled until the case choice is made. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L488-494]
 
 ## Requirements
 - R-026 On a PO, pre-packed goods such as macaroni need the pack size so the vendor sends the right size. (first raised 2026-08-31, last 2026-08-31, 1 meeting) [src: 2026-08-31-vendor-invoice-units-meat-boxes L445]
@@ -48,6 +52,7 @@
 - R-175 Show the full case pack size (for example 40 by 227 g) on the vendor PO so suppliers send the right item and USC avoids returns. (first raised 2026-10-23, last 2026-10-23, 1 meeting) [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L110-112]
 - R-184 Sending POs to real suppliers must be switchable off while USC tests. (first raised 2026-10-23, last 2026-10-23, 1 meeting) [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L304]
 - R-188 USC wants to change the unit on the vendor PO, for example to cases, even after the PO has been sent, because a vendor may only accept cases. Inferred from garbled lines. (first raised 2026-10-26, last 2026-10-26, 1 meeting) [src: 2026-10-26-vendor-po-unit-change-rules L53-56]
+- R-203 The AI should exclude pack options whose cost is too high for the quoted price, and staff pick the closest of the rest. (first raised 2026-11-03, last 2026-11-03, 1 meeting) [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L69]
 
 ## Open
 - Q-012 How to keep box notes in item text out of later POs while still sending needed pack size: strip text in brackets, or add a packing note column. (status in open.md)
@@ -62,6 +67,7 @@
 - P-146 Look into the BBQ sauce case conversion and let USC know (transcribed as 'take that'). (status in open.md)
 
 ## History
+- 2026-11-03 D-094 agreed: Order lines filled from stock will be labelled inventory instead of showing no supplier. Deb agreed. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L302-304] R-203 raised: The AI should exclude pack options whose cost is too high for the quoted price, and staff pick the closest of...
 - 2026-10-26 D-087 agreed: Unit changes such as pack, case or kg apply only to the vendor PO. The confirmed order goes back to the client's units. [src: 2026-10-26-vendor-po-unit-change-rules L40, L44] R-188 raised: USC wants to change the unit on the vendor PO, for example to cases, even after the PO has been sent, because...
 - 2026-10-23 R-174 raised: A vendor PO line ordered by case must show the case count and the case pack (for example 24 by size), not the... R-175 raised: Show the full case pack size (for example 40 by 227 g) on the vendor PO so suppliers send the right item and ... R-184 raised: Sending POs to real suppliers must be switchable off while USC tests. Q-054 opened: Why did the BBQ sauce line not convert to cases after the pack was set to one piece? Preet suspects a backgro...
 - 2026-10-21 R-168 raised: The system should warn USC when a supplier leaves an item off a vendor PO so USC can resource it.

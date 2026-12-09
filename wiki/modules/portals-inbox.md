@@ -10,14 +10,18 @@
 - An RFQ emailed to the sales mailbox appeared in the Tidal inbox with a notification within about two minutes. [src: 2026-10-13-client-invoice-feedback-confirm-test L161]
 - The inbox has a separate section for confirm orders, and the system tries to match each to a generated quotation. [src: 2026-10-21-cost-price-order-flow-walkthrough L110]
 - The order and the confirmation can come from different emails; the system matches them by items and ship name. [src: 2026-10-21-cost-price-order-flow-walkthrough L131]
+- A manual confirm button exists for an order whose confirmation email was not matched. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L436]
 
 ## Requirements
+- R-211 A way to confirm an order manually when the confirmation email is not recognized. (first raised 2026-11-03, last 2026-11-03, 1 meeting) [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L435]
 
 ## Open
 - P-030 Pay the ShipServ bills to restore the Trade Business account and tell Agility when done. (status in open.md)
 - P-036 Show ShipServ notifications in the Tidal inbox once the business account is in place. (status in open.md)
 - P-097 Stop incoming inboxes and quotations until Friday. (status in open.md)
+- Q-062 Why did the confirmation reply from JP's Gmail still not auto-confirm? Kaushal asked whether the file was attached and the cause was not settled in the call. (status in open.md)
 
 ## History
+- 2026-11-03 R-211 raised: A way to confirm an order manually when the confirmation email is not recognized. Q-062 opened: Why did the confirmation reply from JP's Gmail still not auto-confirm? Kaushal asked whether the file was att...
 
 ## Related

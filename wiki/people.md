@@ -8,3 +8,4 @@
 - Vishal Mishra. Side: Agility (inferred from the hint list only; speaks only at L522). Role: Attendee, no discussion. Aliases: Vishal Mishra. [src: 2026-08-31-vendor-invoice-units-meat-boxes]
 - Preet Dave. Side: Agility (inferred from building the invoice number search and the boxes change (L37, L48)). Role: builds features, will test a format for Lawrence. Aliases: Preet Dave, Preet. [src: 2026-09-07-master-catalogue-case-pricing-review]
 - Deborah and Jp. Side: USC (inferred from describing USC's own suppliers, ships and vendor invoices (L142, L182); JP is addressed at L300). Role: USC testers and decision makers. Aliases: Deborah and Jp (one shared label). [src: 2026-09-08-master-catalog-vegetables-pack-conversions]
+- Nihar. Side: Agility (inferred from Kaushal saying Nihar asked him for scripts and videos (L584, L600)). Role: Wants USC videos and a client list for Singapore. Aliases: Nihar. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo]

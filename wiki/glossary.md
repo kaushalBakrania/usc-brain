@@ -79,6 +79,11 @@
 - Cost from the PO: label meaning the PO cost was kept because the vendor invoice price was the same. [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L267]
 - Change quantities: button on the confirmed order showing the quoted and final quantity. [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L241]
 - Destination: choice on vendor invoice upload between ship and company expense. [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L307]
+- 6 x 5 lb: a case of six packs of 5 lb each, 30 lb in all. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L45-47]
+- 1 x 30 lb, 1 x 50 lb: bulk case holding one pack. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L47-51]
+- Shrimp count (31 to 40, 16 to 20): pieces per pound. A smaller count means bigger shrimp. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L97]
+- Show only this: button that filters lines to those needing human review. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L132, L152-154]
+- Short supply: vendor delivered less than the PO quantity. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L286]
 
 ## USC terms
 - Assorted yoghurt, assorted cookies: items ordered without flavour; the supplier mixes flavours. [src: 2026-08-03-vendor-invoice-price-list-demo L151-153, L158, L164]
@@ -131,6 +136,9 @@
 - Price mod bills: transcript name for the vendor bills with only item codes and no description. Preet links them to PriceSmart ('Prize Smart'). [src: 2026-10-26-vendor-po-unit-change-rules L12, L15, L64]
 - Company expense: purchases for USC itself such as stationery, renovation, telephone and electricity, paid through payables and not billed to a vessel. [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L304-306]
 - Chicken leg quarters: item used as the quantity example (8 cases, 120 received, 125 ordered). [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L140]
+- Break a case: open a case and take out part of it. Deb avoids it. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L55, L61]
+- Stock man: USC staff who weighs and cuts items from stock. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L305]
+- Plus VAT: price excludes VAT and VAT is added. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L113]
 
 ## Suppliers
 - LJ Williams: supplies yoghurt (transcript also reads "LG" at L164). [src: 2026-08-03-vendor-invoice-price-list-demo L147, L153, L164]
@@ -167,6 +175,7 @@
 - Camacho Bros: supplier the PO was changed to; also spoken as Kamacha Brothers [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L254, L264]
 - Hako: tomato juice supplier; stored name unclear (Headco Private Limited on the invoice) [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L396-399]
 - DNM vegetables: vendor for the demo vendor PO (garbled) [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L144]
+- Trinidad Seafood: supplier whose price list with packaging Deb emailed. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L25]
 
 ## Vessels and ports
 - Corn ship: vessel name read as a bill line, spelled 'count ship', 'can't ship' and 'conship' elsewhere in the transcript [src: 2026-09-14-bug-review-bills-returns-pricing L127, L131, L188, L192]
@@ -178,3 +187,5 @@
 - MV Caribbean: vessel on the current client invoice (transcript: 'M.B. Caribbean') [src: 2026-10-20-client-invoice-cost-and-customs-review L94]
 - MV Atlantic trial: test vessel added for the demo [src: 2026-10-20-client-invoice-cost-and-customs-review L348]
 - Navi Moon (as transcribed, possibly garbled): the ship name shown in the demo. [src: 2026-10-21-cost-price-order-flow-walkthrough L124]
+- Moonshine: name used for the demo order, exact meaning unclear. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L345]
+- Singapore: market Agility is targeting next. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L594-595]
