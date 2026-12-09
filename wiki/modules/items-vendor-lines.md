@@ -25,6 +25,10 @@
 - Per kg, pound, liter and gallon price columns exist. [src: 2026-09-14-bug-review-bills-returns-pricing L135]
 - Produce prices from bills are kept in the master file so Agility can see price movement. [src: 2026-09-14-bug-review-bills-returns-pricing L213]
 - Produce prices change daily, while other items change about every two to four months. [src: 2026-09-14-bug-review-bills-returns-pricing L217]
+- Item memory stores the pack unit per vendor item, so the fix is needed only once. [src: 2026-09-14-price-rule-keywords-pack-unit-review L197]
+- Item memory has a screen listing the items saved per vendor, shown for Albrosco. [src: 2026-09-14-price-rule-keywords-pack-unit-review L207]
+- Albrosco invoices give CS counts with no unit size, so Deborah enters sizes herself. [src: 2026-09-14-price-rule-keywords-pack-unit-review L178]
+- The DNM price list is uploaded to the master catalog every month. [src: 2026-09-14-price-rule-keywords-pack-unit-review L14]
 
 ## Requirements
 - R-001 Assorted items are one item in stock, on the client invoice and in the generator, even though supplier lines carry flavours (example: 10 vanilla, 10 chocolate, 5 other = 30 packs shown as one line). (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L149-153, L158-160]
@@ -34,7 +38,9 @@
 - R-040 Box counts must not appear in the master catalogue. (first raised 2026-09-07, last 2026-09-07, 1 meeting) [src: 2026-09-07-master-catalogue-case-pricing-review L51]
 - R-041 In the master catalogue the case, pound and kg choice must show the correct price for what an RFQ asks. (first raised 2026-09-07, last 2026-09-07, 1 meeting) [src: 2026-09-07-master-catalogue-case-pricing-review L122]
 - R-044 Freeze the item name column in the master catalog so it stays visible while scrolling right. (first raised 2026-09-08, last 2026-09-08, 1 meeting) [src: 2026-09-08-master-catalog-vegetables-pack-conversions L62]
-- R-053 Show packaging in the master catalogue so users do not open each item. (first raised 2026-09-14, last 2026-09-14, 1 meeting) [src: 2026-09-14-bug-review-bills-returns-pricing L121]
+- R-053 Show packaging in the master catalogue so users do not open each item. (first raised 2026-09-14, last 2026-09-14, 2 meetings) [src: 2026-09-14-bug-review-bills-returns-pricing L121; 2026-09-14-price-rule-keywords-pack-unit-review L82]
+- R-058 A generic keyword (for example instant noodles) should group different brands and packs of the same product. (first raised 2026-09-14, last 2026-09-14, 1 meeting) [src: 2026-09-14-price-rule-keywords-pack-unit-review L57-63]
+- R-059 If a vendor's monthly prices are unchanged, USC wants to keep the current price list for the next month without a new upload. (first raised 2026-09-14, last 2026-09-14, 1 meeting) [src: 2026-09-14-price-rule-keywords-pack-unit-review L14]
 
 ## Open
 - Q-003 OPEN How to build assorted items. P-001 OPEN Agility plan due 2026-08-04. See [open.md](../open.md).
@@ -47,8 +53,10 @@
 - Q-020 When a re-uploaded cost is the same, does anything move into previous cost? Deborah was unsure. (status in open.md)
 - P-042 Upload more items to see how previous cost behaves. (status in open.md)
 - Q-022 For a non produce item such as ketchup, does a bill or return slip update the item price? Preet asked for watermelon and ketchup. Deborah's reply for ketchup is garbled in the transcript. (status in open.md)
+- P-051 Add the case column Deborah asked for. (status in open.md)
 
 ## History
+- 2026-09-14 R-058 raised: A generic keyword (for example instant noodles) should group different brands and packs of the same product. R-059 raised: If a vendor's monthly prices are unchanged, USC wants to keep the current price list for the next month witho...
 - 2026-09-14 R-053 raised: Show packaging in the master catalogue so users do not open each item. Q-022 opened: For a non produce item such as ketchup, does a bill or return slip update the item price? Preet asked for wat...
 - 2026-09-08 R-044 raised: Freeze the item name column in the master catalog so it stays visible while scrolling right. Q-020 opened: When a re-uploaded cost is the same, does anything move into previous cost? Deborah was unsure.
 - 2026-09-07 D-016 agreed: The master catalogue keeps one row per supplier per item, with the latest date. Same supplier, item and price is shown ... [src: 2026-09-07-master-catalogue-case-pricing-review L137] D-017 agreed: Box counts are removed from master catalogue item names and kept in a separate field. [src: 2026-09-07-master-catalogue-case-pricing-review L47] R-040 raised: Box counts must not appear in the master catalogue. R-041 raised: In the master catalogue the case, pound and kg choice must show the correct price for what an RFQ asks.

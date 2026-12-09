@@ -19,6 +19,11 @@
 - Catalogue prices are in TT dollars; when an RFQ is made the rate at that time is captured. The rest of the sentence is garbled. [src: 2026-09-08-master-catalog-vegetables-pack-conversions L125]
 - D-027 2026-09-14 Quotes for produce use the monthly price list, not the latest bill price. Bill prices of produce are still kept in the master file to track price changes. [src: 2026-09-14-bug-review-bills-returns-pricing L213, L219]
 - The monthly price list USC loads is a little higher than the actual price. [src: 2026-09-14-bug-review-bills-returns-pricing L222]
+- D-028 2026-09-14 Quotes for vegetables from DNM use the last updated price, not the cheaper one. A newly uploaded price list replaces the price. [src: 2026-09-14-price-rule-keywords-pack-unit-review L19-20]
+- D-029 2026-09-14 When several brands share one keyword, the quote uses the last updated price rather than the cheapest. Deborah agreed with 'I think last updated'. [src: 2026-09-14-price-rule-keywords-pack-unit-review L68-71]
+- The app currently picks the lowest price when an item has several suppliers. [src: 2026-09-14-price-rule-keywords-pack-unit-review L17]
+- Today the app compares update dates and picks the cheaper price when the gap is small. Preet says it can be changed to always use the latest date. [src: 2026-09-14-price-rule-keywords-pack-unit-review L34]
+- Staff sometimes call suppliers to confirm stock and lose out when the cheapest one is out. [src: 2026-09-14-price-rule-keywords-pack-unit-review L76]
 
 ## Requirements
 - R-008 The client sees description, unit of measure, quantity, unit price, extension and remarks. Staff also see source (which supplier's price) and last updated. (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L281-295]
@@ -27,13 +32,18 @@
 - R-034 The quote list must show vessel name and client name, plus an order category (food, cabin, safety, bonded). (first raised 2026-09-04, last 2026-09-04, 1 meeting) [src: 2026-09-04-case-counts-po-linking-shipserv L240]
 - R-042 When a client asks for whole cases, the quote uses the case price. (first raised 2026-09-07, last 2026-09-07, 1 meeting) [src: 2026-09-07-master-catalogue-case-pricing-review L93]
 - R-055 USC loads an updated monthly price list into the system and quotes use it. (first raised 2026-09-14, last 2026-09-14, 1 meeting) [src: 2026-09-14-bug-review-bills-returns-pricing L222]
+- R-056 The most recent price should be treated as the most accurate price for quoting. (first raised 2026-09-14, last 2026-09-14, 1 meeting) [src: 2026-09-14-price-rule-keywords-pack-unit-review L52]
+- R-057 When a supplier price rises, USC wants to keep quoting on the higher price rather than drop and take a loss. (first raised 2026-09-14, last 2026-09-14, 1 meeting) [src: 2026-09-14-price-rule-keywords-pack-unit-review L10-12]
 
 ## Open
 - Q-004 OPEN Client export versus internal view. Q-005 OPEN Missing remark. P-004, P-005 OPEN. See [open.md](../open.md).
 - Q-013 How will the order category be known for a quote, given RFQ emails may not always name it? (status in open.md)
 - P-035 Enter more vendor invoices and test a small RFQ between today and tomorrow. (status in open.md)
+- Q-023 Which price should be used for the same item from several suppliers: always the latest, or the cheaper one when update dates are close? Preet will try approaches and report back. (status in open.md)
+- P-048 Try two or three different approaches to the price selection rule and report back to Deborah. (status in open.md)
 
 ## History
+- 2026-09-14 D-028 agreed: Quotes for vegetables from DNM use the last updated price, not the cheaper one. A newly uploaded price list replaces th... [src: 2026-09-14-price-rule-keywords-pack-unit-review L19-20] D-029 agreed: When several brands share one keyword, the quote uses the last updated price rather than the cheapest. Deborah agreed w... [src: 2026-09-14-price-rule-keywords-pack-unit-review L68-71] R-056 raised: The most recent price should be treated as the most accurate price for quoting. R-057 raised: When a supplier price rises, USC wants to keep quoting on the higher price rather than drop and take a loss. Q-023 opened: Which price should be used for the same item from several suppliers: always the latest, or the cheaper one wh...
 - 2026-09-14 D-027 agreed: Quotes for produce use the monthly price list, not the latest bill price. Bill prices of produce are still kept in the ... [src: 2026-09-14-bug-review-bills-returns-pricing L213, L219] R-055 raised: USC loads an updated monthly price list into the system and quotes use it.
 - 2026-09-07 R-042 raised: When a client asks for whole cases, the quote uses the case price.
 - 2026-09-04 R-034 raised: The quote list must show vessel name and client name, plus an order category (food, cabin, safety, bonded). Q-013 opened: How will the order category be known for a quote, given RFQ emails may not always name it?

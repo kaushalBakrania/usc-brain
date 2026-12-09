@@ -36,6 +36,14 @@
 - PriceSmart bills list item codes only. [src: 2026-09-14-bug-review-bills-returns-pricing L150]
 - PriceSmart bills also have no packaging information. [src: 2026-09-14-bug-review-bills-returns-pricing L152]
 - USC staff look up a PriceSmart code on the website to get the full description. [src: 2026-09-14-bug-review-bills-returns-pricing L158]
+- D-030 2026-09-14 The vendor name on a vendor invoice will come from the registered Vendor list, not the extracted name. [src: 2026-09-14-price-rule-keywords-pack-unit-review L123-125]
+- An invoice number can be corrected after the invoice is in inventory, and the master catalog is updated. [src: 2026-09-14-price-rule-keywords-pack-unit-review L95]
+- After inventory, quantity changes are not allowed and price cannot be changed from the invoice. Cosmetic fields can be changed. [src: 2026-09-14-price-rule-keywords-pack-unit-review L97-99]
+- Header fields like company name or address can be changed after inventory, but not the line calculations. [src: 2026-09-14-price-rule-keywords-pack-unit-review L176-177]
+- The extracted vendor name showed as Deal Foods although the correct vendor already exists in the list. [src: 2026-09-14-price-rule-keywords-pack-unit-review L119]
+- The app warns when an invoice number is already stored. [src: 2026-09-14-price-rule-keywords-pack-unit-review L130]
+- A pack size change made on an invoice already in inventory does not change the master catalog. [src: 2026-09-14-price-rule-keywords-pack-unit-review L175]
+- Deborah finds prices calculate right on uploaded invoices when the case pack size is stated. [src: 2026-09-14-price-rule-keywords-pack-unit-review L148]
 
 ## Requirements
 - R-003 USC wants vendor invoices linked to client invoice numbers (U0001 and up), shown both ways, so it can see where a purchase went. (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L65-70, L130-134]
@@ -62,8 +70,14 @@
 - P-024 Make the validation pop-up readable so items are not blurred behind it. (status in open.md)
 - Q-021 Can Agility connect to the PriceSmart website so a code on a bill pulls its full description? (status in open.md)
 - P-044 Send the file of PriceSmart item codes so Agility can upload it. (status in open.md)
+- Q-024 Why did the system say an invoice number already existed when the invoice dates were different? Is it a bug? (status in open.md)
+- P-049 Fix the bugs Deborah listed, look into the duplicate invoice number case, and go through them one by one tomorrow. (status in open.md)
+- P-050 Fix the bug so the vendor name comes from the registered Vendor list. (status in open.md)
+- P-052 Try the PriceSmart bill Deborah mentioned on Agility's side tomorrow. (status in open.md)
+- P-053 Upload a bill (words garbled in the transcript) and show it at tomorrow's meeting. (status in open.md)
 
 ## History
+- 2026-09-14 D-030 agreed: The vendor name on a vendor invoice will come from the registered Vendor list, not the extracted name. [src: 2026-09-14-price-rule-keywords-pack-unit-review L123-125] Q-024 opened: Why did the system say an invoice number already existed when the invoice dates were different? Is it a bug?
 - 2026-09-14 R-050 raised: Header totals at the top right of a vendor bill should be the figures printed on the bill. R-052 raised: PriceSmart bills need their item codes matched to descriptions and packaging, so these items and codes must b... Q-021 opened: Can Agility connect to the PriceSmart website so a code on a bill pulls its full description?
 - 2026-09-08 D-020 agreed: The Confirm and sync to inventory button is not shown for that supplier, so its goods never enter stock. [src: 2026-09-08-master-catalog-vegetables-pack-conversions L175-177] R-047 raised: At vendor invoice upload, record how it is paid (charge account, check, debit, credit card, cash) so a charge...
 - 2026-09-04 D-012 replaces D-008. [src: 2026-09-04-case-counts-po-linking-shipserv L139] D-013 agreed: Vendor invoices get a dropdown to assign them to a client order by vessel name, so they appear on the vendor PO page. [src: 2026-09-04-case-counts-po-linking-shipserv L167, L261] R-028 raised: Vendor invoice assignment should offer vessel name, not only client name. R-035 raised: The validation pop-up must leave the item names readable so each message can be checked without closing it. R-036 raised: Show a note on the screen explaining the copy and paste keyboard shortcuts.

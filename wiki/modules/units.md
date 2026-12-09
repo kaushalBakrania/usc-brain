@@ -37,6 +37,8 @@
 - D-024 2026-09-14 1 gallon is fixed at 4 liters, with no option to change it. [src: 2026-09-14-bug-review-bills-returns-pricing L143-146]
 - USC counts 1 gallon as 4 liters. Kaushal noted US and UK gallons differ and the app keeps one fixed value. [src: 2026-09-14-bug-review-bills-returns-pricing L141-145]
 - USC uses 2.21 lb per kg. [src: 2026-09-14-bug-review-bills-returns-pricing L48]
+- A pack unit like CS10PK cannot be converted, so the app needs the pack unit to be case. [src: 2026-09-14-price-rule-keywords-pack-unit-review L209]
+- Kaushal queried the unit GR (gram) and asked to use the standard unit instead; the replacement is garbled as 'T' in the transcript. [src: 2026-09-14-price-rule-keywords-pack-unit-review L187-189]
 
 ## Requirements
 - R-014 The system should calculate the per kg price itself when the line is entered in kg, instead of staff dividing by hand. (first raised 2026-08-20, last 2026-08-20, 1 meeting) [src: 2026-08-20-vendor-bill-units-per-case-review L183]
@@ -45,6 +47,8 @@
 - R-045 A unit changed on a vendor invoice (for example box to pound) must carry across to the master catalog automatically. (first raised 2026-09-08, last 2026-09-08, 1 meeting) [src: 2026-09-08-master-catalog-vegetables-pack-conversions L92-94, L100]
 - R-048 Prices that should be equal for the same item (per kg against per LB, as discussed) must match up. (first raised 2026-09-08, last 2026-09-08, 1 meeting) [src: 2026-09-08-master-catalog-vegetables-pack-conversions L86]
 - R-054 Show item prices per kg, pound, liter and gallon. (first raised 2026-09-14, last 2026-09-14, 1 meeting) [src: 2026-09-14-bug-review-bills-returns-pricing L135]
+- R-061 The system should alert Deborah when an invoice lacks case packaging so she can check the master file packing. (first raised 2026-09-14, last 2026-09-14, 1 meeting) [src: 2026-09-14-price-rule-keywords-pack-unit-review L212-214]
+- R-062 Staff should not have to open each conversion to check it. Deborah wants conversions remembered. (first raised 2026-09-14, last 2026-09-14, 1 meeting) [src: 2026-09-14-price-rule-keywords-pack-unit-review L160]
 
 ## Open
 - P-010 Look into converting the per case price to a per kg price automatically. (status in open.md)
@@ -58,8 +62,10 @@
 - Q-017 Why did the pound unit set on the vendor invoice not transfer to the master catalog? Kaushal suspected timing of the push and later said it needs investigating. (status in open.md)
 - Q-018 Why do two prices that should match differ by a few cents (transcribed as 2750 and 2755)? (status in open.md)
 - P-037 Investigate why the pound unit entered on a vendor invoice did not reach the master catalog. (status in open.md)
+- Q-025 Can the system alert Deborah to check the master file when a vendor invoice lacks proper case packaging? No answer was given. (status in open.md)
 
 ## History
+- 2026-09-14 R-061 raised: The system should alert Deborah when an invoice lacks case packaging so she can check the master file packing. R-062 raised: Staff should not have to open each conversion to check it. Deborah wants conversions remembered. Q-025 opened: Can the system alert Deborah to check the master file when a vendor invoice lacks proper case packaging? No a...
 - 2026-09-14 D-023 replaces D-015. [src: 2026-09-14-bug-review-bills-returns-pricing L42-44] D-024 agreed: 1 gallon is fixed at 4 liters, with no option to change it. [src: 2026-09-14-bug-review-bills-returns-pricing L143-146] R-054 raised: Show item prices per kg, pound, liter and gallon.
 - 2026-09-08 D-021 agreed: Pack conversions stay as the vendor supplied them on the invoice (for example 30 stays 30). Do not edit the conversion ... [src: 2026-09-08-master-catalog-vegetables-pack-conversions L263] D-022 agreed: The same product with a different pack size from a different vendor is a separate item and a separate stock line (24 do... [src: 2026-09-08-master-catalog-vegetables-pack-conversions L262-263, L267] R-045 raised: A unit changed on a vendor invoice (for example box to pound) must carry across to the master catalog automat... R-048 raised: Prices that should be equal for the same item (per kg against per LB, as discussed) must match up. Q-017 opened: Why did the pound unit set on the vendor invoice not transfer to the master catalog? Kaushal suspected timing... Q-018 opened: Why do two prices that should match differ by a few cents (transcribed as 2750 and 2755)?
 - 2026-09-04 D-015 agreed: Agility will use 2.2 as the pounds to kg factor, matching USC's usual rate; Deborah's own figure was also heard as 2.21. [src: 2026-09-04-case-counts-po-linking-shipserv L383] Q-015 opened: How many decimal places should converted kg weights keep? Deborah said four or five, Kaushal said two, and no...

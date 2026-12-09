@@ -34,6 +34,7 @@
 - Adds up (green indicator): shown on a vendor bill only when all line totals match [src: 2026-09-14-bug-review-bills-returns-pricing L65]
 - Fallback totals: the system calculates header totals from the lines when the AI cannot find them on the bill [src: 2026-09-14-bug-review-bills-returns-pricing L75]
 - Return receipt: record that returns part of a received quantity and removes its price and quantity [src: 2026-09-14-bug-review-bills-returns-pricing L203]
+- Keywords: a column in the master catalog (Deborah's 'go to the right') proposed for a generic name like instant noodles. [src: 2026-09-14-price-rule-keywords-pack-unit-review L57-63]
 
 ## USC terms
 - Assorted yoghurt, assorted cookies: items ordered without flavour; the supplier mixes flavours. [src: 2026-08-03-vendor-invoice-price-list-demo L151-153, L158, L164]
@@ -52,6 +53,8 @@
 - Charge account: a supplier or client invoice paid later, 30 days in Deborah's example (L182). [src: 2026-09-08-master-catalog-vegetables-pack-conversions L182]
 - Internal credit note: credit USC raises itself for a short delivery before or without a supplier credit note [src: 2026-09-14-bug-review-bills-returns-pricing L208-210]
 - Monthly price list: standard price list USC loads each month and uses for quotes (named with 'Dylan' in the transcript, unclear who) [src: 2026-09-14-bug-review-bills-returns-pricing L215, L219]
+- DNM: supplier whose monthly price list covers vegetables (spelling as in transcript). [src: 2026-09-14-price-rule-keywords-pack-unit-review L13-15]
+- Case packaging: how many packs in a case and their size, for example 12 by 400 gram. [src: 2026-09-14-price-rule-keywords-pack-unit-review L82]
 
 ## Suppliers
 - LJ Williams: supplies yoghurt (transcript also reads "LG" at L164). [src: 2026-08-03-vendor-invoice-price-list-demo L147, L153, L164]
@@ -67,6 +70,9 @@
 - AMCO: supplier whose large bill lost its bottom totals on scan (Kaushal reads it as 'Alstance Marketing') [src: 2026-09-14-bug-review-bills-returns-pricing L54, L59-60]
 - PriceSmart: shown as 'price month' or 'price mod' in the transcript. Its bills show item codes only [src: 2026-09-14-bug-review-bills-returns-pricing L148-150]
 - Massey stores: spelling as transcribed, named with PriceSmart as a hard bill type [src: 2026-09-14-bug-review-bills-returns-pricing L102]
+- Albrosco: supplier whose invoices give CS counts without unit sizes (spelled El Brosco, Albrusco, Alberosco in the transcript). [src: 2026-09-14-price-rule-keywords-pack-unit-review L29, L42, L178]
+- Deal Foods Enterprises: vendor wrongly shown on an invoice instead of the correct seafood vendor. [src: 2026-09-14-price-rule-keywords-pack-unit-review L111-119]
+- Fun men chicken: a brand of instant noodles used as the example; ramen is another brand of the same product. [src: 2026-09-14-price-rule-keywords-pack-unit-review L17, L55-57]
 
 ## Vessels and ports
 - Corn ship: vessel name read as a bill line, spelled 'count ship', 'can't ship' and 'conship' elsewhere in the transcript [src: 2026-09-14-bug-review-bills-returns-pricing L127, L131, L188, L192]

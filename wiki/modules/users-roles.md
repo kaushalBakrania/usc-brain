@@ -4,10 +4,12 @@
 
 ## Requirements
 - R-021 Not everyone should have access to the inventory and master file. (first raised 2026-08-31, last 2026-08-31, 1 meeting) [src: 2026-08-31-vendor-invoice-units-meat-boxes L23]
+- R-060 Only people with permission should be able to edit the master file, because wrong edits would break pricing. (first raised 2026-09-14, last 2026-09-14, 1 meeting) [src: 2026-09-14-price-rule-keywords-pack-unit-review L214]
 
 ## Open
 
 ## History
+- 2026-09-14 R-060 raised: Only people with permission should be able to edit the master file, because wrong edits would break pricing.
 - 2026-08-31 R-021 raised: Not everyone should have access to the inventory and master file.
 
 ## Related

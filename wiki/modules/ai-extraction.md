@@ -15,6 +15,7 @@
 - Other suppliers are computerized and cannot easily change their invoice layout. [src: 2026-09-07-master-catalogue-case-pricing-review L197]
 - The system now skips text that clearly matches a known vessel name instead of reading it as a line item. [src: 2026-09-14-bug-review-bills-returns-pricing L129]
 - The vessel name line item shifted prices onto the line below on the watermelon bill. [src: 2026-09-14-bug-review-bills-returns-pricing L189]
+- The invoice number was extracted wrongly on one invoice and Deborah did not notice it. [src: 2026-09-14-price-rule-keywords-pack-unit-review L90]
 
 ## Requirements
 - None recorded yet.

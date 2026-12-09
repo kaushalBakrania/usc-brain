@@ -23,6 +23,9 @@
 - Q-020 2026-09-08 OPEN When a re-uploaded cost is the same, does anything move into previous cost? Deborah was unsure. Asked by Deborah and Jp. [src: 2026-09-08-master-catalog-vegetables-pack-conversions L204]
 - Q-021 2026-09-14 OPEN Can Agility connect to the PriceSmart website so a code on a bill pulls its full description? Asked by Deborah. [src: 2026-09-14-bug-review-bills-returns-pricing L158]
 - Q-022 2026-09-14 OPEN For a non produce item such as ketchup, does a bill or return slip update the item price? Preet asked for watermelon and ketchup. Deborah's reply for ketchup is garbled in the transcript. Asked by Preet Dave. [src: 2026-09-14-bug-review-bills-returns-pricing L216]
+- Q-023 2026-09-14 OPEN Which price should be used for the same item from several suppliers: always the latest, or the cheaper one when update dates are close? Preet will try approaches and report back. Asked by Preet Dave. [src: 2026-09-14-price-rule-keywords-pack-unit-review L48-50]
+- Q-024 2026-09-14 OPEN Why did the system say an invoice number already existed when the invoice dates were different? Is it a bug? Asked by Deborah. [src: 2026-09-14-price-rule-keywords-pack-unit-review L130]
+- Q-025 2026-09-14 OPEN Can the system alert Deborah to check the master file when a vendor invoice lacks proper case packaging? No answer was given. Asked by Deborah. [src: 2026-09-14-price-rule-keywords-pack-unit-review L162]
 
 ## Promises: Agility owes USC
 - P-001 2026-08-03 Agility to USC: plan for assorted items, tomorrow (2026-08-04). Kaushal. OPEN [src: 2026-08-03-vendor-invoice-price-list-demo L167-169]
@@ -59,6 +62,11 @@
 - P-045 2026-09-14 Agility to USC: Kaushal Bakrania: Upload the fixes for the reported bugs to the production system. OPEN [src: 2026-09-14-bug-review-bills-returns-pricing L175]
 - P-046 2026-09-14 Agility to USC: Preet Dave: Add comments on bug entries so USC can read replies on the bug page (stated as planned). OPEN [src: 2026-09-14-bug-review-bills-returns-pricing L18]
 - P-047 2026-09-14 Agility to USC: Kaushal Bakrania: A return receipt gives a credit in accounts payable (Kaushal said 'a credit note or something'). OPEN [src: 2026-09-14-bug-review-bills-returns-pricing L205]
+- P-048 2026-09-14 Agility to USC: Preet Dave: Try two or three different approaches to the price selection rule and report back to Deborah. OPEN [src: 2026-09-14-price-rule-keywords-pack-unit-review L48]
+- P-049 2026-09-14 Agility to USC: Kaushal Bakrania: Fix the bugs Deborah listed, look into the duplicate invoice number case, and go through them one by one tomorrow. Due 2026-09-15. OPEN [src: 2026-09-14-price-rule-keywords-pack-unit-review L137, L219]
+- P-050 2026-09-14 Agility to USC: Kaushal Bakrania: Fix the bug so the vendor name comes from the registered Vendor list. OPEN [src: 2026-09-14-price-rule-keywords-pack-unit-review L123]
+- P-051 2026-09-14 Agility to USC: Kaushal Bakrania: Add the case column Deborah asked for. OPEN [src: 2026-09-14-price-rule-keywords-pack-unit-review L79]
+- P-052 2026-09-14 Agility to USC: Kaushal Bakrania: Try the PriceSmart bill Deborah mentioned on Agility's side tomorrow. Due 2026-09-15. OPEN [src: 2026-09-14-price-rule-keywords-pack-unit-review L222-223]
 
 ## Promises: USC owes Agility
 - P-008 2026-08-03 USC to Agility: Deborah to use the vendor invoice module for two or three days and send any additions. OPEN [src: 2026-08-03-vendor-invoice-price-list-demo L174-175]
@@ -74,3 +82,4 @@
 - P-042 2026-09-08 USC to Agility: Deborah and Jp: Upload more items to see how previous cost behaves. OPEN [src: 2026-09-08-master-catalog-vegetables-pack-conversions L204]
 - P-043 2026-09-08 USC to Agility: Deborah and Jp: Try the system and test RFQs and vendor invoices as much as possible; Deborah agreed at L317. OPEN [src: 2026-09-08-master-catalog-vegetables-pack-conversions L315-317]
 - P-044 2026-09-14 USC to Agility: Deborah: Send the file of PriceSmart item codes so Agility can upload it. Due 2026-09-14. OPEN [src: 2026-09-14-bug-review-bills-returns-pricing L152]
+- P-053 2026-09-14 USC to Agility: Deborah: Upload a bill (words garbled in the transcript) and show it at tomorrow's meeting. Due 2026-09-15. OPEN [src: 2026-09-14-price-rule-keywords-pack-unit-review L222]
