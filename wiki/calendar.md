@@ -1,6 +1,7 @@
 # Calendar
 
 ## 2026-10
+- 2026-10-29 | USC feedback on client invoice, inventory, confirmed order | test feedback and Q&A | Deborah (USC) went through her bug reports with Kaushal and Preet (Agility). Vendor invoice cost missed the client invoice because item names had to ... | [summary](meetings/2026-10-29-client-invoice-cost-quantity-inventory-review.md)
 - 2026-10-26 | Vendor PO unit changes and bill uploads | check-in | Short call between Jp and Preet Dave. Jp checked whether the code-only (PriceSmart) vendor bills were uploaded and deployed. Preet was pretty sure th... | [summary](meetings/2026-10-26-vendor-po-unit-change-rules.md)
 - 2026-10-23 | Case conversion bug and vendor invoice price demo | test feedback and demo | Preet showed the fixes for USC's two logged bugs: description and packing columns are on the client invoice, the TT cost price column comes with the ... | [summary](meetings/2026-10-23-case-conversion-vendor-invoice-price-demo.md)
 - 2026-10-21 | Cost price fix status and order flow walkthrough | check-in and process walkthrough | Agility said the fix that carries the vendor invoice cost price into the client invoice is on QA but not in production, and everything is pushed on F... | [summary](meetings/2026-10-21-cost-price-order-flow-walkthrough.md)

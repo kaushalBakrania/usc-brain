@@ -63,6 +63,7 @@
 - D-019 2026-09-08 Items from the vegetable supplier (transcribed as Dylan Martinez, DM vegetables) are assigned straight to a ship and bypass inventory. [src: 2026-09-08-master-catalog-vegetables-pack-conversions L156-160]
 - D-054 2026-09-30 Once stock is in inventory the quantity is locked; to change it, make a vendor return. [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L478-481]
 - D-059 2026-10-05 Pantry and ship chandlery stock will be kept as two separate inventories. Deborah agreed. [src: 2026-10-05-live-rfq-ifs-pricing-plan L25-26]
+- D-089 2026-10-29 Case conversion changes are allowed but apply only to goods that come in later, not to stock already in inventory. Deborah agreed. [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L187-188]
 
 ## items-vendor-lines
 - D-011 2026-08-31 The same item in different packaging is kept as separate rows, and the quotation generator shows the other packaging as an option. [src: 2026-08-31-vendor-invoice-units-meat-boxes L220]
@@ -76,6 +77,7 @@
 - D-062 2026-10-12 Frozen items get a frozen keyword (frozen, FZ or DF) in the catalogue keywords; items without it are treated as fresh. [src: 2026-10-12-test-quote-po-client-invoice-review L185-189]
 - D-079 2026-10-20 A confirmed and synced vendor invoice updates the master catalog price, and the next quotation uses that price. [src: 2026-10-20-client-invoice-cost-and-customs-review L147]
 - D-084 2026-10-23 When a supplier has an item that is not in the catalogue, pack info is added by hand on the PO. The later vendor invoice upload adds the item to the master catalogue. [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L267-269]
+- D-088 2026-10-29 Agility will drop the exact word-for-word item name match as the way vendor invoice cost reaches the client invoice, shipping Friday 2026-10-30. The replacement matching rule was not stated. [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L44, L46]
 
 ## confirmed-order
 - D-014 2026-09-04 Quote, confirmed order and vendor PO lists drop the email column and show client, vessel, category and the confirm order number instead of the quotation number. [src: 2026-09-04-case-counts-po-linking-shipserv L255, L259]
@@ -91,6 +93,7 @@
 
 ## users-roles
 - D-045 2026-09-24 Changes by non-admin users go to Review for admin approval. Admin changes apply directly to the master catalog. [src: 2026-09-24-quotation-price-vat-bill-status L349]
+- D-090 2026-10-29 Agility builds roles, access and review last, after the functionality is right. [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L205-207]
 
 ## data-migration
 - D-056 2026-10-05 Agility will delete the stale quotations, confirm orders and vendor POs and keep the master catalog, removing its double and wrong entries. Deborah agreed. [src: 2026-10-05-live-rfq-ifs-pricing-plan L297-300]
@@ -100,6 +103,7 @@
 - D-060 2026-10-05 USC will hold its own RFQ testing until the Friday session while Agility cleans the system; Deborah agreed. [src: 2026-10-05-live-rfq-ifs-pricing-plan L323-324]
 - D-064 2026-10-12 Change requests beyond the list Kaushal noted today go in through the report-a-bug screen. [src: 2026-10-12-test-quote-po-client-invoice-review L589-590]
 - D-082 2026-10-21 USC keeps testing the system before Friday; Agility agreed it helps both sides. [src: 2026-10-21-cost-price-order-flow-walkthrough L135-137]
+- D-091 2026-10-29 The Friday 2026-10-30 demo is moved 30 minutes earlier, to start at 9 o'clock. USC agreed. [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L313-322]
 
 ## order-workspace
 - D-065 2026-10-13 Build a one-page order view (RFQ email, quotation, confirmed order, POs, vendor invoices, client invoice at high level, detail pages separate). Deborah agreed in reply, though her lines are garbled. [src: 2026-10-13-client-invoice-feedback-confirm-test L81-82, L118-120]

@@ -17,10 +17,13 @@
 - D-082 2026-10-21 USC keeps testing the system before Friday; Agility agreed it helps both sides. [src: 2026-10-21-cost-price-order-flow-walkthrough L135-137]
 - An in-app copilot help bot at the bottom left answers common how-to questions. [src: 2026-10-21-cost-price-order-flow-walkthrough L42-46]
 - Agility tests each change by priority, then runs an end-to-end test of the whole system at the end of the day. [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L336]
+- D-091 2026-10-29 The Friday 2026-10-30 demo is moved 30 minutes earlier, to start at 9 o'clock. USC agreed. [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L313-322]
+- In the bug report page, the details tab holds the screenshot and the conversation tab holds the replies. [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L34]
 
 ## Requirements
 - R-019 Deborah wants a status column on her Google Sheet showing which issues are completed. (first raised 2026-08-20, last 2026-08-20, 1 meeting) [src: 2026-08-20-vendor-bill-units-per-case-review L598]
 - R-115 Deborah wants the system live as soon as possible so USC depends less on individual staff. (first raised 2026-10-05, last 2026-10-05, 1 meeting) [src: 2026-10-05-live-rfq-ifs-pricing-plan L132]
+- R-200 A walkthrough video once the app is finished, so staff can learn from it. (first raised 2026-10-29, last 2026-10-29, 1 meeting) [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L300]
 
 ## Open
 - P-012 Most of the changes discussed this week go live in production the next day. (status in open.md)
@@ -47,8 +50,13 @@
 - P-140 Test the system today and tomorrow and report on Friday. (status in open.md)
 - P-143 Push the discussed changes to master within minutes of the call. (status in open.md)
 - P-148 Test the system end to end over the weekend. (status in open.md)
+- P-154 Give USC a full end-to-end walkthrough on Friday. (status in open.md)
+- P-162 Record the walkthrough video and share it so USC can show it to employees. (status in open.md)
+- P-163 Review all her reported bugs and Agility's answers in the report bug section. (status in open.md)
+- P-164 Be available for the Friday demo; Jp said that sounds good. (status in open.md)
 
 ## History
+- 2026-10-29 D-091 agreed: The Friday 2026-10-30 demo is moved 30 minutes earlier, to start at 9 o'clock. USC agreed. [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L313-322] R-200 raised: A walkthrough video once the app is finished, so staff can learn from it.
 - 2026-10-21 D-082 agreed: USC keeps testing the system before Friday; Agility agreed it helps both sides. [src: 2026-10-21-cost-price-order-flow-walkthrough L135-137]
 - 2026-10-12 D-064 agreed: Change requests beyond the list Kaushal noted today go in through the report-a-bug screen. [src: 2026-10-12-test-quote-po-client-invoice-review L589-590]
 - 2026-10-05 D-057 agreed: USC and Agility will run two RFQs through the full process live on Friday 2026-10-09. [src: 2026-10-05-live-rfq-ifs-pricing-plan L326-327] D-060 agreed: USC will hold its own RFQ testing until the Friday session while Agility cleans the system; Deborah agreed. [src: 2026-10-05-live-rfq-ifs-pricing-plan L323-324] R-115 raised: Deborah wants the system live as soon as possible so USC depends less on individual staff.

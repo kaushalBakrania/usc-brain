@@ -88,6 +88,7 @@
 - R-178 The ounce is always the solid ounce: 16 ounces equals 454 grams, even when converting to litres. (first raised 2026-10-23, last 2026-10-23, 1 meeting) [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L381]
 - R-179 An item must be able to hold ounces and grams together, because some suppliers book in imperial and some in metric. (first raised 2026-10-23, last 2026-10-23, 1 meeting) [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L386-390]
 - R-189 The system should work out item quantities from the pack or case conversion so a vendor price that does not add up can be checked. The audio is garbled. (first raised 2026-10-26, last 2026-10-26, 1 meeting) [src: 2026-10-26-vendor-po-unit-change-rules L34-37]
+- R-195 When an order is smaller than a whole case of a slow-moving item, USC sends the whole case; the system should point it out and USC decides. (first raised 2026-10-29, last 2026-10-29, 1 meeting) [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L160]
 
 ## Open
 - P-010 Look into converting the per case price to a per kg price automatically. (status in open.md)
@@ -110,6 +111,7 @@
 - P-153 Retest the Friday and today's fixes once Agility says they are corrected. (status in open.md)
 
 ## History
+- 2026-10-29 R-195 raised: When an order is smaller than a whole case of a slow-moving item, USC sends the whole case; the system should...
 - 2026-10-26 D-086 agreed: Solid items get a conversion: kg to grams and grams to ounces, using the earlier formula. Jp accepted this. [src: 2026-10-26-vendor-po-unit-change-rules L31-32] R-189 raised: The system should work out item quantities from the pack or case conversion so a vendor price that does not a... Q-059 opened: What is the solution for converting ounces to litres? Preet answered for solid items only (kg to grams to oun...
 - 2026-10-23 R-176 raised: Weight based requests (kg, oz, g) must convert to a case quantity automatically, as the price conversion alre... R-177 raised: Include weights in the case split logic (transcript is garbled). R-178 raised: The ounce is always the solid ounce: 16 ounces equals 454 grams, even when converting to litres. R-179 raised: An item must be able to hold ounces and grams together, because some suppliers book in imperial and some in m...
 - 2026-10-16 D-070 agreed: Pieces, tins, cans, jars and bottles are treated as the same as pieces automatically, so a price set per can also works... [src: 2026-10-16-quote-to-invoice-test-walkthrough L183-189] D-071 agreed: Case and box are not treated as equal automatically. The user sets one case equals one box on the item when needed. [src: 2026-10-16-quote-to-invoice-test-walkthrough L152-156] R-146 raised: Keep the unit list short and let case mean a whole case. R-147 raised: Let the master file say that one bottle equals one pack, one can equals one tin, one case equals one box, per...

@@ -38,7 +38,7 @@
 - Q-035 2026-09-30 OPEN When the vendor's credit note arrives as well as USC's own debit note, are the two merged or attached together? Asked by JP. [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L549]
 - Q-036 2026-09-30 OPEN JP was unsure whether, once the real vendor invoice arrives from the supplier, it still has to be uploaded to inventory; the answer given was only about test invoices. Asked by JP. [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L777]
 - Q-037 2026-10-05 OPEN How will purchases that are not for the ship (office, vehicles, online grocery) be handled? Deborah did not know and asked Agility to create something. Asked by Deborah. [src: 2026-10-05-live-rfq-ifs-pricing-plan L22]
-- Q-038 2026-10-05 OPEN If Deborah enters prices for the missing items, will they go on the review so USC can compare them? Asked by Deborah. [src: 2026-10-05-live-rfq-ifs-pricing-plan L90]
+- Q-038 2026-10-05 ANSWERED 2026-10-29 by 2026-10-29-client-invoice-cost-quantity-inventory-review L195 If Deborah enters prices for the missing items, will they go on the review so USC can compare them? Asked by Deborah. [src: 2026-10-05-live-rfq-ifs-pricing-plan L90]
 - Q-039 2026-10-05 OPEN On Friday, check whether the vendor POs use the supplier's preferred units, and the same for client documents (wording garbled). Asked by Kaushal. [src: 2026-10-05-live-rfq-ifs-pricing-plan L307-309]
 - Q-040 2026-10-05 OPEN Deborah had not looked at whether the RFQ screen already shows a markup percentage over cost; Kaushal began to say it is in the RFQ (cut off). Asked by Deborah. [src: 2026-10-05-live-rfq-ifs-pricing-plan L252-253]
 - Q-041 2026-10-12 OPEN How should a 25 kg request be quoted and bought when the vendor sells 10 kg bags and the PO needs whole bags? Asked by Kaushal Bakrania. [src: 2026-10-12-test-quote-po-client-invoice-review L209]
@@ -61,6 +61,7 @@
 - Q-058 2026-10-26 OPEN Were the code-only vendor bills uploaded? Preet first said he had to check, then said he was pretty sure they are done and deployed. Asked by Jp. [src: 2026-10-26-vendor-po-unit-change-rules L12-15]
 - Q-059 2026-10-26 OPEN What is the solution for converting ounces to litres? Preet answered for solid items only (kg to grams to ounces), so liquids are not clearly covered. Asked by Jp. [src: 2026-10-26-vendor-po-unit-change-rules L30-31]
 - Q-060 2026-10-26 OPEN Can the price mod bill shown today be uploaded? Preet said it should work and to try it with a quotation or two. Asked by Jp. [src: 2026-10-26-vendor-po-unit-change-rules L64-65]
+- Q-061 2026-10-29 OPEN Who should see the profit margin on the client invoice: everyone, or only owners and managers? Asked by Deborah Abraham. [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L67-69]
 
 ## Promises: Agility owes USC
 - P-001 2026-08-03 Agility to USC: plan for assorted items, tomorrow (2026-08-04). Kaushal. OPEN [src: 2026-08-03-vendor-invoice-price-list-demo L167-169]
@@ -171,6 +172,15 @@
 - P-150 2026-10-26 Agility to USC: Preet Dave: Check whether the code-only vendor bill uploads are deployed. OPEN [src: 2026-10-26-vendor-po-unit-change-rules L13]
 - P-151 2026-10-26 Agility to USC: Preet Dave: Push the Friday fixes to master once QA testing is done, in about a day. Conditional on the tests passing. Due 2026-10-27. OPEN [src: 2026-10-26-vendor-po-unit-change-rules L61]
 - P-152 2026-10-26 Agility to USC: Preet Dave: Update Jp as soon as the team is happy with the changes and pushes them. OPEN [src: 2026-10-26-vendor-po-unit-change-rules L71]
+- P-154 2026-10-29 Agility to USC: Kaushal Bakrania: Give USC a full end-to-end walkthrough on Friday. Due 2026-10-30. OPEN [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L32]
+- P-155 2026-10-29 Agility to USC: Kaushal Bakrania: Push all the changes (including the name match change) on Friday. Due 2026-10-30. OPEN [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L46]
+- P-156 2026-10-29 Agility to USC: Kaushal Bakrania: Have the client module and the full RFQ, confirmed order, Vendor PO and client invoice journey sorted by Friday (inventory not included). Due 2026-10-30. OPEN [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L210-213]
+- P-157 2026-10-29 Agility to USC: Kaushal Bakrania: Look into the client invoice billing the ordered quantity instead of the vendor invoice quantity. OPEN [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L120-122]
+- P-158 2026-10-29 Agility to USC: Kaushal Bakrania: Agreed to the red/green cost colours on the client invoice (transcript reads 'definitely'); no date given. OPEN [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L127-130]
+- P-159 2026-10-29 Agility to USC: Kaushal Bakrania: Add the selling price in USD and TT to the confirmed order. OPEN [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L229]
+- P-160 2026-10-29 Agility to USC: Kaushal Bakrania: Carry the RFQ internal remarks forward to the confirmed order. OPEN [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L253]
+- P-161 2026-10-29 Agility to USC: Kaushal Bakrania: Finish the inventory module, expected next week (stated as 'should'). OPEN [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L213]
+- P-162 2026-10-29 Agility to USC: Kaushal Bakrania: Record the walkthrough video and share it so USC can show it to employees. OPEN [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L295]
 
 ## Promises: USC owes Agility
 - P-008 2026-08-03 USC to Agility: Deborah to use the vendor invoice module for two or three days and send any additions. OPEN [src: 2026-08-03-vendor-invoice-price-list-demo L174-175]
@@ -218,3 +228,5 @@
 - P-148 2026-10-23 USC to Agility: Deborah: Test the system end to end over the weekend. Due 2026-10-25. OPEN [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L339]
 - P-149 2026-10-23 USC to Agility: JP: Enter the Hako vendor manually for now and report the vendor creation glitch as a bug. OPEN [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L412]
 - P-153 2026-10-26 USC to Agility: Jp: Retest the Friday and today's fixes once Agility says they are corrected. OPEN [src: 2026-10-26-vendor-po-unit-change-rules L60]
+- P-163 2026-10-29 USC to Agility: Deborah Abraham: Review all her reported bugs and Agility's answers in the report bug section. OPEN [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L256]
+- P-164 2026-10-29 USC to Agility: Jp: Be available for the Friday demo; Jp said that sounds good. Due 2026-10-30. OPEN [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L283-286]

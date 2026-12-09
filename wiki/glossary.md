@@ -75,6 +75,10 @@
 - Window P.O. and window invoice: transcript errors for vendor PO and vendor invoice [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L128, L192]
 - Vendor PO: the purchase order sent to a vendor. The transcript also shows 'window PO', 'vendor appeal', 'vendor peers' and 'vendor views', probably garbled forms (inferred). [src: 2026-10-26-vendor-po-unit-change-rules L39, L44, L46, L53, L56]
 - QA branch: Agility's test branch where fixes are tested before they are pushed to master. [src: 2026-10-26-vendor-po-unit-change-rules L61]
+- Internal remarks: an RFQ column only USC sees; it is not sent to the supplier or client. [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L252]
+- Cost from the PO: label meaning the PO cost was kept because the vendor invoice price was the same. [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L267]
+- Change quantities: button on the confirmed order showing the quoted and final quantity. [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L241]
+- Destination: choice on vendor invoice upload between ship and company expense. [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L307]
 
 ## USC terms
 - Assorted yoghurt, assorted cookies: items ordered without flavour; the supplier mixes flavours. [src: 2026-08-03-vendor-invoice-price-list-demo L151-153, L158, L164]
@@ -125,6 +129,8 @@
 - Markup 30%: default markup below which a price is flagged for review [src: 2026-10-20-client-invoice-cost-and-customs-review L218]
 - Captain America: name of the test order and client invoice used in the demo (unclear if a vessel) [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L64, L254]
 - Price mod bills: transcript name for the vendor bills with only item codes and no description. Preet links them to PriceSmart ('Prize Smart'). [src: 2026-10-26-vendor-po-unit-change-rules L12, L15, L64]
+- Company expense: purchases for USC itself such as stationery, renovation, telephone and electricity, paid through payables and not billed to a vessel. [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L304-306]
+- Chicken leg quarters: item used as the quantity example (8 cases, 120 received, 125 ordered). [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L140]
 
 ## Suppliers
 - LJ Williams: supplies yoghurt (transcript also reads "LG" at L164). [src: 2026-08-03-vendor-invoice-price-list-demo L147, L153, L164]

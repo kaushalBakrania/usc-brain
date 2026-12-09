@@ -63,6 +63,8 @@
 - The vendor invoice price also goes to the master catalogue for items other than vegetables (Preet agreed). [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L229-230]
 - The stored vendor name can differ from the name on the vendor invoice (Headco Private Limited), so the match fails. [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L399]
 - A vendor option with no price for the item cannot be selected on the quotation line. [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L397]
+- D-088 2026-10-29 Agility will drop the exact word-for-word item name match as the way vendor invoice cost reaches the client invoice, shipping Friday 2026-10-30. The replacement matching rule was not stated. [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L44, L46]
+- Vendor invoice cost reached the client invoice only when the item name matched word by word, case included. [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L44]
 
 ## Requirements
 - R-001 Assorted items are one item in stock, on the client invoice and in the generator, even though supplier lines carry flavours (example: 10 vanilla, 10 chocolate, 5 other = 30 packs shown as one line). (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L149-153, L158-160]
@@ -111,8 +113,10 @@
 - Q-057 Preet has to check why some vendor prices (older, two to three months) were picked ahead of others. Transcript is garbled. (status in open.md)
 - P-147 Improve vendor name matching and look into the Hako vendor problem. (status in open.md)
 - P-149 Enter the Hako vendor manually for now and report the vendor creation glitch as a bug. (status in open.md)
+- P-155 Push all the changes (including the name match change) on Friday. (status in open.md)
 
 ## History
+- 2026-10-29 D-088 agreed: Agility will drop the exact word-for-word item name match as the way vendor invoice cost reaches the client invoice, sh... [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L44, L46]
 - 2026-10-23 D-084 agreed: When a supplier has an item that is not in the catalogue, pack info is added by hand on the PO. The later vendor invoic... [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L267-269] Q-056 opened: Why does the PO screen say Hako is not a vendor, and why does creating the vendor say it may already exist? P... Q-057 opened: Preet has to check why some vendor prices (older, two to three months) were picked ahead of others. Transcrip...
 - 2026-10-20 D-079 agreed: A confirmed and synced vendor invoice updates the master catalog price, and the next quotation uses that price. [src: 2026-10-20-client-invoice-cost-and-customs-review L147]
 - 2026-10-12 D-062 agreed: Frozen items get a frozen keyword (frozen, FZ or DF) in the catalogue keywords; items without it are treated as fresh. [src: 2026-10-12-test-quote-po-client-invoice-review L185-189] R-116 raised: Clicking the source invoice shown on a master catalog price should open that vendor invoice directly, instead... R-118 raised: Pack size should not be written in catalogue item names.

@@ -20,6 +20,10 @@
 - A new confirmed order checks inventory first. [src: 2026-10-21-cost-price-order-flow-walkthrough L144]
 - Confirming a vendor invoice adds its items to inventory. [src: 2026-10-21-cost-price-order-flow-walkthrough L153]
 - Inventory takes the price from the vendor invoice that was just confirmed. [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L210]
+- D-089 2026-10-29 Case conversion changes are allowed but apply only to goods that come in later, not to stock already in inventory. Deborah agreed. [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L187-188]
+- Uploading a vendor invoice and syncing it puts the goods into inventory in cases with their units. [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L171]
+- Changing a case conversion in the master catalogue leaves inventory out of line with the bill. [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L171-173]
+- Inventory work is on hold pending a decision on case conversion changes. [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L175]
 
 ## Requirements
 - R-004 Weight lines: cases differ in weight (9.5 to 10.1 kg), so allocate to a vessel by the actual weighed quantity; the balance stays for the next vessel (100 kg: 50.1 to one ship, 49.9 to the next). (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L72-83]
@@ -37,8 +41,10 @@
 - P-041 Put vegetables through the system to see how the direct-to-ship flow works. (status in open.md)
 - Q-048 How should stock and POs handle goods taken from other vessels' stock to cover a late delivery: a transfer, or buying back? (status in open.md)
 - P-124 Look at how to handle goods borrowed between vessels and get back to Deborah. (status in open.md)
+- P-161 Finish the inventory module, expected next week (stated as 'should'). (status in open.md)
 
 ## History
+- 2026-10-29 D-089 agreed: Case conversion changes are allowed but apply only to goods that come in later, not to stock already in inventory. Debo... [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L187-188]
 - 2026-10-16 R-151 raised: Allow moving goods from one vessel to another vessel and replacing them later. Q-048 opened: How should stock and POs handle goods taken from other vessels' stock to cover a late delivery: a transfer, o...
 - 2026-10-05 D-059 agreed: Pantry and ship chandlery stock will be kept as two separate inventories. Deborah agreed. [src: 2026-10-05-live-rfq-ifs-pricing-plan L25-26] R-108 raised: Pantry purchases must be kept separate from ship chandlery stock.
 - 2026-09-30 D-054 agreed: Once stock is in inventory the quantity is locked; to change it, make a vendor return. [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L478-481]

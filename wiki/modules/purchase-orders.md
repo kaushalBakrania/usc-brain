@@ -32,6 +32,7 @@
 - Changing the unit on the vendor PO changes the quantity. [src: 2026-10-26-vendor-po-unit-change-rules L39]
 - Per Preet, quantity calculation from conversions is already in place in the vendor PO view, with the new conversion to be added. [src: 2026-10-26-vendor-po-unit-change-rules L37-39]
 - Admin-side items, such as the vendor PO side, can be changed to whatever USC wants. [src: 2026-10-26-vendor-po-unit-change-rules L46]
+- A Vendor PO has an invoice reconciliation section; attached vendor invoices are listed there with a link to each. [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L84]
 
 ## Requirements
 - R-026 On a PO, pre-packed goods such as macaroni need the pack size so the vendor sends the right size. (first raised 2026-08-31, last 2026-08-31, 1 meeting) [src: 2026-08-31-vendor-invoice-units-meat-boxes L445]

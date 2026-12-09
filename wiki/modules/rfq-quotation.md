@@ -82,6 +82,8 @@
 - Unit conversion is available throughout the quotation and is easy to change. [src: 2026-10-21-cost-price-order-flow-walkthrough L176]
 - A quotation re-uploaded the next day was corrected automatically with the fixes made the day before. [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L440-442]
 - USC cannot change a client's units to packs on a quotation when the client asks for cans or tins. [src: 2026-10-26-vendor-po-unit-change-rules L44]
+- Each RFQ has an internal remarks column that only USC sees. [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L252]
+- The review section is still being built. [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L191]
 
 ## Requirements
 - R-008 The client sees description, unit of measure, quantity, unit price, extension and remarks. Staff also see source (which supplier's price) and last updated. (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L281-295]
@@ -144,6 +146,7 @@
 - P-100 Compare Tidal's quote for the live RFQ with the live quote USC made and report which prices differ. (status in open.md)
 - P-102 Send Agility the information on JP's vessel quotations (what exactly is unclear). (status in open.md)
 - P-123 Check whether the change match prompt after replacing a line is a glitch. (status in open.md)
+- P-156 Have the client module and the full RFQ, confirmed order, Vendor PO and client invoice journey sorted by Friday (inventory not included). (status in open.md)
 
 ## History
 - 2026-10-26 R-187 raised: On a client quotation the client's own units must stay. USC cannot switch them to packs when the client asks ...

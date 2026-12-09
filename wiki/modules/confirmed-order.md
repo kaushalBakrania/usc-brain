@@ -18,6 +18,9 @@
 - The confirmed order page has a Generate Vendor POs button that creates the vendor POs for the items required. [src: 2026-10-21-cost-price-order-flow-walkthrough L68]
 - If the inbox does not pick up the client confirmation, staff can change the quotation status and click confirm order by hand. [src: 2026-10-21-cost-price-order-flow-walkthrough L112]
 - The confirmed order has to be in the client's own units, so vendor PO unit changes are put back to client units there. [src: 2026-10-26-vendor-po-unit-change-rules L40]
+- The confirmed order shows TT cost, USD cost and total cost but no selling price. [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L229]
+- The supplier can be changed on the confirmed order row before POs are sent. [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L240]
+- A change quantities button on the confirmed order shows what was quoted and the final quantity. [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L241]
 
 ## Requirements
 - None recorded yet.
@@ -29,6 +32,8 @@
 - R-145 Show a status per ship at a glance: POs issued and invoices received. (first raised 2026-10-16, last 2026-10-16, 1 meeting) [src: 2026-10-16-quote-to-invoice-test-walkthrough L21-28]
 - R-152 Show the vessel colour tag on confirmed orders so goods can be found in the warehouse by colour. (first raised 2026-10-16, last 2026-10-16, 1 meeting) [src: 2026-10-16-quote-to-invoice-test-walkthrough L535]
 - R-183 Two food orders from the same ship with overlapping items (for example crew and guests) must stay separate. (first raised 2026-10-23, last 2026-10-23, 1 meeting) [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L181-183]
+- R-196 Show the USD (and TT) selling price on the confirmed order. (first raised 2026-10-29, last 2026-10-29, 1 meeting) [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L224]
+- R-197 Show the RFQ internal remarks on the confirmed order, for USC only, never sent by email to the supplier or client. (first raised 2026-10-29, last 2026-10-29, 1 meeting) [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L248, L252]
 
 ## Open
 - None recorded yet.
@@ -38,8 +43,11 @@
 - P-115 Check why the test confirmation email did not create a confirmed order. (status in open.md)
 - Q-049 Is it feasible to link separate per-category invoices for one vessel delivery? (status in open.md)
 - P-122 Look into linking per-category invoices for one vessel and the same-vendor PO question, check with Kaushal, and report back on the next call. (status in open.md)
+- P-159 Add the selling price in USD and TT to the confirmed order. (status in open.md)
+- P-160 Carry the RFQ internal remarks forward to the confirmed order. (status in open.md)
 
 ## History
+- 2026-10-29 R-196 raised: Show the USD (and TT) selling price on the confirmed order. R-197 raised: Show the RFQ internal remarks on the confirmed order, for USC only, never sent by email to the supplier or cl...
 - 2026-10-23 R-183 raised: Two food orders from the same ship with overlapping items (for example crew and guests) must stay separate.
 - 2026-10-16 R-144 raised: Link or show side by side the separate invoices per goods category for one vessel delivery, so staff see ever... R-145 raised: Show a status per ship at a glance: POs issued and invoices received. R-152 raised: Show the vessel colour tag on confirmed orders so goods can be found in the warehouse by colour. Q-049 opened: Is it feasible to link separate per-category invoices for one vessel delivery?
 - 2026-10-13 R-143 raised: A client email confirming a quote should turn into a confirmed order that shows in Confirmed orders. Q-045 opened: Why did the confirmation email in the test not create a confirmed order, when internal tests did?
