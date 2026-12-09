@@ -21,6 +21,10 @@
 - Box counts are meant to stay out of the master catalogue and be limited to packing list style documents (rest of the line is garbled). [src: 2026-09-07-master-catalogue-case-pricing-review L52]
 - The master catalog no longer lists multiple entries for the same vendor. [src: 2026-09-08-master-catalog-vegetables-pack-conversions L16]
 - The master catalog item edit page shows per case, per dozen and per piece prices at the very bottom. [src: 2026-09-08-master-catalog-vegetables-pack-conversions L113-115]
+- The master catalogue has a packaging column to the right, next to the case prices. [src: 2026-09-14-bug-review-bills-returns-pricing L125]
+- Per kg, pound, liter and gallon price columns exist. [src: 2026-09-14-bug-review-bills-returns-pricing L135]
+- Produce prices from bills are kept in the master file so Agility can see price movement. [src: 2026-09-14-bug-review-bills-returns-pricing L213]
+- Produce prices change daily, while other items change about every two to four months. [src: 2026-09-14-bug-review-bills-returns-pricing L217]
 
 ## Requirements
 - R-001 Assorted items are one item in stock, on the client invoice and in the generator, even though supplier lines carry flavours (example: 10 vanilla, 10 chocolate, 5 other = 30 packs shown as one line). (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L149-153, L158-160]
@@ -30,6 +34,7 @@
 - R-040 Box counts must not appear in the master catalogue. (first raised 2026-09-07, last 2026-09-07, 1 meeting) [src: 2026-09-07-master-catalogue-case-pricing-review L51]
 - R-041 In the master catalogue the case, pound and kg choice must show the correct price for what an RFQ asks. (first raised 2026-09-07, last 2026-09-07, 1 meeting) [src: 2026-09-07-master-catalogue-case-pricing-review L122]
 - R-044 Freeze the item name column in the master catalog so it stays visible while scrolling right. (first raised 2026-09-08, last 2026-09-08, 1 meeting) [src: 2026-09-08-master-catalog-vegetables-pack-conversions L62]
+- R-053 Show packaging in the master catalogue so users do not open each item. (first raised 2026-09-14, last 2026-09-14, 1 meeting) [src: 2026-09-14-bug-review-bills-returns-pricing L121]
 
 ## Open
 - Q-003 OPEN How to build assorted items. P-001 OPEN Agility plan due 2026-08-04. See [open.md](../open.md).
@@ -41,8 +46,10 @@
 - P-032 Make the bug button, separate boxes column and invoice number search visible to USC by the next morning. (status in open.md)
 - Q-020 When a re-uploaded cost is the same, does anything move into previous cost? Deborah was unsure. (status in open.md)
 - P-042 Upload more items to see how previous cost behaves. (status in open.md)
+- Q-022 For a non produce item such as ketchup, does a bill or return slip update the item price? Preet asked for watermelon and ketchup. Deborah's reply for ketchup is garbled in the transcript. (status in open.md)
 
 ## History
+- 2026-09-14 R-053 raised: Show packaging in the master catalogue so users do not open each item. Q-022 opened: For a non produce item such as ketchup, does a bill or return slip update the item price? Preet asked for wat...
 - 2026-09-08 R-044 raised: Freeze the item name column in the master catalog so it stays visible while scrolling right. Q-020 opened: When a re-uploaded cost is the same, does anything move into previous cost? Deborah was unsure.
 - 2026-09-07 D-016 agreed: The master catalogue keeps one row per supplier per item, with the latest date. Same supplier, item and price is shown ... [src: 2026-09-07-master-catalogue-case-pricing-review L137] D-017 agreed: Box counts are removed from master catalogue item names and kept in a separate field. [src: 2026-09-07-master-catalogue-case-pricing-review L47] R-040 raised: Box counts must not appear in the master catalogue. R-041 raised: In the master catalogue the case, pound and kg choice must show the correct price for what an RFQ asks.
 - 2026-09-04 R-037 raised: Deborah wants to see all items from one vendor invoice together in the master catalog without checking each i... R-038 raised: Catalogue items need categories (chicken, beef, pork, deli, dairy, cheese) so price lists can be built by cat... Q-014 opened: How will master catalog items get categories when vendor invoices carry none?

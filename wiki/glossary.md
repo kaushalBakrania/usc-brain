@@ -31,6 +31,9 @@
 - Confirm and sync to inventory: vendor invoice action that adds its quantities into stock (L233). [src: 2026-09-08-master-catalog-vegetables-pack-conversions L233]
 - See all reported bugs: option that lists reported bugs with their status (L43). [src: 2026-09-08-master-catalog-vegetables-pack-conversions L43]
 - Conversion: how many pieces or dozens make one case, entered on the item and used to derive per case, dozen and piece prices (L117, L237). [src: 2026-09-08-master-catalog-vegetables-pack-conversions L117, L237]
+- Adds up (green indicator): shown on a vendor bill only when all line totals match [src: 2026-09-14-bug-review-bills-returns-pricing L65]
+- Fallback totals: the system calculates header totals from the lines when the AI cannot find them on the bill [src: 2026-09-14-bug-review-bills-returns-pricing L75]
+- Return receipt: record that returns part of a received quantity and removes its price and quantity [src: 2026-09-14-bug-review-bills-returns-pricing L203]
 
 ## USC terms
 - Assorted yoghurt, assorted cookies: items ordered without flavour; the supplier mixes flavours. [src: 2026-08-03-vendor-invoice-price-list-demo L151-153, L158, L164]
@@ -47,6 +50,8 @@
 - Andre: USC staff member (inferred) who summarizes the additional payments to verify. [src: 2026-09-04-case-counts-po-linking-shipserv L533]
 - Boxes logic: box counts inside item names such as '10 boxes', being removed from the master catalogue. [src: 2026-09-07-master-catalogue-case-pricing-review L46-48]
 - Charge account: a supplier or client invoice paid later, 30 days in Deborah's example (L182). [src: 2026-09-08-master-catalog-vegetables-pack-conversions L182]
+- Internal credit note: credit USC raises itself for a short delivery before or without a supplier credit note [src: 2026-09-14-bug-review-bills-returns-pricing L208-210]
+- Monthly price list: standard price list USC loads each month and uses for quotes (named with 'Dylan' in the transcript, unclear who) [src: 2026-09-14-bug-review-bills-returns-pricing L215, L219]
 
 ## Suppliers
 - LJ Williams: supplies yoghurt (transcript also reads "LG" at L164). [src: 2026-08-03-vendor-invoice-price-list-demo L147, L153, L164]
@@ -59,3 +64,9 @@
 - Lawrence Marketing (Lawrence): supplier with manual, handwritten invoices; shown as 'Lawrence marketer' at L42. [src: 2026-09-07-master-catalogue-case-pricing-review L42, L195-197]
 - ShipServ: portal where notifications arrive; shown as 'ship show' and 'SIP' in the transcript. [src: 2026-09-07-master-catalogue-case-pricing-review L202]
 - DM vegetables (transcribed as Dylan Martinez, DM vegetables): vegetable supplier whose goods go straight to a ship and skip inventory (L158). [src: 2026-09-08-master-catalog-vegetables-pack-conversions L158]
+- AMCO: supplier whose large bill lost its bottom totals on scan (Kaushal reads it as 'Alstance Marketing') [src: 2026-09-14-bug-review-bills-returns-pricing L54, L59-60]
+- PriceSmart: shown as 'price month' or 'price mod' in the transcript. Its bills show item codes only [src: 2026-09-14-bug-review-bills-returns-pricing L148-150]
+- Massey stores: spelling as transcribed, named with PriceSmart as a hard bill type [src: 2026-09-14-bug-review-bills-returns-pricing L102]
+
+## Vessels and ports
+- Corn ship: vessel name read as a bill line, spelled 'count ship', 'can't ship' and 'conship' elsewhere in the transcript [src: 2026-09-14-bug-review-bills-returns-pricing L127, L131, L188, L192]

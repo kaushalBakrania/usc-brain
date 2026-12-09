@@ -2,6 +2,7 @@
 
 ## rfq-quotation
 - D-001 2026-08-03 The client view of a price list shows the selling price only. No price-with-VAT column and no mention of VAT. [src: 2026-08-03-vendor-invoice-price-list-demo L215, L219-221, L228-229]
+- D-027 2026-09-14 Quotes for produce use the monthly price list, not the latest bill price. Bill prices of produce are still kept in the master file to track price changes. [src: 2026-09-14-bug-review-bills-returns-pricing L213, L219]
 
 ## vendor-bill
 - D-002 2026-08-03 Vendor invoice upload asks whether the goods go to inventory or to a vessel, and for a vessel whether one or several. Any quantity not assigned to a vessel goes to inventory. [src: 2026-08-03-vendor-invoice-price-list-demo L91-95, L102-103]
@@ -19,9 +20,11 @@
 - D-006 2026-08-20 Meats and fish sold by kg are entered in kg: units per case empty, unit size 1 kg, price per kg. [src: 2026-08-20-vendor-bill-units-per-case-review L177]
 - D-007 2026-08-20 For count items that vessels order by kg, Deborah will enter the weight of one pack as unit size in kg, and put the pack layout (for example 6 by 8 counts) in the description. [src: 2026-08-20-vendor-bill-units-per-case-review L362, L376]
 - D-010 2026-08-31 Unit size is a measurable unit (LBS, kg) and the line price is per pack unit (case, box). [src: 2026-08-31-vendor-invoice-units-meat-boxes L272-273, L349]
-- D-015 2026-09-04 Agility will use 2.2 as the pounds to kg factor, matching USC's usual rate; Deborah's own figure was also heard as 2.21. [src: 2026-09-04-case-counts-po-linking-shipserv L383]
+- ~~D-015 2026-09-04 Agility will use 2.2 as the pounds to kg factor, matching USC's usual rate; Deborah's own figure was also heard as 2.21.~~ REPLACED by D-023 on 2026-09-14 [src: 2026-09-04-case-counts-po-linking-shipserv L383]
 - D-021 2026-09-08 Pack conversions stay as the vendor supplied them on the invoice (for example 30 stays 30). Do not edit the conversion in the master catalog after stock is synced, because it will not reconcile. [src: 2026-09-08-master-catalog-vegetables-pack-conversions L263]
 - D-022 2026-09-08 The same product with a different pack size from a different vendor is a separate item and a separate stock line (24 dozen eggs versus 30 dozen eggs). [src: 2026-09-08-master-catalog-vegetables-pack-conversions L262-263, L267]
+- D-023 2026-09-14 1 kg is 2.21 lb. This is the value USC uses today. [src: 2026-09-14-bug-review-bills-returns-pricing L42-44]
+- D-024 2026-09-14 1 gallon is fixed at 4 liters, with no option to change it. [src: 2026-09-14-bug-review-bills-returns-pricing L143-146]
 
 ## stock-ledger
 - D-009 2026-08-20 For meat, the exact billed weight (38.7 kg), not the nominal 40 kg, goes into inventory. [src: 2026-08-20-vendor-bill-units-per-case-review L314-315]
@@ -37,3 +40,7 @@
 
 ## ai-extraction
 - D-018 2026-09-07 An agreed invoice format will be requested from Lawrence Marketing only, not from other suppliers. [src: 2026-09-07-master-catalogue-case-pricing-review L175]
+
+## returns
+- D-025 2026-09-14 A short delivery is handled with the existing return receipt: load the billed quantity, then return the missing quantity so its price and quantity are removed. [src: 2026-09-14-bug-review-bills-returns-pricing L203-208]
+- D-026 2026-09-14 A return caused by USC gets an internal credit note. When the supplier issues a credit note, USC uses the supplier's number. [src: 2026-09-14-bug-review-bills-returns-pricing L208-211]

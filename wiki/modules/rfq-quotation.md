@@ -17,6 +17,8 @@
 - The quote generator takes the case price times the number of cases. [src: 2026-09-07-master-catalogue-case-pricing-review L94]
 - RFQ pricing for an item uses the prices derived from its conversion; a unit of measure outside those cannot be priced. [src: 2026-09-08-master-catalog-vegetables-pack-conversions L121]
 - Catalogue prices are in TT dollars; when an RFQ is made the rate at that time is captured. The rest of the sentence is garbled. [src: 2026-09-08-master-catalog-vegetables-pack-conversions L125]
+- D-027 2026-09-14 Quotes for produce use the monthly price list, not the latest bill price. Bill prices of produce are still kept in the master file to track price changes. [src: 2026-09-14-bug-review-bills-returns-pricing L213, L219]
+- The monthly price list USC loads is a little higher than the actual price. [src: 2026-09-14-bug-review-bills-returns-pricing L222]
 
 ## Requirements
 - R-008 The client sees description, unit of measure, quantity, unit price, extension and remarks. Staff also see source (which supplier's price) and last updated. (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L281-295]
@@ -24,6 +26,7 @@
 - R-022 The quotation must show which packaging is used, because packaging changes the price and how it is bought from the supplier. (first raised 2026-08-31, last 2026-08-31, 1 meeting) [src: 2026-08-31-vendor-invoice-units-meat-boxes L234]
 - R-034 The quote list must show vessel name and client name, plus an order category (food, cabin, safety, bonded). (first raised 2026-09-04, last 2026-09-04, 1 meeting) [src: 2026-09-04-case-counts-po-linking-shipserv L240]
 - R-042 When a client asks for whole cases, the quote uses the case price. (first raised 2026-09-07, last 2026-09-07, 1 meeting) [src: 2026-09-07-master-catalogue-case-pricing-review L93]
+- R-055 USC loads an updated monthly price list into the system and quotes use it. (first raised 2026-09-14, last 2026-09-14, 1 meeting) [src: 2026-09-14-bug-review-bills-returns-pricing L222]
 
 ## Open
 - Q-004 OPEN Client export versus internal view. Q-005 OPEN Missing remark. P-004, P-005 OPEN. See [open.md](../open.md).
@@ -31,6 +34,7 @@
 - P-035 Enter more vendor invoices and test a small RFQ between today and tomorrow. (status in open.md)
 
 ## History
+- 2026-09-14 D-027 agreed: Quotes for produce use the monthly price list, not the latest bill price. Bill prices of produce are still kept in the ... [src: 2026-09-14-bug-review-bills-returns-pricing L213, L219] R-055 raised: USC loads an updated monthly price list into the system and quotes use it.
 - 2026-09-07 R-042 raised: When a client asks for whole cases, the quote uses the case price.
 - 2026-09-04 R-034 raised: The quote list must show vessel name and client name, plus an order category (food, cabin, safety, bonded). Q-013 opened: How will the order category be known for a quote, given RFQ emails may not always name it?
 - 2026-08-31 R-022 raised: The quotation must show which packaging is used, because packaging changes the price and how it is bought fro...

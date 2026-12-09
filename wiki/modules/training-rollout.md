@@ -17,6 +17,7 @@
 - P-031 Test the changes once they are pushed. (status in open.md)
 - P-040 Test the system this weekend and run more tests of the new behaviour. (status in open.md)
 - P-043 Try the system and test RFQs and vendor invoices as much as possible; Deborah agreed at L317. (status in open.md)
+- P-045 Upload the fixes for the reported bugs to the production system. (status in open.md)
 
 ## History
 - 2026-08-20 R-019 raised: Deborah wants a status column on her Google Sheet showing which issues are completed.

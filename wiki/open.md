@@ -19,8 +19,10 @@
 - Q-016 2026-09-07 OPEN Where should the weight and the case count go on Lawrence's invoice (left column or other column)? Preet has no definite answer yet. Asked by Deborah. [src: 2026-09-07-master-catalogue-case-pricing-review L192-193]
 - Q-017 2026-09-08 OPEN Why did the pound unit set on the vendor invoice not transfer to the master catalog? Kaushal suspected timing of the push and later said it needs investigating. Asked by Deborah and Jp. [src: 2026-09-08-master-catalog-vegetables-pack-conversions L74, L105]
 - Q-018 2026-09-08 OPEN Why do two prices that should match differ by a few cents (transcribed as 2750 and 2755)? Asked by Deborah and Jp. [src: 2026-09-08-master-catalog-vegetables-pack-conversions L84]
-- Q-019 2026-09-08 OPEN How should a refund or credit from a supplier be registered in the system? Deborah's current way is to correct the vendor invoice total by hand. Asked by Kaushal Bakrania. [src: 2026-09-08-master-catalog-vegetables-pack-conversions L165]
+- Q-019 2026-09-08 ANSWERED 2026-09-14 by 2026-09-14-bug-review-bills-returns-pricing L203-211 How should a refund or credit from a supplier be registered in the system? Deborah's current way is to correct the vendor invoice total by hand. Asked by Kaushal Bakrania. [src: 2026-09-08-master-catalog-vegetables-pack-conversions L165]
 - Q-020 2026-09-08 OPEN When a re-uploaded cost is the same, does anything move into previous cost? Deborah was unsure. Asked by Deborah and Jp. [src: 2026-09-08-master-catalog-vegetables-pack-conversions L204]
+- Q-021 2026-09-14 OPEN Can Agility connect to the PriceSmart website so a code on a bill pulls its full description? Asked by Deborah. [src: 2026-09-14-bug-review-bills-returns-pricing L158]
+- Q-022 2026-09-14 OPEN For a non produce item such as ketchup, does a bill or return slip update the item price? Preet asked for watermelon and ketchup. Deborah's reply for ketchup is garbled in the transcript. Asked by Preet Dave. [src: 2026-09-14-bug-review-bills-returns-pricing L216]
 
 ## Promises: Agility owes USC
 - P-001 2026-08-03 Agility to USC: plan for assorted items, tomorrow (2026-08-04). Kaushal. OPEN [src: 2026-08-03-vendor-invoice-price-list-demo L167-169]
@@ -54,6 +56,9 @@
 - P-037 2026-09-08 Agility to USC: Kaushal Bakrania: Investigate why the pound unit entered on a vendor invoice did not reach the master catalog. OPEN [src: 2026-09-08-master-catalog-vegetables-pack-conversions L304-306]
 - P-038 2026-09-08 Agility to USC: Kaushal Bakrania: Build the vegetable supplier rule: goods assigned straight to a ship, no inventory sync. OPEN [src: 2026-09-08-master-catalog-vegetables-pack-conversions L159]
 - P-039 2026-09-08 Agility to USC: Kaushal Bakrania: Keep building confirm order, vendor purchase order and client invoices (he also says 'four modules') while Deborah tests for about a week. OPEN [src: 2026-09-08-master-catalog-vegetables-pack-conversions L293]
+- P-045 2026-09-14 Agility to USC: Kaushal Bakrania: Upload the fixes for the reported bugs to the production system. OPEN [src: 2026-09-14-bug-review-bills-returns-pricing L175]
+- P-046 2026-09-14 Agility to USC: Preet Dave: Add comments on bug entries so USC can read replies on the bug page (stated as planned). OPEN [src: 2026-09-14-bug-review-bills-returns-pricing L18]
+- P-047 2026-09-14 Agility to USC: Kaushal Bakrania: A return receipt gives a credit in accounts payable (Kaushal said 'a credit note or something'). OPEN [src: 2026-09-14-bug-review-bills-returns-pricing L205]
 
 ## Promises: USC owes Agility
 - P-008 2026-08-03 USC to Agility: Deborah to use the vendor invoice module for two or three days and send any additions. OPEN [src: 2026-08-03-vendor-invoice-price-list-demo L174-175]
@@ -68,3 +73,4 @@
 - P-041 2026-09-08 USC to Agility: Deborah and Jp: Put vegetables through the system to see how the direct-to-ship flow works. OPEN [src: 2026-09-08-master-catalog-vegetables-pack-conversions L298]
 - P-042 2026-09-08 USC to Agility: Deborah and Jp: Upload more items to see how previous cost behaves. OPEN [src: 2026-09-08-master-catalog-vegetables-pack-conversions L204]
 - P-043 2026-09-08 USC to Agility: Deborah and Jp: Try the system and test RFQs and vendor invoices as much as possible; Deborah agreed at L317. OPEN [src: 2026-09-08-master-catalog-vegetables-pack-conversions L315-317]
+- P-044 2026-09-14 USC to Agility: Deborah: Send the file of PriceSmart item codes so Agility can upload it. Due 2026-09-14. OPEN [src: 2026-09-14-bug-review-bills-returns-pricing L152]

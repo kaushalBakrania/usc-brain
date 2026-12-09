@@ -1,12 +1,12 @@
-Next IDs: D-023 R-049 Q-021 P-044
+Next IDs: D-028 R-056 Q-023 P-048
 
 # Index
 
 ## Core pages
 - [overview.md](overview.md): current state of the project, one line per module and the top open issues.
 - [calendar.md](calendar.md): every meeting by month, newest first.
-- [decisions.md](decisions.md): every decision, grouped by module (D-001 to D-022).
-- [open.md](open.md): open questions and promises both ways (Q-001 to Q-020, P-001 to P-043).
+- [decisions.md](decisions.md): every decision, grouped by module (D-001 to D-027).
+- [open.md](open.md): open questions and promises both ways (Q-001 to Q-022, P-001 to P-047).
 - [people.md](people.md): everyone who speaks, side, role, speaker-label aliases.
 - [glossary.md](glossary.md): USC terms, product terms, supplier names.
 - [log.md](log.md): append-only list of operations.
@@ -19,6 +19,7 @@ Next IDs: D-023 R-049 Q-021 P-044
 - [meetings/2026-09-04-case-counts-po-linking-shipserv.md](meetings/2026-09-04-case-counts-po-linking-shipserv.md): Case counts, order linking, ShipServ account
 - [meetings/2026-09-07-master-catalogue-case-pricing-review.md](meetings/2026-09-07-master-catalogue-case-pricing-review.md): Master catalogue pricing and Lawrence invoice format
 - [meetings/2026-09-08-master-catalog-vegetables-pack-conversions.md](meetings/2026-09-08-master-catalog-vegetables-pack-conversions.md): USC and Tidal master catalog test feedback
+- [meetings/2026-09-14-bug-review-bills-returns-pricing.md](meetings/2026-09-14-bug-review-bills-returns-pricing.md): Bug page walkthrough and vendor bill feedback
 
 ## Modules
 - [modules/vendor-bill.md](modules/vendor-bill.md): vendor invoice upload, allocation to inventory or vessel, links to client invoices.
@@ -38,6 +39,7 @@ Next IDs: D-023 R-049 Q-021 P-044
 - [modules/portals-inbox.md](modules/portals-inbox.md): created 2026-09-04.
 - [modules/pantry.md](modules/pantry.md): created 2026-09-04.
 - [modules/returns.md](modules/returns.md): created 2026-09-08.
+- [modules/reports.md](modules/reports.md): created 2026-09-14.
 
 ## Specs and prep
 - None yet.

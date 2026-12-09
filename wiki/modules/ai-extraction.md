@@ -13,10 +13,13 @@
 - D-018 2026-09-07 An agreed invoice format will be requested from Lawrence Marketing only, not from other suppliers. [src: 2026-09-07-master-catalogue-case-pricing-review L175]
 - Lawrence usually writes the weight on the left and the box count in the centre, but one bill put the case in the quantity. [src: 2026-09-07-master-catalogue-case-pricing-review L188]
 - Other suppliers are computerized and cannot easily change their invoice layout. [src: 2026-09-07-master-catalogue-case-pricing-review L197]
+- The system now skips text that clearly matches a known vessel name instead of reading it as a line item. [src: 2026-09-14-bug-review-bills-returns-pricing L129]
+- The vessel name line item shifted prices onto the line below on the watermelon bill. [src: 2026-09-14-bug-review-bills-returns-pricing L189]
 
 ## Requirements
 - None recorded yet.
 - R-043 The word 'case' should be taken out of the item description on Lawrence bills and placed in its own place. (first raised 2026-09-07, last 2026-09-07, 1 meeting) [src: 2026-09-07-master-catalogue-case-pricing-review L185]
+- R-051 A vessel name must not become a bill line, and a wrong line must be deletable. (first raised 2026-09-14, last 2026-09-14, 1 meeting) [src: 2026-09-14-bug-review-bills-returns-pricing L129]
 
 ## Open
 - Q-001 OPEN Very long receipts. See [open.md](../open.md).
@@ -25,6 +28,7 @@
 - P-034 Talk to Lawrence about the invoice format (inferred from the combined label 'Deborah and Jp'). (status in open.md)
 
 ## History
+- 2026-09-14 R-051 raised: A vessel name must not become a bill line, and a wrong line must be deletable.
 - 2026-09-07 D-018 agreed: An agreed invoice format will be requested from Lawrence Marketing only, not from other suppliers. [src: 2026-09-07-master-catalogue-case-pricing-review L175] R-043 raised: The word 'case' should be taken out of the item description on Lawrence bills and placed in its own place. Q-016 opened: Where should the weight and the case count go on Lawrence's invoice (left column or other column)? Preet has ...
 - 2026-08-03 First meeting: confidence score and verify demoed. [src: 2026-08-03-vendor-invoice-price-list-demo L136-147]
 

@@ -30,6 +30,12 @@
 - A vendor invoice can be edited by changing quantities and pressing save. [src: 2026-09-08-master-catalog-vegetables-pack-conversions L173]
 - Invoice payment status is set in Accounts, which sits just under Inventory in the menu. [src: 2026-09-08-master-catalog-vegetables-pack-conversions L187-189]
 - A charge account supplier invoice means USC pays after 30 days. [src: 2026-09-08-master-catalog-vegetables-pack-conversions L182]
+- The green adds up indicator shows only when all line totals match. [src: 2026-09-14-bug-review-bills-returns-pricing L65]
+- The subtotal, tax, discount, shipping and grand total at the top are what the AI extracted from the bill. [src: 2026-09-14-bug-review-bills-returns-pricing L67]
+- A bill too big for one photo must be split into photos and combined into one PDF. [src: 2026-09-14-bug-review-bills-returns-pricing L95]
+- PriceSmart bills list item codes only. [src: 2026-09-14-bug-review-bills-returns-pricing L150]
+- PriceSmart bills also have no packaging information. [src: 2026-09-14-bug-review-bills-returns-pricing L152]
+- USC staff look up a PriceSmart code on the website to get the full description. [src: 2026-09-14-bug-review-bills-returns-pricing L158]
 
 ## Requirements
 - R-003 USC wants vendor invoices linked to client invoice numbers (U0001 and up), shown both ways, so it can see where a purchase went. (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L65-70, L130-134]
@@ -41,6 +47,8 @@
 - R-035 The validation pop-up must leave the item names readable so each message can be checked without closing it. (first raised 2026-09-04, last 2026-09-04, 1 meeting) [src: 2026-09-04-case-counts-po-linking-shipserv L308]
 - R-036 Show a note on the screen explaining the copy and paste keyboard shortcuts. (first raised 2026-09-04, last 2026-09-04, 1 meeting) [src: 2026-09-04-case-counts-po-linking-shipserv L324]
 - R-047 At vendor invoice upload, record how it is paid (charge account, check, debit, credit card, cash) so a charge account goes straight to charge. (first raised 2026-09-08, last 2026-09-08, 1 meeting) [src: 2026-09-08-master-catalog-vegetables-pack-conversions L184-192]
+- R-050 Header totals at the top right of a vendor bill should be the figures printed on the bill. (first raised 2026-09-14, last 2026-09-14, 1 meeting) [src: 2026-09-14-bug-review-bills-returns-pricing L56]
+- R-052 PriceSmart bills need their item codes matched to descriptions and packaging, so these items and codes must be entered in the system. (first raised 2026-09-14, last 2026-09-14, 1 meeting) [src: 2026-09-14-bug-review-bills-returns-pricing L152]
 
 ## Open
 - Q-001 OPEN Very long receipts. See [open.md](../open.md).
@@ -52,8 +60,11 @@
 - P-021 Add a notes field beside the item name for case counts that shows on client invoices and packing lists. (status in open.md)
 - P-022 Add the dropdown to assign vendor invoices to a vessel and show them on the vendor PO page. (status in open.md)
 - P-024 Make the validation pop-up readable so items are not blurred behind it. (status in open.md)
+- Q-021 Can Agility connect to the PriceSmart website so a code on a bill pulls its full description? (status in open.md)
+- P-044 Send the file of PriceSmart item codes so Agility can upload it. (status in open.md)
 
 ## History
+- 2026-09-14 R-050 raised: Header totals at the top right of a vendor bill should be the figures printed on the bill. R-052 raised: PriceSmart bills need their item codes matched to descriptions and packaging, so these items and codes must b... Q-021 opened: Can Agility connect to the PriceSmart website so a code on a bill pulls its full description?
 - 2026-09-08 D-020 agreed: The Confirm and sync to inventory button is not shown for that supplier, so its goods never enter stock. [src: 2026-09-08-master-catalog-vegetables-pack-conversions L175-177] R-047 raised: At vendor invoice upload, record how it is paid (charge account, check, debit, credit card, cash) so a charge...
 - 2026-09-04 D-012 replaces D-008. [src: 2026-09-04-case-counts-po-linking-shipserv L139] D-013 agreed: Vendor invoices get a dropdown to assign them to a client order by vessel name, so they appear on the vendor PO page. [src: 2026-09-04-case-counts-po-linking-shipserv L167, L261] R-028 raised: Vendor invoice assignment should offer vessel name, not only client name. R-035 raised: The validation pop-up must leave the item names readable so each message can be checked without closing it. R-036 raised: Show a note on the screen explaining the copy and paste keyboard shortcuts.
 - 2026-08-31 R-020 raised: Deborah wants staff to be able to fix unit terms at invoice upload instead of the administrator editing the m... R-024 raised: Deborah expected a warning to check an entry that was stored with the wrong unit, and got none.
