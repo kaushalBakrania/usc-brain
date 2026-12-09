@@ -1,6 +1,7 @@
 # Calendar
 
 ## 2026-09
+- 2026-09-24 | Quotation price transfer and vendor bill review | test feedback and demo | Agility says the earlier asks are built (supplier dropdown with magnifier button, packaging column, vendor bill changes) and walks USC through the ve... | [summary](meetings/2026-09-24-quotation-price-vat-bill-status.md)
 - 2026-09-22 | Quotation Item Picker, Catalog Approval and Returns | demo and test feedback | JP and Deborah (USC) reviewed the quotation item picker with Kaushal (Agility). They want pack and case size shown, the ship's item name kept, and th... | [summary](meetings/2026-09-22-quotation-picker-catalog-approval-returns.md)
 - 2026-09-17 | Vendor invoice fixes, pack sizes and PriceSmart | test feedback | Deborah and JP went through problems found while uploading vendor invoices: edits not reaching the master file, wrong units per case giving wrong pac... | [summary](meetings/2026-09-17-vendor-invoice-fixes-pricesmart-codes.md)
 - 2026-09-14 | Price rules, keywords and pack unit review | test feedback and working session | Deborah (USC) and the Agility team went through which supplier price a quote should use, a keyword idea for grouping brands, and how pack unit and un... | [summary](meetings/2026-09-14-price-rule-keywords-pack-unit-review.md)

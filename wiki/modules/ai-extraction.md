@@ -16,6 +16,8 @@
 - The system now skips text that clearly matches a known vessel name instead of reading it as a line item. [src: 2026-09-14-bug-review-bills-returns-pricing L129]
 - The vessel name line item shifted prices onto the line below on the watermelon bill. [src: 2026-09-14-bug-review-bills-returns-pricing L189]
 - The invoice number was extracted wrongly on one invoice and Deborah did not notice it. [src: 2026-09-14-price-rule-keywords-pack-unit-review L90]
+- Cursive handwriting on vendor bills is hard for the AI to read, so block letters are being tried. [src: 2026-09-24-quotation-price-vat-bill-status L46-48]
+- On the live test the AI read item codes, total units and unit size, and flagged a tax mismatch and a missing expiry date. [src: 2026-09-24-quotation-price-vat-bill-status L501-507]
 
 ## Requirements
 - None recorded yet.

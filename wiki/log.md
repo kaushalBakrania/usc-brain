@@ -12,3 +12,4 @@
 2026-12-09 ingest | 2026-09-14-price-rule-keywords-pack-unit-review
 2026-12-09 ingest | 2026-09-17-vendor-invoice-fixes-pricesmart-codes
 2026-12-09 ingest | 2026-09-22-quotation-picker-catalog-approval-returns
+2026-12-09 ingest | 2026-09-24-quotation-price-vat-bill-status

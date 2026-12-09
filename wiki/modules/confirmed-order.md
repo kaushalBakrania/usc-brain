@@ -12,6 +12,7 @@
 - None recorded yet.
 - R-031 Food, cabin and safety orders with different POs must link to one delivery so none is missed. (first raised 2026-09-04, last 2026-09-04, 1 meeting) [src: 2026-09-04-case-counts-po-linking-shipserv L202]
 - R-032 Provision and cabin orders should follow the client's PO split. (first raised 2026-09-04, last 2026-09-04, 1 meeting) [src: 2026-09-04-case-counts-po-linking-shipserv L208]
+- R-087 The confirmed order should read the supplier and packaging that were chosen on the quote. (first raised 2026-09-24, last 2026-09-24, 1 meeting) [src: 2026-09-24-quotation-price-vat-bill-status L266]
 
 ## Open
 - None recorded yet.
@@ -19,6 +20,7 @@
 - P-039 Keep building confirm order, vendor purchase order and client invoices (he also says 'four modules') while Deborah tests for about a week. (status in open.md)
 
 ## History
+- 2026-09-24 R-087 raised: The confirmed order should read the supplier and packaging that were chosen on the quote.
 - 2026-09-04 D-014 agreed: Quote, confirmed order and vendor PO lists drop the email column and show client, vessel, category and the confirm orde... [src: 2026-09-04-case-counts-po-linking-shipserv L255, L259] R-031 raised: Food, cabin and safety orders with different POs must link to one delivery so none is missed. R-032 raised: Provision and cabin orders should follow the client's PO split.
 - 2026-08-03 First meeting: convert-to-order behaviour demoed. [src: 2026-08-03-vendor-invoice-price-list-demo L236-254]
 

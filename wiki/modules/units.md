@@ -47,6 +47,9 @@
 - The pack unit field is mandatory. For a roll item, enter roll, the same way as for KG. [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L143-149]
 - For the plain ripple cups the system worked out the price of one cup and called it a pack. [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L157]
 - Cups are saved as one case equals 20 and one pack has 25. [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L186]
+- A pack of 24 x 200 g is 4.8 kg, used to turn the pack price into a per kg price. [src: 2026-09-24-quotation-price-vat-bill-status L164]
+- An item can carry several conversions, for example case, pieces, liters and gallons. [src: 2026-09-24-quotation-price-vat-bill-status L541]
+- A per kg price entered first can later be turned into a pack quote by adding a conversion in the master catalog. [src: 2026-09-24-quotation-price-vat-bill-status L403-404]
 
 ## Requirements
 - R-014 The system should calculate the per kg price itself when the line is entered in kg, instead of staff dividing by hand. (first raised 2026-08-20, last 2026-08-20, 1 meeting) [src: 2026-08-20-vendor-bill-units-per-case-review L183]

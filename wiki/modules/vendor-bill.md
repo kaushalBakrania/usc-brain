@@ -53,6 +53,12 @@
 - Credit notes for vendors are added to the system. [src: 2026-09-22-quotation-picker-catalog-approval-returns L331]
 - Photos or PDFs can be ordered and made into one invoice PDF in the system, and all pages are calculated as one invoice. [src: 2026-09-22-quotation-picker-catalog-approval-returns L396]
 - Price Smart bills carry product codes and are the main vendor bill type left to work on. [src: 2026-09-22-quotation-picker-catalog-approval-returns L365]
+- D-042 2026-09-24 Charge account purchases use Not paid yet with a date and a reference note. No separate charge account status is added. [src: 2026-09-24-quotation-price-vat-bill-status L65-70]
+- D-043 2026-09-24 Paid in full will accept a payment date up to one week in the future. [src: 2026-09-24-quotation-price-vat-bill-status L77-78]
+- Upload takes one invoice with several page photos, not several invoices. [src: 2026-09-24-quotation-price-vat-bill-status L41]
+- Payment status choices are not paid yet, paid in full and paid in part. [src: 2026-09-24-quotation-price-vat-bill-status L44]
+- Paid in full does not allow a future date today. [src: 2026-09-24-quotation-price-vat-bill-status L73]
+- The payment reference entered on a bill shows in accounts. [src: 2026-09-24-quotation-price-vat-bill-status L69]
 
 ## Requirements
 - R-003 USC wants vendor invoices linked to client invoice numbers (U0001 and up), shown both ways, so it can see where a purchase went. (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L65-70, L130-134]
@@ -67,6 +73,8 @@
 - R-050 Header totals at the top right of a vendor bill should be the figures printed on the bill. (first raised 2026-09-14, last 2026-09-14, 1 meeting) [src: 2026-09-14-bug-review-bills-returns-pricing L56]
 - R-052 PriceSmart bills need their item codes matched to descriptions and packaging, so these items and codes must be entered in the system. (first raised 2026-09-14, last 2026-09-14, 1 meeting) [src: 2026-09-14-bug-review-bills-returns-pricing L152]
 - R-063 Staff must be able to correct non-price details (name, invoice number, item description) from the invoice update screen, with the change showing in the master file, instead of going into the master file. (first raised 2026-09-17, last 2026-09-17, 1 meeting) [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L69-73]
+- R-089 Paid in full needs a future date because cheques are often collected about a week later when nobody is in to sign. (first raised 2026-09-24, last 2026-09-24, 1 meeting) [src: 2026-09-24-quotation-price-vat-bill-status L84]
+- R-090 Charge account vendors should be told apart from vendors paid when goods arrive. (first raised 2026-09-24, last 2026-09-24, 1 meeting) [src: 2026-09-24-quotation-price-vat-bill-status L54]
 
 ## Open
 - Q-001 OPEN Very long receipts. See [open.md](../open.md).
@@ -90,6 +98,7 @@
 - P-066 Send Agility sample Price Smart invoices and the quotes. (status in open.md)
 
 ## History
+- 2026-09-24 D-042 agreed: Charge account purchases use Not paid yet with a date and a reference note. No separate charge account status is added. [src: 2026-09-24-quotation-price-vat-bill-status L65-70] D-043 agreed: Paid in full will accept a payment date up to one week in the future. [src: 2026-09-24-quotation-price-vat-bill-status L77-78] R-089 raised: Paid in full needs a future date because cheques are often collected about a week later when nobody is in to ... R-090 raised: Charge account vendors should be told apart from vendors paid when goods arrive.
 - 2026-09-22 Q-029 opened: Deborah raised a concern about long multi-page invoices (a store named 'Massey stores' in the transcript). Th...
 - 2026-09-17 D-031 agreed: After confirm and sync, staff can edit invoice fields that do not change prices (date, name, invoice number, email, add... [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L76-79] R-063 raised: Staff must be able to correct non-price details (name, invoice number, item description) from the invoice upd...
 - 2026-09-14 D-030 agreed: The vendor name on a vendor invoice will come from the registered Vendor list, not the extracted name. [src: 2026-09-14-price-rule-keywords-pack-unit-review L123-125] Q-024 opened: Why did the system say an invoice number already existed when the invoice dates were different? Is it a bug?

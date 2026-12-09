@@ -5,10 +5,12 @@
 - D-027 2026-09-14 Quotes for produce use the monthly price list, not the latest bill price. Bill prices of produce are still kept in the master file to track price changes. [src: 2026-09-14-bug-review-bills-returns-pricing L213, L219]
 - D-028 2026-09-14 Quotes for vegetables from DNM use the last updated price, not the cheaper one. A newly uploaded price list replaces the price. [src: 2026-09-14-price-rule-keywords-pack-unit-review L19-20]
 - D-029 2026-09-14 When several brands share one keyword, the quote uses the last updated price rather than the cheapest. Deborah agreed with 'I think last updated'. [src: 2026-09-14-price-rule-keywords-pack-unit-review L68-71]
-- D-036 2026-09-22 The supplier column and the catalog icon dropdown on the quote line are merged into one dropdown. [src: 2026-09-22-quotation-picker-catalog-approval-returns L275-277]
+- ~~D-036 2026-09-22 The supplier column and the catalog icon dropdown on the quote line are merged into one dropdown.~~ REPLACED by D-044 on 2026-09-24 [src: 2026-09-22-quotation-picker-catalog-approval-returns L275-277]
 - D-037 2026-09-22 The ship's item name and the requested quantity from the RFQ stay as received. A catalog pick no longer overwrites the name. [src: 2026-09-22-quotation-picker-catalog-approval-returns L249]
 - D-040 2026-09-22 Category and subcategory are removed from the merged dropdown and the needed fields are added. Deborah said they are not needed there. [src: 2026-09-22-quotation-picker-catalog-approval-returns L279, L302]
 - D-041 2026-09-22 The number of price options stays next to the item so users can see how many options exist. [src: 2026-09-22-quotation-picker-catalog-approval-returns L282]
+- D-044 2026-09-24 The supplier dropdown on the quotation line is removed. The line shows only what was picked through the master catalog search. [src: 2026-09-24-quotation-price-vat-bill-status L321-323]
+- D-046 2026-09-24 Next priority: make the quotation fetch master catalog price, packaging and supplier correctly. [src: 2026-09-24-quotation-price-vat-bill-status L273-274]
 
 ## vendor-bill
 - D-002 2026-08-03 Vendor invoice upload asks whether the goods go to inventory or to a vessel, and for a vessel whether one or several. Any quantity not assigned to a vessel goes to inventory. [src: 2026-08-03-vendor-invoice-price-list-demo L91-95, L102-103]
@@ -18,6 +20,8 @@
 - D-020 2026-09-08 The Confirm and sync to inventory button is not shown for that supplier, so its goods never enter stock. [src: 2026-09-08-master-catalog-vegetables-pack-conversions L175-177]
 - D-030 2026-09-14 The vendor name on a vendor invoice will come from the registered Vendor list, not the extracted name. [src: 2026-09-14-price-rule-keywords-pack-unit-review L123-125]
 - D-031 2026-09-17 After confirm and sync, staff can edit invoice fields that do not change prices (date, name, invoice number, email, address, item names) on the vendor invoice. Deborah agrees. [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L76-79]
+- D-042 2026-09-24 Charge account purchases use Not paid yet with a date and a reference note. No separate charge account status is added. [src: 2026-09-24-quotation-price-vat-bill-status L65-70]
+- D-043 2026-09-24 Paid in full will accept a payment date up to one week in the future. [src: 2026-09-24-quotation-price-vat-bill-status L77-78]
 
 ## client-invoice
 - D-003 2026-08-03 A client invoice asks, per line, whether the item comes from stock or from a purchase. [src: 2026-08-03-vendor-invoice-price-list-demo L115-118]
@@ -58,3 +62,6 @@
 ## returns
 - D-025 2026-09-14 A short delivery is handled with the existing return receipt: load the billed quantity, then return the missing quantity so its price and quantity are removed. [src: 2026-09-14-bug-review-bills-returns-pricing L203-208]
 - D-026 2026-09-14 A return caused by USC gets an internal credit note. When the supplier issues a credit note, USC uses the supplier's number. [src: 2026-09-14-bug-review-bills-returns-pricing L208-211]
+
+## users-roles
+- D-045 2026-09-24 Changes by non-admin users go to Review for admin approval. Admin changes apply directly to the master catalog. [src: 2026-09-24-quotation-price-vat-bill-status L349]

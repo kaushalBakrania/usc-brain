@@ -44,6 +44,9 @@
 - Priceless quote: a quote version without prices, where items are picked by category. [src: 2026-09-22-quotation-picker-catalog-approval-returns L279]
 - Money only return: a return for goods that were never received, so only money is credited. [src: 2026-09-22-quotation-picker-catalog-approval-returns L335]
 - QA: Agility's test copy of the app where changes are shown before release. [src: 2026-09-22-quotation-picker-catalog-approval-returns L316]
+- Search master catalog icon: barrel with a magnifying glass left of the item description; used to pick price, supplier and pack for a quote line. [src: 2026-09-24-quotation-price-vat-bill-status L260]
+- Review: planned page under the master catalog where non-admin changes wait for admin approval. [src: 2026-09-24-quotation-price-vat-bill-status L337, L375]
+- Cost price: the final VAT-inclusive price on the quote. [src: 2026-09-24-quotation-price-vat-bill-status L282]
 
 ## USC terms
 - Assorted yoghurt, assorted cookies: items ordered without flavour; the supplier mixes flavours. [src: 2026-08-03-vendor-invoice-price-list-demo L151-153, L158, L164]
@@ -66,6 +69,7 @@
 - Case packaging: how many packs in a case and their size, for example 12 by 400 gram. [src: 2026-09-14-price-rule-keywords-pack-unit-review L82]
 - Hardware quotes: quotes with many items where the ship buys only a fraction. [src: 2026-09-22-quotation-picker-catalog-approval-returns L195]
 - Streaky bacon: example item used in the demo (the transcript also writes it as 'tricky bacon'). [src: 2026-09-22-quotation-picker-catalog-approval-returns L65]
+- Republic Day: Trinidad public holiday; Deborah says it is today (2026-09-24) and nobody is in the office. [src: 2026-09-24-quotation-price-vat-bill-status L440]
 
 ## Suppliers
 - LJ Williams: supplies yoghurt (transcript also reads "LG" at L164). [src: 2026-08-03-vendor-invoice-price-list-demo L147, L153, L164]
@@ -86,6 +90,8 @@
 - Fun men chicken: a brand of instant noodles used as the example; ramen is another brand of the same product. [src: 2026-09-14-price-rule-keywords-pack-unit-review L17, L55-57]
 - Guy and Gordon (as transcribed): supplier named for the plain ripple cups sold by the pack. [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L169-173]
 - Price Smart: a supplier whose bills carry product codes and are the main bill type still to work on. [src: 2026-09-22-quotation-picker-catalog-approval-returns L365]
+- Albrasco: supplier on the streaky bacon example line (spelled Albrasco and Albrusco in the transcript). [src: 2026-09-24-quotation-price-vat-bill-status L144, L223]
+- West code: supplier name as transcribed, shown on three quote lines; real spelling unknown. [src: 2026-09-24-quotation-price-vat-bill-status L314]
 
 ## Vessels and ports
 - Corn ship: vessel name read as a bill line, spelled 'count ship', 'can't ship' and 'conship' elsewhere in the transcript [src: 2026-09-14-bug-review-bills-returns-pricing L127, L131, L188, L192]
