@@ -70,6 +70,9 @@
 - A bulk case such as 1 x 30 lb has one pack inside the box. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L47, L49]
 - On the price list, items without VAT have no VAT applicable. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L113]
 - Adding a pack to a master catalogue item updates the vendor PO. Milk became 17 cases. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L552]
+- D-097 2026-11-06 A manual option to match items whose names differ will be provided. [src: 2026-11-06-vendor-invoice-auto-matching-review L67]
+- USC and suppliers name some items differently, so matching by name alone fails. [src: 2026-11-06-vendor-invoice-auto-matching-review L68]
+- One vegetable has two names in Trinidad (Christophine and coyote, spelling as heard); suppliers bill it as Christophine. [src: 2026-11-06-vendor-invoice-auto-matching-review L76]
 
 ## Requirements
 - R-001 Assorted items are one item in stock, on the client invoice and in the generator, even though supplier lines carry flavours (example: 10 vanilla, 10 chocolate, 5 other = 30 packs shown as one line). (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L149-153, L158-160]
@@ -92,6 +95,8 @@
 - R-116 Clicking the source invoice shown on a master catalog price should open that vendor invoice directly, instead of copying the number and searching. (first raised 2026-10-12, last 2026-10-12, 1 meeting) [src: 2026-10-12-test-quote-po-client-invoice-review L154-156]
 - R-118 Pack size should not be written in catalogue item names. (first raised 2026-10-12, last 2026-10-12, 1 meeting) [src: 2026-10-12-test-quote-po-client-invoice-review L258]
 - R-202 Keep every vendor pack option and its cost in the master file. (first raised 2026-11-03, last 2026-11-03, 1 meeting) [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L83]
+- R-214 Staff need a manual way to say that two differently named items are the same item. (first raised 2026-11-06, last 2026-11-06, 1 meeting) [src: 2026-11-06-vendor-invoice-auto-matching-review L68]
+- R-215 The system should learn from manual matches over time. (first raised 2026-11-06, last 2026-11-06, 1 meeting) [src: 2026-11-06-vendor-invoice-auto-matching-review L80]
 
 ## Open
 - Q-003 OPEN How to build assorted items. P-001 OPEN Agility plan due 2026-08-04. See [open.md](../open.md).
@@ -123,6 +128,7 @@
 - Q-063 Why was an item matched to the wrong catalogue entry, giving a wrong PO pack quantity, even after the check step? Cause not found in the call. (status in open.md)
 
 ## History
+- 2026-11-06 D-097 agreed: A manual option to match items whose names differ will be provided. [src: 2026-11-06-vendor-invoice-auto-matching-review L67] R-214 raised: Staff need a manual way to say that two differently named items are the same item. R-215 raised: The system should learn from manual matches over time.
 - 2026-11-03 D-093 agreed: After Deb explained which specs matter (shrimp count, lobster and clam sizes) and which do not (thickness, general spec... [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L109-112] R-202 raised: Keep every vendor pack option and its cost in the master file. Q-063 opened: Why was an item matched to the wrong catalogue entry, giving a wrong PO pack quantity, even after the check s...
 - 2026-10-29 D-088 agreed: Agility will drop the exact word-for-word item name match as the way vendor invoice cost reaches the client invoice, sh... [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L44, L46]
 - 2026-10-23 D-084 agreed: When a supplier has an item that is not in the catalogue, pack info is added by hand on the PO. The later vendor invoic... [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L267-269] Q-056 opened: Why does the PO screen say Hako is not a vendor, and why does creating the vendor say it may already exist? P... Q-057 opened: Preet has to check why some vendor prices (older, two to three months) were picked ahead of others. Transcrip...

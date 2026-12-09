@@ -26,3 +26,4 @@
 2026-12-09 ingest | 2026-10-26-vendor-po-unit-change-rules
 2026-12-09 ingest | 2026-10-29-client-invoice-cost-quantity-inventory-review
 2026-12-09 ingest | 2026-11-03-pack-choice-profitability-confirm-order-demo
+2026-12-09 ingest | 2026-11-06-vendor-invoice-auto-matching-review

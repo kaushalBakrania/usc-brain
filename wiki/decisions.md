@@ -30,6 +30,7 @@
 - D-043 2026-09-24 Paid in full will accept a payment date up to one week in the future. [src: 2026-09-24-quotation-price-vat-bill-status L77-78]
 - D-061 2026-10-12 The price-change alert threshold will be 25 percent instead of the current level above 100 percent. Kaushal also floated different thresholds per category. [src: 2026-10-12-test-quote-po-client-invoice-review L176-177]
 - D-063 2026-10-12 For now a purchase with no vendor bill is entered by hand as a client invoice line, not as a vendor invoice. Custom or manual vendor bills wait until the core flow works. [src: 2026-10-12-test-quote-po-client-invoice-review L390-392, L397, L400]
+- D-098 2026-11-06 Automation first: Agility automates what it can and a human intervenes only when the match fails; Deborah agrees. [src: 2026-11-06-vendor-invoice-auto-matching-review L105-108]
 
 ## client-invoice
 - D-003 2026-08-03 A client invoice asks, per line, whether the item comes from stock or from a purchase. [src: 2026-08-03-vendor-invoice-price-list-demo L115-118]
@@ -42,6 +43,7 @@
 - D-085 2026-10-23 Items no vendor can supply are deleted by hand from the client invoice; the system does not delete them. [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L359-360]
 - D-092 2026-11-03 Edits will save automatically and the save button is replaced by an undo button. Deb agreed. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L240-241]
 - D-095 2026-11-03 The case count (17 cases of milk) will show on the client invoice through remarks carried forward from the quotation. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L583-584]
+- D-096 2026-11-06 Agility confirms it works from vendor invoices, which Deborah asked for, rather than from the PO. [src: 2026-11-06-vendor-invoice-auto-matching-review L61]
 
 ## units
 - D-004 2026-08-20 Units per case is left empty, not 1, for items counted individually. It is filled only when the pack unit is case. [src: 2026-08-20-vendor-bill-units-per-case-review L21]
@@ -81,6 +83,7 @@
 - D-084 2026-10-23 When a supplier has an item that is not in the catalogue, pack info is added by hand on the PO. The later vendor invoice upload adds the item to the master catalogue. [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L267-269]
 - D-088 2026-10-29 Agility will drop the exact word-for-word item name match as the way vendor invoice cost reaches the client invoice, shipping Friday 2026-10-30. The replacement matching rule was not stated. [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L44, L46]
 - D-093 2026-11-03 After Deb explained which specs matter (shrimp count, lobster and clam sizes) and which do not (thickness, general spec column), Kaushal said Agility will implement it that way. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L109-112]
+- D-097 2026-11-06 A manual option to match items whose names differ will be provided. [src: 2026-11-06-vendor-invoice-auto-matching-review L67]
 
 ## confirmed-order
 - D-014 2026-09-04 Quote, confirmed order and vendor PO lists drop the email column and show client, vessel, category and the confirm order number instead of the quotation number. [src: 2026-09-04-case-counts-po-linking-shipserv L255, L259]
@@ -107,6 +110,7 @@
 - D-064 2026-10-12 Change requests beyond the list Kaushal noted today go in through the report-a-bug screen. [src: 2026-10-12-test-quote-po-client-invoice-review L589-590]
 - D-082 2026-10-21 USC keeps testing the system before Friday; Agility agreed it helps both sides. [src: 2026-10-21-cost-price-order-flow-walkthrough L135-137]
 - D-091 2026-10-29 The Friday 2026-10-30 demo is moved 30 minutes earlier, to start at 9 o'clock. USC agreed. [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L313-322]
+- D-099 2026-11-06 Deborah does not test over the weekend; she waits for Kaushal to finish on Monday and show everything. [src: 2026-11-06-vendor-invoice-auto-matching-review L182-184]
 
 ## order-workspace
 - D-065 2026-10-13 Build a one-page order view (RFQ email, quotation, confirmed order, POs, vendor invoices, client invoice at high level, detail pages separate). Deborah agreed in reply, though her lines are garbled. [src: 2026-10-13-client-invoice-feedback-confirm-test L81-82, L118-120]

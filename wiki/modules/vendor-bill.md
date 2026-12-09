@@ -95,6 +95,11 @@
 - The vendor invoice upload already asks whether the goods go to a ship or to company expense. [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L307]
 - A PO for about 100 lb of chicken drumsticks received 96.4 lb on the vendor bill, and the client quantity was cut to 96.4 on the user's confirmation. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L278]
 - Adding a bill for the missing 4 lb brings the quantity back to 100. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L286]
+- D-098 2026-11-06 Automation first: Agility automates what it can and a human intervenes only when the match fails; Deborah agrees. [src: 2026-11-06-vendor-invoice-auto-matching-review L105-108]
+- In the older system the invoice had to be attached to each PO one by one. [src: 2026-11-06-vendor-invoice-auto-matching-review L43]
+- Matching works when each PO has its own invoice. [src: 2026-11-06-vendor-invoice-auto-matching-review L97-99]
+- One PO with several invoices is not matched automatically yet and is being tested. [src: 2026-11-06-vendor-invoice-auto-matching-review L101]
+- One PO can get several invoices because a vendor delivers in parts. [src: 2026-11-06-vendor-invoice-auto-matching-review L99]
 
 ## Requirements
 - R-003 USC wants vendor invoices linked to client invoice numbers (U0001 and up), shown both ways, so it can see where a purchase went. (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L65-70, L130-134]
@@ -119,6 +124,7 @@
 - R-169 When an uploaded vendor invoice price is far above the selling price (for example a bigger pack was bought), the system should alert USC. (first raised 2026-10-21, last 2026-10-21, 1 meeting) [src: 2026-10-21-cost-price-order-flow-walkthrough L181]
 - R-190 Jp wants the price mod bill shown on the call to be uploadable as well. (first raised 2026-10-26, last 2026-10-26, 1 meeting) [src: 2026-10-26-vendor-po-unit-change-rules L64]
 - R-198 Tell vendor invoices for a ship apart from vendor invoices for company expenses, which go to payables. (first raised 2026-10-29, last 2026-10-29, 1 meeting) [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L304]
+- R-216 Several vendor invoices for one PO should be matched automatically. (first raised 2026-11-06, last 2026-11-06, 1 meeting) [src: 2026-11-06-vendor-invoice-auto-matching-review L102]
 
 ## Open
 - Q-001 OPEN Very long receipts. See [open.md](../open.md).
@@ -159,8 +165,10 @@
 - Q-058 Were the code-only vendor bills uploaded? Preet first said he had to check, then said he was pretty sure they are done and deployed. (status in open.md)
 - Q-060 Can the price mod bill shown today be uploaded? Preet said it should work and to try it with a quotation or two. (status in open.md)
 - P-150 Check whether the code-only vendor bill uploads are deployed. (status in open.md)
+- P-170 Finish matching for one PO with several invoices and show it to Deborah on Monday. (status in open.md)
 
 ## History
+- 2026-11-06 D-098 agreed: Automation first: Agility automates what it can and a human intervenes only when the match fails; Deborah agrees. [src: 2026-11-06-vendor-invoice-auto-matching-review L105-108] R-216 raised: Several vendor invoices for one PO should be matched automatically.
 - 2026-10-29 R-198 raised: Tell vendor invoices for a ship apart from vendor invoices for company expenses, which go to payables.
 - 2026-10-26 R-190 raised: Jp wants the price mod bill shown on the call to be uploadable as well. Q-058 opened: Were the code-only vendor bills uploaded? Preet first said he had to check, then said he was pretty sure they... Q-060 opened: Can the price mod bill shown today be uploaded? Preet said it should work and to try it with a quotation or t...
 - 2026-10-21 R-169 raised: When an uploaded vendor invoice price is far above the selling price (for example a bigger pack was bought), ... Q-053 opened: Will the system alert USC when a bigger pack makes the vendor invoice cost much higher than the selling price...

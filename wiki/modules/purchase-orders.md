@@ -37,6 +37,7 @@
 - Stock on hand is deducted before POs, for example 8.3 kg in stock leaves 11.69 to buy. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L477]
 - A beef line already in stock had no vendor and no PO. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L298]
 - Five POs were created from the demo order. The send-to-vendor button is disabled until the case choice is made. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L488-494]
+- The vendor PO records what USC asked the supplier for. [src: 2026-11-06-vendor-invoice-auto-matching-review L56]
 
 ## Requirements
 - R-026 On a PO, pre-packed goods such as macaroni need the pack size so the vendor sends the right size. (first raised 2026-08-31, last 2026-08-31, 1 meeting) [src: 2026-08-31-vendor-invoice-units-meat-boxes L445]

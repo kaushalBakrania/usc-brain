@@ -1,6 +1,7 @@
 # Calendar
 
 ## 2026-11
+- 2026-11-06 | Vendor invoice matching and client billing flow | requirements and progress check-in | Deborah wanted to walk through the Wisdom vessel order and argued that client billing must run from the vendor invoice, not the PO, because the vendo... | [summary](meetings/2026-11-06-vendor-invoice-auto-matching-review.md)
 - 2026-11-03 | Pack Choice, Profitability and Order Confirm Demo | working session and demo | Deborah (USC) walked Kaushal through her price lists: several pack options per item, how she picks the pack nearest the order at an acceptable price,... | [summary](meetings/2026-11-03-pack-choice-profitability-confirm-order-demo.md)
 
 ## 2026-10

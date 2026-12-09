@@ -84,6 +84,7 @@
 - Shrimp count (31 to 40, 16 to 20): pieces per pound. A smaller count means bigger shrimp. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L97]
 - Show only this: button that filters lines to those needing human review. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L132, L152-154]
 - Short supply: vendor delivered less than the PO quantity. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L286]
+- Reconciliation button (heard as 'inverse reconciliation'): old-system button used to attach an invoice to a PO, once per PO [src: 2026-11-06-vendor-invoice-auto-matching-review L43]
 
 ## USC terms
 - Assorted yoghurt, assorted cookies: items ordered without flavour; the supplier mixes flavours. [src: 2026-08-03-vendor-invoice-price-list-demo L151-153, L158, L164]
@@ -139,6 +140,11 @@
 - Break a case: open a case and take out part of it. Deb avoids it. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L55, L61]
 - Stock man: USC staff who weighs and cuts items from stock. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L305]
 - Plus VAT: price excludes VAT and VAT is added. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L113]
+- Order sections per ship: bonded, cabin and food, worked by different staff [src: 2026-11-06-vendor-invoice-auto-matching-review L188-190]
+- Cloth (as heard): USC's word for a meat cut that a supplier may call beef silverside [src: 2026-11-06-vendor-invoice-auto-matching-review L68]
+- Christophine / coyote (as heard): one vegetable with two names, suppliers bill it as Christophine [src: 2026-11-06-vendor-invoice-auto-matching-review L76]
+- Stamp and sign: the vessel captain stamps and signs the client invoice; the signed copy comes back to the office [src: 2026-11-06-vendor-invoice-auto-matching-review L192-194]
+- Trinidad rule: a public holiday that falls on a Sunday moves to the Monday [src: 2026-11-06-vendor-invoice-auto-matching-review L152-154]
 
 ## Suppliers
 - LJ Williams: supplies yoghurt (transcript also reads "LG" at L164). [src: 2026-08-03-vendor-invoice-price-list-demo L147, L153, L164]
@@ -189,3 +195,5 @@
 - Navi Moon (as transcribed, possibly garbled): the ship name shown in the demo. [src: 2026-10-21-cost-price-order-flow-walkthrough L124]
 - Moonshine: name used for the demo order, exact meaning unclear. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L345]
 - Singapore: market Agility is targeting next. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L594-595]
+- Wisdom (as heard): the vessel whose order Deborah was working on [src: 2026-11-06-vendor-invoice-auto-matching-review L24, L28]
+- Moonshine (as heard): name used in Kaushal's example, unclear if vessel or order [src: 2026-11-06-vendor-invoice-auto-matching-review L41]

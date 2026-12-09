@@ -23,6 +23,7 @@
 - A change quantities button on the confirmed order shows what was quoted and the final quantity. [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L241]
 - After a reply is finalized in review, the order moves into confirmed orders. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L467]
 - Per Deb, clients normally change the quantities on the quote and send it back as the order (wording garbled). [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L392]
+- A ship can have about five separate orders, worked by different staff. [src: 2026-11-06-vendor-invoice-auto-matching-review L188]
 
 ## Requirements
 - None recorded yet.

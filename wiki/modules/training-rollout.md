@@ -19,6 +19,8 @@
 - Agility tests each change by priority, then runs an end-to-end test of the whole system at the end of the day. [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L336]
 - D-091 2026-10-29 The Friday 2026-10-30 demo is moved 30 minutes earlier, to start at 9 o'clock. USC agreed. [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L313-322]
 - In the bug report page, the details tab holds the screenshot and the conversation tab holds the replies. [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L34]
+- D-099 2026-11-06 Deborah does not test over the weekend; she waits for Kaushal to finish on Monday and show everything. [src: 2026-11-06-vendor-invoice-auto-matching-review L182-184]
+- If the client invoice is finished by Monday, only the inventory part remains. [src: 2026-11-06-vendor-invoice-auto-matching-review L185]
 
 ## Requirements
 - R-019 Deborah wants a status column on her Google Sheet showing which issues are completed. (first raised 2026-08-20, last 2026-08-20, 1 meeting) [src: 2026-08-20-vendor-bill-units-per-case-review L598]
@@ -55,8 +57,11 @@
 - P-162 Record the walkthrough video and share it so USC can show it to employees. (status in open.md)
 - P-163 Review all her reported bugs and Agility's answers in the report bug section. (status in open.md)
 - P-164 Be available for the Friday demo; Jp said that sounds good. (status in open.md)
+- P-172 Upload testimonial videos and send them to Nihar. This is a reminder of an earlier ask; Kaushal says JP is mostly free on Saturday 2026-11-07. (status in open.md)
+- P-173 Test the new matching on Tuesday and Wednesday after Monday's walkthrough. (status in open.md)
 
 ## History
+- 2026-11-06 D-099 agreed: Deborah does not test over the weekend; she waits for Kaushal to finish on Monday and show everything. [src: 2026-11-06-vendor-invoice-auto-matching-review L182-184]
 - 2026-11-03 R-212 raised: Deb needs to learn how to make fake (test) client invoices.
 - 2026-10-29 D-091 agreed: The Friday 2026-10-30 demo is moved 30 minutes earlier, to start at 9 o'clock. USC agreed. [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L313-322] R-200 raised: A walkthrough video once the app is finished, so staff can learn from it.
 - 2026-10-21 D-082 agreed: USC keeps testing the system before Friday; Agility agreed it helps both sides. [src: 2026-10-21-cost-price-order-flow-walkthrough L135-137]

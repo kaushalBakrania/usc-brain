@@ -92,6 +92,7 @@
 - R-189 The system should work out item quantities from the pack or case conversion so a vendor price that does not add up can be checked. The audio is garbled. (first raised 2026-10-26, last 2026-10-26, 1 meeting) [src: 2026-10-26-vendor-po-unit-change-rules L34-37]
 - R-195 When an order is smaller than a whole case of a slow-moving item, USC sends the whole case; the system should point it out and USC decides. (first raised 2026-10-29, last 2026-10-29, 1 meeting) [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L160]
 - R-204 Prefer whole cases over breaking a case, even if slightly over the quantity ordered. (first raised 2026-11-03, last 2026-11-03, 1 meeting) [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L61]
+- R-219 On a quantity mismatch staff must be able to choose to break a case or send the whole case. (first raised 2026-11-06, last 2026-11-06, 1 meeting) [src: 2026-11-06-vendor-invoice-auto-matching-review L108]
 
 ## Open
 - P-010 Look into converting the per case price to a per kg price automatically. (status in open.md)
@@ -114,6 +115,7 @@
 - P-153 Retest the Friday and today's fixes once Agility says they are corrected. (status in open.md)
 
 ## History
+- 2026-11-06 R-219 raised: On a quantity mismatch staff must be able to choose to break a case or send the whole case.
 - 2026-11-03 R-204 raised: Prefer whole cases over breaking a case, even if slightly over the quantity ordered.
 - 2026-10-29 R-195 raised: When an order is smaller than a whole case of a slow-moving item, USC sends the whole case; the system should...
 - 2026-10-26 D-086 agreed: Solid items get a conversion: kg to grams and grams to ounces, using the earlier formula. Jp accepted this. [src: 2026-10-26-vendor-po-unit-change-rules L31-32] R-189 raised: The system should work out item quantities from the pack or case conversion so a vendor price that does not a... Q-059 opened: What is the solution for converting ounces to litres? Preet answered for solid items only (kg to grams to oun...
