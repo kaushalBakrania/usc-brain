@@ -16,6 +16,7 @@
 ## Open
 - None recorded yet.
 - P-023 Remove email from the list screens and add client, vessel, category and confirm order number. (status in open.md)
+- P-039 Keep building confirm order, vendor purchase order and client invoices (he also says 'four modules') while Deborah tests for about a week. (status in open.md)
 
 ## History
 - 2026-09-04 D-014 agreed: Quote, confirmed order and vendor PO lists drop the email column and show client, vessel, category and the confirm orde... [src: 2026-09-04-case-counts-po-linking-shipserv L255, L259] R-031 raised: Food, cabin and safety orders with different POs must link to one delivery so none is missed. R-032 raised: Provision and cabin orders should follow the client's PO split.

@@ -15,6 +15,8 @@
 - The quote list shows an email subject and no vessel name. [src: 2026-09-04-case-counts-po-linking-shipserv L223]
 - The quotation generator was already checked and shows case prices correctly. [src: 2026-09-07-master-catalogue-case-pricing-review L118]
 - The quote generator takes the case price times the number of cases. [src: 2026-09-07-master-catalogue-case-pricing-review L94]
+- RFQ pricing for an item uses the prices derived from its conversion; a unit of measure outside those cannot be priced. [src: 2026-09-08-master-catalog-vegetables-pack-conversions L121]
+- Catalogue prices are in TT dollars; when an RFQ is made the rate at that time is captured. The rest of the sentence is garbled. [src: 2026-09-08-master-catalog-vegetables-pack-conversions L125]
 
 ## Requirements
 - R-008 The client sees description, unit of measure, quantity, unit price, extension and remarks. Staff also see source (which supplier's price) and last updated. (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L281-295]

@@ -1,6 +1,7 @@
 # Calendar
 
 ## 2026-09
+- 2026-09-08 | USC and Tidal master catalog test feedback | test feedback | Deborah tested the pushed update. Per case, per dozen and per piece prices and the kg/LB maths looked right. A unit changed on a vendor invoice (box ... | [summary](meetings/2026-09-08-master-catalog-vegetables-pack-conversions.md)
 - 2026-09-07 | Master catalogue pricing and Lawrence invoice format | test feedback and working session | Agility reported weekend fixes (bug reporter button, no screen blur on confirm and sync, master catalogue search by vendor invoice number), all in QA... | [summary](meetings/2026-09-07-master-catalogue-case-pricing-review.md)
 - 2026-09-04 | Case counts, order linking, ShipServ account | test feedback | Deborah went through her test findings on the vendor invoice flow: a case-count note for meat items, linking vendor invoices to client orders and ves... | [summary](meetings/2026-09-04-case-counts-po-linking-shipserv.md)
 

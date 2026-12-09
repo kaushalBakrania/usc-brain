@@ -25,6 +25,11 @@
 - Handwritten supplier descriptions are misread and Deborah corrects them manually. [src: 2026-09-04-case-counts-po-linking-shipserv L148]
 - Pressing save, confirm and validate shows a centered pop-up listing the problems. [src: 2026-09-04-case-counts-po-linking-shipserv L288]
 - Master catalogue search by vendor invoice number exists in QA but not yet in production. [src: 2026-09-07-master-catalogue-case-pricing-review L40]
+- D-020 2026-09-08 The Confirm and sync to inventory button is not shown for that supplier, so its goods never enter stock. [src: 2026-09-08-master-catalog-vegetables-pack-conversions L175-177]
+- Confirm and sync to inventory adds the vendor invoice quantities into inventory. [src: 2026-09-08-master-catalog-vegetables-pack-conversions L233]
+- A vendor invoice can be edited by changing quantities and pressing save. [src: 2026-09-08-master-catalog-vegetables-pack-conversions L173]
+- Invoice payment status is set in Accounts, which sits just under Inventory in the menu. [src: 2026-09-08-master-catalog-vegetables-pack-conversions L187-189]
+- A charge account supplier invoice means USC pays after 30 days. [src: 2026-09-08-master-catalog-vegetables-pack-conversions L182]
 
 ## Requirements
 - R-003 USC wants vendor invoices linked to client invoice numbers (U0001 and up), shown both ways, so it can see where a purchase went. (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L65-70, L130-134]
@@ -35,6 +40,7 @@
 - R-028 Vendor invoice assignment should offer vessel name, not only client name. (first raised 2026-09-04, last 2026-09-04, 1 meeting) [src: 2026-09-04-case-counts-po-linking-shipserv L170]
 - R-035 The validation pop-up must leave the item names readable so each message can be checked without closing it. (first raised 2026-09-04, last 2026-09-04, 1 meeting) [src: 2026-09-04-case-counts-po-linking-shipserv L308]
 - R-036 Show a note on the screen explaining the copy and paste keyboard shortcuts. (first raised 2026-09-04, last 2026-09-04, 1 meeting) [src: 2026-09-04-case-counts-po-linking-shipserv L324]
+- R-047 At vendor invoice upload, record how it is paid (charge account, check, debit, credit card, cash) so a charge account goes straight to charge. (first raised 2026-09-08, last 2026-09-08, 1 meeting) [src: 2026-09-08-master-catalog-vegetables-pack-conversions L184-192]
 
 ## Open
 - Q-001 OPEN Very long receipts. See [open.md](../open.md).
@@ -48,6 +54,7 @@
 - P-024 Make the validation pop-up readable so items are not blurred behind it. (status in open.md)
 
 ## History
+- 2026-09-08 D-020 agreed: The Confirm and sync to inventory button is not shown for that supplier, so its goods never enter stock. [src: 2026-09-08-master-catalog-vegetables-pack-conversions L175-177] R-047 raised: At vendor invoice upload, record how it is paid (charge account, check, debit, credit card, cash) so a charge...
 - 2026-09-04 D-012 replaces D-008. [src: 2026-09-04-case-counts-po-linking-shipserv L139] D-013 agreed: Vendor invoices get a dropdown to assign them to a client order by vessel name, so they appear on the vendor PO page. [src: 2026-09-04-case-counts-po-linking-shipserv L167, L261] R-028 raised: Vendor invoice assignment should offer vessel name, not only client name. R-035 raised: The validation pop-up must leave the item names readable so each message can be checked without closing it. R-036 raised: Show a note on the screen explaining the copy and paste keyboard shortcuts.
 - 2026-08-31 R-020 raised: Deborah wants staff to be able to fix unit terms at invoice upload instead of the administrator editing the m... R-024 raised: Deborah expected a warning to check an entry that was stored with the wrong unit, and got none.
 - 2026-08-20 D-008 agreed: For the pounds supplier, Deborah will write the box count (for example 24 boxes) in the description so it follows the l... [src: 2026-08-20-vendor-bill-units-per-case-review L536-539] R-015 raised: A Westco vendor invoice should be left identical to the supplier's wording when uploaded; conversion to kg or... Q-007 opened: Does a supplier's 'average 40 kg' mean 40 kg in one case? Deborah assumed yes and had not confirmed with the ...

@@ -10,6 +10,7 @@
 - The client invoice uses USC's invoice number and the client PO number. [src: 2026-09-04-case-counts-po-linking-shipserv L197]
 - Meat is billed by weight while staff are told how many boxes to load. [src: 2026-09-04-case-counts-po-linking-shipserv L88]
 - Clients track costs per vessel and keep owner costs separate from charterer costs. [src: 2026-09-04-case-counts-po-linking-shipserv L216]
+- Most big clients are on charge account, but some clients pay cash or check. [src: 2026-09-08-master-catalog-vegetables-pack-conversions L196]
 
 ## Requirements
 - R-002 The client invoice worksheet shows, per line, whether it came from stock or which vendor (short supplier code), so USC can trace quality problems back to a supplier. (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L120-124]

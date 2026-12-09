@@ -28,6 +28,9 @@
 - Master catalogue (also master file): the list of items with prices per supplier, shown per case, pound or kg. [src: 2026-09-07-master-catalogue-case-pricing-review L40, L116-117]
 - Pong: transcript spelling that appears to mean pound (lb), likely a transcription error. [src: 2026-09-07-master-catalogue-case-pricing-review L53, L73]
 - Quote generator: builds client quotes from catalogue prices; shown as 'code generator' in the transcript. [src: 2026-09-07-master-catalogue-case-pricing-review L94]
+- Confirm and sync to inventory: vendor invoice action that adds its quantities into stock (L233). [src: 2026-09-08-master-catalog-vegetables-pack-conversions L233]
+- See all reported bugs: option that lists reported bugs with their status (L43). [src: 2026-09-08-master-catalog-vegetables-pack-conversions L43]
+- Conversion: how many pieces or dozens make one case, entered on the item and used to derive per case, dozen and piece prices (L117, L237). [src: 2026-09-08-master-catalog-vegetables-pack-conversions L117, L237]
 
 ## USC terms
 - Assorted yoghurt, assorted cookies: items ordered without flavour; the supplier mixes flavours. [src: 2026-08-03-vendor-invoice-price-list-demo L151-153, L158, L164]
@@ -43,6 +46,7 @@
 - Color code sticker: sticker on each package so staff load the right goods. [src: 2026-09-04-case-counts-po-linking-shipserv L67, L272]
 - Andre: USC staff member (inferred) who summarizes the additional payments to verify. [src: 2026-09-04-case-counts-po-linking-shipserv L533]
 - Boxes logic: box counts inside item names such as '10 boxes', being removed from the master catalogue. [src: 2026-09-07-master-catalogue-case-pricing-review L46-48]
+- Charge account: a supplier or client invoice paid later, 30 days in Deborah's example (L182). [src: 2026-09-08-master-catalog-vegetables-pack-conversions L182]
 
 ## Suppliers
 - LJ Williams: supplies yoghurt (transcript also reads "LG" at L164). [src: 2026-08-03-vendor-invoice-price-list-demo L147, L153, L164]
@@ -54,3 +58,4 @@
 - Hatco (heard as Hat code): supplier whose bill shows case counts per item. [src: 2026-09-04-case-counts-po-linking-shipserv L114, L144]
 - Lawrence Marketing (Lawrence): supplier with manual, handwritten invoices; shown as 'Lawrence marketer' at L42. [src: 2026-09-07-master-catalogue-case-pricing-review L42, L195-197]
 - ShipServ: portal where notifications arrive; shown as 'ship show' and 'SIP' in the transcript. [src: 2026-09-07-master-catalogue-case-pricing-review L202]
+- DM vegetables (transcribed as Dylan Martinez, DM vegetables): vegetable supplier whose goods go straight to a ship and skip inventory (L158). [src: 2026-09-08-master-catalog-vegetables-pack-conversions L158]

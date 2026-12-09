@@ -17,6 +17,10 @@
 - Q-014 2026-09-04 OPEN How will master catalog items get categories when vendor invoices carry none? Asked by Kaushal Bakrania. [src: 2026-09-04-case-counts-po-linking-shipserv L447]
 - Q-015 2026-09-04 OPEN How many decimal places should converted kg weights keep? Deborah said four or five, Kaushal said two, and no result was stated. Asked by Deborah. [src: 2026-09-04-case-counts-po-linking-shipserv L372-377]
 - Q-016 2026-09-07 OPEN Where should the weight and the case count go on Lawrence's invoice (left column or other column)? Preet has no definite answer yet. Asked by Deborah. [src: 2026-09-07-master-catalogue-case-pricing-review L192-193]
+- Q-017 2026-09-08 OPEN Why did the pound unit set on the vendor invoice not transfer to the master catalog? Kaushal suspected timing of the push and later said it needs investigating. Asked by Deborah and Jp. [src: 2026-09-08-master-catalog-vegetables-pack-conversions L74, L105]
+- Q-018 2026-09-08 OPEN Why do two prices that should match differ by a few cents (transcribed as 2750 and 2755)? Asked by Deborah and Jp. [src: 2026-09-08-master-catalog-vegetables-pack-conversions L84]
+- Q-019 2026-09-08 OPEN How should a refund or credit from a supplier be registered in the system? Deborah's current way is to correct the vendor invoice total by hand. Asked by Kaushal Bakrania. [src: 2026-09-08-master-catalog-vegetables-pack-conversions L165]
+- Q-020 2026-09-08 OPEN When a re-uploaded cost is the same, does anything move into previous cost? Deborah was unsure. Asked by Deborah and Jp. [src: 2026-09-08-master-catalog-vegetables-pack-conversions L204]
 
 ## Promises: Agility owes USC
 - P-001 2026-08-03 Agility to USC: plan for assorted items, tomorrow (2026-08-04). Kaushal. OPEN [src: 2026-08-03-vendor-invoice-price-list-demo L167-169]
@@ -47,6 +51,9 @@
 - P-032 2026-09-07 Agility to USC: Agility team: Make the bug button, separate boxes column and invoice number search visible to USC by the next morning. Due 2026-09-08. OPEN [src: 2026-09-07-master-catalogue-case-pricing-review L162]
 - P-033 2026-09-07 Agility to USC: Preet Dave: Run tests to find the best invoice format for Lawrence, discuss with Kaushal, and come back with a solid answer. OPEN [src: 2026-09-07-master-catalogue-case-pricing-review L181, L193]
 - P-036 2026-09-07 Agility to USC: Kaushal Bakrania: Show ShipServ notifications in the Tidal inbox once the business account is in place. OPEN [src: 2026-09-07-master-catalogue-case-pricing-review L202]
+- P-037 2026-09-08 Agility to USC: Kaushal Bakrania: Investigate why the pound unit entered on a vendor invoice did not reach the master catalog. OPEN [src: 2026-09-08-master-catalog-vegetables-pack-conversions L304-306]
+- P-038 2026-09-08 Agility to USC: Kaushal Bakrania: Build the vegetable supplier rule: goods assigned straight to a ship, no inventory sync. OPEN [src: 2026-09-08-master-catalog-vegetables-pack-conversions L159]
+- P-039 2026-09-08 Agility to USC: Kaushal Bakrania: Keep building confirm order, vendor purchase order and client invoices (he also says 'four modules') while Deborah tests for about a week. OPEN [src: 2026-09-08-master-catalog-vegetables-pack-conversions L293]
 
 ## Promises: USC owes Agility
 - P-008 2026-08-03 USC to Agility: Deborah to use the vendor invoice module for two or three days and send any additions. OPEN [src: 2026-08-03-vendor-invoice-price-list-demo L174-175]
@@ -57,3 +64,7 @@
 - P-031 2026-09-04 USC to Agility: Deborah: Test the changes once they are pushed. OPEN [src: 2026-09-04-case-counts-po-linking-shipserv L543]
 - P-034 2026-09-07 USC to Agility: Deborah: Talk to Lawrence about the invoice format (inferred from the combined label 'Deborah and Jp'). OPEN [src: 2026-09-07-master-catalogue-case-pricing-review L195]
 - P-035 2026-09-07 USC to Agility: Deborah and JP: Enter more vendor invoices and test a small RFQ between today and tomorrow. Due 2026-09-08. OPEN [src: 2026-09-07-master-catalogue-case-pricing-review L207]
+- P-040 2026-09-08 USC to Agility: Deborah and Jp: Test the system this weekend and run more tests of the new behaviour. OPEN [src: 2026-09-08-master-catalog-vegetables-pack-conversions L298]
+- P-041 2026-09-08 USC to Agility: Deborah and Jp: Put vegetables through the system to see how the direct-to-ship flow works. OPEN [src: 2026-09-08-master-catalog-vegetables-pack-conversions L298]
+- P-042 2026-09-08 USC to Agility: Deborah and Jp: Upload more items to see how previous cost behaves. OPEN [src: 2026-09-08-master-catalog-vegetables-pack-conversions L204]
+- P-043 2026-09-08 USC to Agility: Deborah and Jp: Try the system and test RFQs and vendor invoices as much as possible; Deborah agreed at L317. OPEN [src: 2026-09-08-master-catalog-vegetables-pack-conversions L315-317]

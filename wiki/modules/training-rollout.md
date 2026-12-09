@@ -4,6 +4,7 @@
 - Once operational, staff will photograph items before adding them. [src: 2026-08-20-vendor-bill-units-per-case-review L389]
 - The changes from this week's sessions are already on the QA site. [src: 2026-08-20-vendor-bill-units-per-case-review L593]
 - Deborah plans to use the invoice number search at the start of go-live to check that entries are made properly. [src: 2026-09-07-master-catalogue-case-pricing-review L144]
+- A deploy takes about 5 to 6 minutes and the server is not working during that time. [src: 2026-09-08-master-catalog-vegetables-pack-conversions L105]
 
 ## Requirements
 - R-019 Deborah wants a status column on her Google Sheet showing which issues are completed. (first raised 2026-08-20, last 2026-08-20, 1 meeting) [src: 2026-08-20-vendor-bill-units-per-case-review L598]
@@ -14,6 +15,8 @@
 - P-027 Post the copy and paste shortcuts in the WhatsApp group. (status in open.md)
 - P-028 Push all the changes after reviewing the last items. (status in open.md)
 - P-031 Test the changes once they are pushed. (status in open.md)
+- P-040 Test the system this weekend and run more tests of the new behaviour. (status in open.md)
+- P-043 Try the system and test RFQs and vendor invoices as much as possible; Deborah agreed at L317. (status in open.md)
 
 ## History
 - 2026-08-20 R-019 raised: Deborah wants a status column on her Google Sheet showing which issues are completed.

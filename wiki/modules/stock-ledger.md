@@ -7,17 +7,23 @@
 - D-009 2026-08-20 For meat, the exact billed weight (38.7 kg), not the nominal 40 kg, goes into inventory. [src: 2026-08-20-vendor-bill-units-per-case-review L314-315]
 - A line of 5 cases of 15 kg shows in inventory as 75 kg and 5 cases. [src: 2026-08-20-vendor-bill-units-per-case-review L417-418]
 - Received goods are marked with color stickers and name tags before cold storage. [src: 2026-09-04-case-counts-po-linking-shipserv L67]
+- D-019 2026-09-08 Items from the vegetable supplier (transcribed as Dylan Martinez, DM vegetables) are assigned straight to a ship and bypass inventory. [src: 2026-09-08-master-catalog-vegetables-pack-conversions L156-160]
+- Meat can be stored; Deborah gave its shelf life as about 2 years, as transcribed, against a week or two for vegetables. [src: 2026-09-08-master-catalog-vegetables-pack-conversions L148]
 
 ## Requirements
 - R-004 Weight lines: cases differ in weight (9.5 to 10.1 kg), so allocate to a vessel by the actual weighed quantity; the balance stays for the next vessel (100 kg: 50.1 to one ship, 49.9 to the next). (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L72-83]
 - R-006 Part-case use: pull the part used (6 of 12 bottles) and leave the rest in inventory, visible to others. (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L10, L18-20]
 - R-007 Stock first: if stock covers a client line, assign it from stock with no vendor invoice. If stock is short (5 of 15 kg), buy the whole quantity and it enters stock. (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L110-114]
 - R-012 Inventory should show both the number of cases and the kg in stock. (first raised 2026-08-20, last 2026-08-20, 1 meeting) [src: 2026-08-20-vendor-bill-units-per-case-review L106]
+- R-046 Vegetables are not kept in stock; they must be assigned to a ship. (first raised 2026-09-08, last 2026-09-08, 1 meeting) [src: 2026-09-08-master-catalog-vegetables-pack-conversions L154]
 
 ## Open
 - None recorded yet.
+- P-038 Build the vegetable supplier rule: goods assigned straight to a ship, no inventory sync. (status in open.md)
+- P-041 Put vegetables through the system to see how the direct-to-ship flow works. (status in open.md)
 
 ## History
+- 2026-09-08 D-019 agreed: Items from the vegetable supplier (transcribed as Dylan Martinez, DM vegetables) are assigned straight to a ship and by... [src: 2026-09-08-master-catalog-vegetables-pack-conversions L156-160] R-046 raised: Vegetables are not kept in stock; they must be assigned to a ship.
 - 2026-08-20 D-009 agreed: For meat, the exact billed weight (38.7 kg), not the nominal 40 kg, goes into inventory. [src: 2026-08-20-vendor-bill-units-per-case-review L314-315] R-012 raised: Inventory should show both the number of cases and the kg in stock.
 - 2026-08-03 First meeting: R-004, R-006, R-007 raised. [src: 2026-08-03-vendor-invoice-price-list-demo L10-83, L110-114]
 

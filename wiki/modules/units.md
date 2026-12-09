@@ -27,11 +27,19 @@
 - One item showed 46 per pound and 101 per kg (Deborah's reading; Kaushal earlier called 46 a per kg price, L58). [src: 2026-09-07-master-catalogue-case-pricing-review L73]
 - The edit button on a master catalogue item shows how pieces convert to pounds and other units. [src: 2026-09-07-master-catalogue-case-pricing-review L72]
 - Small rounding differences come from repeated USD and TTD conversion. [src: 2026-09-07-master-catalogue-case-pricing-review L79]
+- D-021 2026-09-08 Pack conversions stay as the vendor supplied them on the invoice (for example 30 stays 30). Do not edit the conversion in the master catalog after stock is synced, because it will not reconcile. [src: 2026-09-08-master-catalog-vegetables-pack-conversions L263]
+- D-022 2026-09-08 The same product with a different pack size from a different vendor is a separate item and a separate stock line (24 dozen eggs versus 30 dozen eggs). [src: 2026-09-08-master-catalog-vegetables-pack-conversions L262-263, L267]
+- Pack unit and kg/LB prices were correct after the update, with 170 divided by 4 giving 37.50. [src: 2026-09-08-master-catalog-vegetables-pack-conversions L96]
+- A changed conversion changes stock quantity in cases while the vendor invoice still says 1 case, so the two stop matching. [src: 2026-09-08-master-catalog-vegetables-pack-conversions L237]
+- Pack size is fetched automatically from the vendor invoice when it is written there; otherwise it is added manually. [src: 2026-09-08-master-catalog-vegetables-pack-conversions L281]
+- Eggs: the normal standard is one case of 30 dozens; a second supplier sells 24 dozens per case when eggs are scarce. [src: 2026-09-08-master-catalog-vegetables-pack-conversions L256]
 
 ## Requirements
 - R-014 The system should calculate the per kg price itself when the line is entered in kg, instead of staff dividing by hand. (first raised 2026-08-20, last 2026-08-20, 1 meeting) [src: 2026-08-20-vendor-bill-units-per-case-review L183]
 - R-018 Count items that vessels request by kg (corn on the cob) need pricing per kg without manual work. (first raised 2026-08-20, last 2026-08-20, 1 meeting) [src: 2026-08-20-vendor-bill-units-per-case-review L348]
 - R-023 Eggs must work when ordered by case, by piece or by dozen. (first raised 2026-08-31, last 2026-08-31, 1 meeting) [src: 2026-08-31-vendor-invoice-units-meat-boxes L314]
+- R-045 A unit changed on a vendor invoice (for example box to pound) must carry across to the master catalog automatically. (first raised 2026-09-08, last 2026-09-08, 1 meeting) [src: 2026-09-08-master-catalog-vegetables-pack-conversions L92-94, L100]
+- R-048 Prices that should be equal for the same item (per kg against per LB, as discussed) must match up. (first raised 2026-09-08, last 2026-09-08, 1 meeting) [src: 2026-09-08-master-catalog-vegetables-pack-conversions L86]
 
 ## Open
 - P-010 Look into converting the per case price to a per kg price automatically. (status in open.md)
@@ -42,8 +50,12 @@
 - P-016 Add a feature that blocks wrong meat entries from reaching the master file. (status in open.md)
 - P-018 Come up with a solution for the meat entries and for the box counts and show it to USC. (status in open.md)
 - Q-015 How many decimal places should converted kg weights keep? Deborah said four or five, Kaushal said two, and no result was stated. (status in open.md)
+- Q-017 Why did the pound unit set on the vendor invoice not transfer to the master catalog? Kaushal suspected timing of the push and later said it needs investigating. (status in open.md)
+- Q-018 Why do two prices that should match differ by a few cents (transcribed as 2750 and 2755)? (status in open.md)
+- P-037 Investigate why the pound unit entered on a vendor invoice did not reach the master catalog. (status in open.md)
 
 ## History
+- 2026-09-08 D-021 agreed: Pack conversions stay as the vendor supplied them on the invoice (for example 30 stays 30). Do not edit the conversion ... [src: 2026-09-08-master-catalog-vegetables-pack-conversions L263] D-022 agreed: The same product with a different pack size from a different vendor is a separate item and a separate stock line (24 do... [src: 2026-09-08-master-catalog-vegetables-pack-conversions L262-263, L267] R-045 raised: A unit changed on a vendor invoice (for example box to pound) must carry across to the master catalog automat... R-048 raised: Prices that should be equal for the same item (per kg against per LB, as discussed) must match up. Q-017 opened: Why did the pound unit set on the vendor invoice not transfer to the master catalog? Kaushal suspected timing... Q-018 opened: Why do two prices that should match differ by a few cents (transcribed as 2750 and 2755)?
 - 2026-09-04 D-015 agreed: Agility will use 2.2 as the pounds to kg factor, matching USC's usual rate; Deborah's own figure was also heard as 2.21. [src: 2026-09-04-case-counts-po-linking-shipserv L383] Q-015 opened: How many decimal places should converted kg weights keep? Deborah said four or five, Kaushal said two, and no...
 - 2026-08-31 D-010 agreed: Unit size is a measurable unit (LBS, kg) and the line price is per pack unit (case, box). [src: 2026-08-31-vendor-invoice-units-meat-boxes L272-273, L349] R-023 raised: Eggs must work when ordered by case, by piece or by dozen. Q-009 opened: Should vendor invoice units be restricted to the recognized list with a drop down? Kaushal offered it, Debora... Q-010 opened: How should meat sold by pound in boxes of varying weight be entered? Kaushal doubted box should be used at al...
 - 2026-08-24 Q-008 opened: Deborah appears to ask whether units in a case is compulsory on file upload and why she has to enter 12 or 8 ...
