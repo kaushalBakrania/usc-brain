@@ -7,6 +7,7 @@
 - D-014 2026-09-04 Quote, confirmed order and vendor PO lists drop the email column and show client, vessel, category and the confirm order number instead of the quotation number. [src: 2026-09-04-case-counts-po-linking-shipserv L255, L259]
 - Tidal chains the RFQ, quotation, confirmed order, vendor POs and client invoice. [src: 2026-09-04-case-counts-po-linking-shipserv L193]
 - Some clients use one PO for everything and some use a separate PO per department. [src: 2026-09-04-case-counts-po-linking-shipserv L176-178]
+- Kaushal says confirm order and vendor PO are done and were tried on test data; real data is with USC. [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L762]
 
 ## Requirements
 - None recorded yet.

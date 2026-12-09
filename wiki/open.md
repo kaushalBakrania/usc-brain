@@ -33,6 +33,10 @@
 - Q-030 2026-09-24 OPEN Can the pack size be entered once from the Review page when a price is approved? Kaushal answered that Review shows only what changed, and the conversion is added in the master catalog afterwards. Asked by JP. [src: 2026-09-24-quotation-price-vat-bill-status L368-373]
 - Q-031 2026-09-25 OPEN Should item profit show in both TT and USD or only one currency? The answer in the transcript is garbled. Asked by Kaushal. [src: 2026-09-25-vendor-invoice-quotation-demo-review L125]
 - Q-032 2026-09-25 OPEN Why does review flag the grand total of one Lawrence invoice off by about 300 when the lines look right? Kaushal said the invoice predates the code change, so a re-test with a new invoice is pending. Asked by matt. [src: 2026-09-25-vendor-invoice-quotation-demo-review L336]
+- Q-033 2026-09-30 OPEN For the 20 items with mismatched prices, is the case price or the unit price correct? JP thinks it is a simple input error and is checking. Asked by Kaushal Bakrania. [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L88-89]
+- Q-034 2026-09-30 OPEN Why did JP's RFQs, by upload and by email, still end in the error section? Kaushal said he would have to look into it; the cause was not stated clearly. Asked by JP. [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L170-175]
+- Q-035 2026-09-30 OPEN When the vendor's credit note arrives as well as USC's own debit note, are the two merged or attached together? Asked by JP. [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L549]
+- Q-036 2026-09-30 OPEN JP was unsure whether, once the real vendor invoice arrives from the supplier, it still has to be uploaded to inventory; the answer given was only about test invoices. Asked by JP. [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L777]
 
 ## Promises: Agility owes USC
 - P-001 2026-08-03 Agility to USC: plan for assorted items, tomorrow (2026-08-04). Kaushal. OPEN [src: 2026-08-03-vendor-invoice-price-list-demo L167-169]
@@ -94,6 +98,11 @@
 - P-077 2026-09-25 Agility to USC: Kaushal: Put the pack automatically into the client-visible remarks on quote lines. OPEN [src: 2026-09-25-vendor-invoice-quotation-demo-review L496-498]
 - P-078 2026-09-25 Agility to USC: Kaushal: Add a true profit line that excludes transport and keep the transport amount on the quote. OPEN [src: 2026-09-25-vendor-invoice-quotation-demo-review L655]
 - P-079 2026-09-25 Agility to USC: Kaushal: Label USD amounts on the quote as USD. OPEN [src: 2026-09-25-vendor-invoice-quotation-demo-review L565]
+- P-086 2026-09-30 Agility to USC: Kaushal Bakrania: Update the prices for the 20 items once USC reviews them. OPEN [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L89]
+- P-090 2026-09-30 Agility to USC: Kaushal Bakrania: Configure the credit note print template. OPEN [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L370]
+- P-091 2026-09-30 Agility to USC: Kaushal Bakrania: Link credit notes into accounts payable, do internal testing, then give it to USC. OPEN [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L699]
+- P-092 2026-09-30 Agility to USC: Kaushal Bakrania: Finish client invoices first, then build the accounts for client invoices. OPEN [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L708]
+- P-093 2026-09-30 Agility to USC: Kaushal Bakrania: Vendor invoice fixes to be done by Friday; Deborah stated it and Kaushal said yeah. Due 2026-10-02. OPEN [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L758-760]
 
 ## Promises: USC owes Agility
 - P-008 2026-08-03 USC to Agility: Deborah to use the vendor invoice module for two or three days and send any additions. OPEN [src: 2026-08-03-vendor-invoice-price-list-demo L174-175]
@@ -121,3 +130,9 @@
 - P-082 2026-09-25 USC to Agility: Jp: Test the quotation generator. OPEN [src: 2026-09-25-vendor-invoice-quotation-demo-review L572-574]
 - P-083 2026-09-25 USC to Agility: Jp: Send the templates, and PriceSmart bills and codes, to the Agility team (recipient inferred). Jp keeps forgetting; matt said to try today (garbled). OPEN [src: 2026-09-25-vendor-invoice-quotation-demo-review L739-744]
 - P-084 2026-09-25 USC to Agility: matt: Go through all the changes shown in the demo. OPEN [src: 2026-09-25-vendor-invoice-quotation-demo-review L734]
+- P-085 2026-09-30 USC to Agility: JP: Review the 20 items with mismatched case and unit prices and say which is right. OPEN [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L88-89]
+- P-087 2026-09-30 USC to Agility: Deborah: Send sample vendor invoices by email, a few at a time, starting with vendors not yet in the system. OPEN [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L18-21, L207]
+- P-088 2026-09-30 USC to Agility: Deborah: Send a sample of USC's credit notes for the print template. OPEN [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L372]
+- P-089 2026-09-30 USC to Agility: Deborah: Send USC's own format for the client; the document type is not clear in the transcript. OPEN [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L491]
+- P-094 2026-09-30 USC to Agility: Deborah: Concentrate testing on RFQs, then confirm orders and vendor purchase orders. OPEN [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L715]
+- P-095 2026-09-30 USC to Agility: JP: Try the RFQ upload again and check the quotation Kaushal generated, the next day. Due 2026-10-01. OPEN [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L740, L809]

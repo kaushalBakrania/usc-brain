@@ -1,6 +1,7 @@
 # Calendar
 
 ## 2026-09
+- 2026-09-30 | Price list load, credit notes and RFQ check | working session | Kaushal reported that the USC price list of about 1200 items is in the master catalogue on production (1809 items), with 20 items where case price an... | [summary](meetings/2026-09-30-price-list-credit-notes-rfq-walkthrough.md)
 - 2026-09-25 | Vendor Invoice and Quotation Review With USC | demo and test feedback | Kaushal demoed the vendor invoice review page and the quotation generator to the USC side after about five minutes of echo trouble. | [summary](meetings/2026-09-25-vendor-invoice-quotation-demo-review.md)
 - 2026-09-24 | Quotation price transfer and vendor bill review | test feedback and demo | Agility says the earlier asks are built (supplier dropdown with magnifier button, packaging column, vendor bill changes) and walks USC through the ve... | [summary](meetings/2026-09-24-quotation-price-vat-bill-status.md)
 - 2026-09-22 | Quotation Item Picker, Catalog Approval and Returns | demo and test feedback | JP and Deborah (USC) reviewed the quotation item picker with Kaushal (Agility). They want pack and case size shown, the ship's item name kept, and th... | [summary](meetings/2026-09-22-quotation-picker-catalog-approval-returns.md)

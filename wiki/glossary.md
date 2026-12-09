@@ -49,6 +49,10 @@
 - Cost price: the final VAT-inclusive price on the quote. [src: 2026-09-24-quotation-price-vat-bill-status L282]
 - Price from invoice: price source on a quote row showing which invoice the price came from. [src: 2026-09-25-vendor-invoice-quotation-demo-review L53, L174]
 - Reprice lines to cover charges: quote button that raises line selling prices to cover a transport amount (label garbled in transcript). [src: 2026-09-25-vendor-invoice-quotation-demo-review L626-628]
+- Credit note: document USC gives a client for returned goods or a discount. [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L458]
+- Debit note: document USC gives a vendor to cut the amount of returned goods; the vendor replies with a credit note. [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L458-469]
+- Payment run: accounts payable screen where unpaid invoices due by a date are ticked and paid together. [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L612-655]
+- Vendor return: a return of goods or money against a vendor invoice, made from the vendor side. [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L421-428]
 
 ## USC terms
 - Assorted yoghurt, assorted cookies: items ordered without flavour; the supplier mixes flavours. [src: 2026-08-03-vendor-invoice-price-list-demo L151-153, L158, L164]
@@ -77,6 +81,8 @@
 - TT: TT dollars. USD amounts show as plain dollars on the quote. [src: 2026-09-25-vendor-invoice-quotation-demo-review L560]
 - Chandlers: other ship suppliers that compete with USC on quotes. [src: 2026-09-25-vendor-invoice-quotation-demo-review L201-215]
 - Oceanic: a client (as transcribed) that asks USC to include transport in unit prices. [src: 2026-09-25-vendor-invoice-quotation-demo-review L509, L704]
+- Goods Return Form: USC's office form for goods that do not match the order; the supplier signs it as evidence of the return. [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L231-240]
+- Charge account vendors and cash vendors: Deborah's two groups of vendors; she starts invoice samples with charge account vendors (as transcribed). [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L819]
 
 ## Suppliers
 - LJ Williams: supplies yoghurt (transcript also reads "LG" at L164). [src: 2026-08-03-vendor-invoice-price-list-demo L147, L153, L164]
@@ -99,6 +105,9 @@
 - Price Smart: a supplier whose bills carry product codes and are the main bill type still to work on. [src: 2026-09-22-quotation-picker-catalog-approval-returns L365]
 - Albrasco: supplier on the streaky bacon example line (spelled Albrasco and Albrusco in the transcript). [src: 2026-09-24-quotation-price-vat-bill-status L144, L223]
 - West code: supplier name as transcribed, shown on three quote lines; real spelling unknown. [src: 2026-09-24-quotation-price-vat-bill-status L314]
+- Blue Waters: water supplier used in the return example. [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L498-502]
+- Camacho Brothers, Associative Brands Limited, LJ Williams: new vendors created without invoices. [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L126, L133]
 
 ## Vessels and ports
 - Corn ship: vessel name read as a bill line, spelled 'count ship', 'can't ship' and 'conship' elsewhere in the transcript [src: 2026-09-14-bug-review-bills-returns-pricing L127, L131, L188, L192]
+- Hulk: vessel name as transcribed; JP's RFQs for it went to the error section. [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L155]

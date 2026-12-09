@@ -21,6 +21,10 @@
 - Review refuses to confirm totals when it cannot read the bottom total figures to compare against. [src: 2026-09-25-vendor-invoice-quotation-demo-review L307]
 - Lawrence's invoice gives a line total (extension) but no unit price per pound or case. [src: 2026-09-25-vendor-invoice-quotation-demo-review L318]
 - A button per vendor lists all remembered items for that vendor. [src: 2026-09-25-vendor-invoice-quotation-demo-review L409]
+- D-052 2026-09-30 Agility will study a batch of vendor invoices and train its model, instead of fixing vendor invoice extraction one invoice at a time. [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L190-193]
+- Deborah says vendors show a discounted price without the word discount. [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L11]
+- Deborah believes the Blue Waters invoices carried a subtotal. [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L14]
+- Kaushal said Preet found vendor invoice extraction frustrating and Agility is working on it. [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L181]
 
 ## Requirements
 - None recorded yet.
@@ -33,8 +37,10 @@
 - P-033 Run tests to find the best invoice format for Lawrence, discuss with Kaushal, and come back with a solid answer. (status in open.md)
 - P-034 Talk to Lawrence about the invoice format (inferred from the combined label 'Deborah and Jp'). (status in open.md)
 - P-075 Change the code so all Lawrence invoices are read correctly once USC sends the new Lawrence bill. (status in open.md)
+- P-087 Send sample vendor invoices by email, a few at a time, starting with vendors not yet in the system. (status in open.md)
 
 ## History
+- 2026-09-30 D-052 agreed: Agility will study a batch of vendor invoices and train its model, instead of fixing vendor invoice extraction one invo... [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L190-193]
 - 2026-09-14 R-051 raised: A vessel name must not become a bill line, and a wrong line must be deletable.
 - 2026-09-07 D-018 agreed: An agreed invoice format will be requested from Lawrence Marketing only, not from other suppliers. [src: 2026-09-07-master-catalogue-case-pricing-review L175] R-043 raised: The word 'case' should be taken out of the item description on Lawrence bills and placed in its own place. Q-016 opened: Where should the weight and the case count go on Lawrence's invoice (left column or other column)? Preet has ...
 - 2026-08-03 First meeting: confidence score and verify demoed. [src: 2026-08-03-vendor-invoice-price-list-demo L136-147]

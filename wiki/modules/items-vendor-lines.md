@@ -46,6 +46,11 @@
 - For PriceSmart the item code is shown and the item name is set the first time, then remembered. [src: 2026-09-25-vendor-invoice-quotation-demo-review L450]
 - The master catalogue stores only a VAT yes or no, not the VAT rate. [src: 2026-09-25-vendor-invoice-quotation-demo-review L243]
 - A quote price can be edited through the catalogue link and its source set to manual. [src: 2026-09-25-vendor-invoice-quotation-demo-review L719]
+- D-053 2026-09-30 New vendors without invoices are created with fake emails; the fake email is replaced when the first real invoice from that vendor arrives. [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L128-133]
+- The master catalogue on production holds 1809 items. [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L103]
+- Example price mismatch: case price 319 with unit price 53; Kaushal says case price per unit should be 39 (Deborah worked it as 319 divided by 8). [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L52-58]
+- New vendors created without invoices include Camacho Brothers, Associative Brands Limited and LJ Williams. [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L126, L133]
+- Placeholder vendor emails use a local.invalid address. [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L131]
 
 ## Requirements
 - R-001 Assorted items are one item in stock, on the client invoice and in the generator, even though supplier lines carry flavours (example: 10 vanilla, 10 chocolate, 5 other = 30 packs shown as one line). (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L149-153, L158-160]
@@ -84,8 +89,12 @@
 - P-062 Add a button on the quote line to add a new item to the master catalog, which goes to an admin for approval. (status in open.md)
 - Q-030 Can the pack size be entered once from the Review page when a price is approved? Kaushal answered that Review shows only what changed, and the conversion is added in the master catalog afterwards. (status in open.md)
 - P-073 Send the PriceSmart item list with codes once he has added the remaining items. (status in open.md)
+- Q-033 For the 20 items with mismatched prices, is the case price or the unit price correct? JP thinks it is a simple input error and is checking. (status in open.md)
+- P-085 Review the 20 items with mismatched case and unit prices and say which is right. (status in open.md)
+- P-086 Update the prices for the 20 items once USC reviews them. (status in open.md)
 
 ## History
+- 2026-09-30 D-053 agreed: New vendors without invoices are created with fake emails; the fake email is replaced when the first real invoice from ... [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L128-133] Q-033 opened: For the 20 items with mismatched prices, is the case price or the unit price correct? JP thinks it is a simpl...
 - 2026-09-25 R-100 raised: Catalogue prices follow the most recent invoice price for every vendor, PriceSmart included, so prices are ev...
 - 2026-09-24 R-091 raised: Review entries for items that were not bought should be kept so another ship can reuse them next month. Q-030 opened: Can the pack size be entered once from the Review page when a price is approved? Kaushal answered that Review...
 - 2026-09-22 D-038 agreed: Items added from a quote line wait in pending review. Anything that affects a price or adds to the master catalog is re... [src: 2026-09-22-quotation-picker-catalog-approval-returns L180, L198] D-039 agreed: One master catalog, not a separate quotes section. Each price shows its source (historical quotation or vendor invoice)... [src: 2026-09-22-quotation-picker-catalog-approval-returns L220] R-077 raised: The master catalog must be as accurate as possible. Deborah says this is the most important thing. R-078 raised: A catalog price that came from a quote should be replaced by the real price once the purchase invoice is uplo... Q-028 opened: Kaushal asked whether to remove the historical quote data pulled from the invoices USC gave, because it is no...

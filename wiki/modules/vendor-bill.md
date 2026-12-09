@@ -63,6 +63,8 @@
 - Update on a review row changes the master catalogue row. New item adds a new master catalogue row. [src: 2026-09-25-vendor-invoice-quotation-demo-review L55]
 - Review shows a credit terms mismatch when the invoice says zero days and the vendor file says 30. [src: 2026-09-25-vendor-invoice-quotation-demo-review L57]
 - The review has a view-only screen and an editable one. matt could not change fields until he left the view screen. [src: 2026-09-25-vendor-invoice-quotation-demo-review L90]
+- Kaushal suggested generating test vendor invoices from vendor POs with ChatGPT or Claude, for testing only, since real invoices will not exist for test data. [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L774]
+- The production link is not the most updated; vendor invoice fixes are not there yet. [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L754]
 
 ## Requirements
 - R-003 USC wants vendor invoices linked to client invoice numbers (U0001 and up), shown both ways, so it can see where a purchase went. (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L65-70, L130-134]
@@ -106,8 +108,11 @@
 - P-076 Look into why the Lawrence invoice total is flagged off. (status in open.md)
 - P-080 Upload new Lawrence invoices for testing. (status in open.md)
 - P-081 Go through the Lawrence bill later and look for why the total was flagged off. (status in open.md)
+- Q-036 JP was unsure whether, once the real vendor invoice arrives from the supplier, it still has to be uploaded to inventory; the answer given was only about test invoices. (status in open.md)
+- P-093 Vendor invoice fixes to be done by Friday; Deborah stated it and Kaushal said yeah. (status in open.md)
 
 ## History
+- 2026-09-30 Q-036 opened: JP was unsure whether, once the real vendor invoice arrives from the supplier, it still has to be uploaded to...
 - 2026-09-25 R-093 raised: When the vendor file credit terms are correct (30 days) and the invoice shows none, the reviewer must be able... R-094 raised: The line total (extension) should recalculate automatically when the reviewer changes the unit price, to cut ... Q-032 opened: Why does review flag the grand total of one Lawrence invoice off by about 300 when the lines look right? Kaus...
 - 2026-09-24 D-042 agreed: Charge account purchases use Not paid yet with a date and a reference note. No separate charge account status is added. [src: 2026-09-24-quotation-price-vat-bill-status L65-70] D-043 agreed: Paid in full will accept a payment date up to one week in the future. [src: 2026-09-24-quotation-price-vat-bill-status L77-78] R-089 raised: Paid in full needs a future date because cheques are often collected about a week later when nobody is in to ... R-090 raised: Charge account vendors should be told apart from vendors paid when goods arrive.
 - 2026-09-22 Q-029 opened: Deborah raised a concern about long multi-page invoices (a store named 'Massey stores' in the transcript). Th...

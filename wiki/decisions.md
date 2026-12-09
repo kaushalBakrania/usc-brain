@@ -48,6 +48,7 @@
 ## stock-ledger
 - D-009 2026-08-20 For meat, the exact billed weight (38.7 kg), not the nominal 40 kg, goes into inventory. [src: 2026-08-20-vendor-bill-units-per-case-review L314-315]
 - D-019 2026-09-08 Items from the vegetable supplier (transcribed as Dylan Martinez, DM vegetables) are assigned straight to a ship and bypass inventory. [src: 2026-09-08-master-catalog-vegetables-pack-conversions L156-160]
+- D-054 2026-09-30 Once stock is in inventory the quantity is locked; to change it, make a vendor return. [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L478-481]
 
 ## items-vendor-lines
 - D-011 2026-08-31 The same item in different packaging is kept as separate rows, and the quotation generator shows the other packaging as an option. [src: 2026-08-31-vendor-invoice-units-meat-boxes L220]
@@ -57,16 +58,19 @@
 - D-035 2026-09-17 PriceSmart prices come from vendor invoices, not fetched on each RFQ. Agility only maps the PriceSmart item code and description to the item. [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L244-248]
 - D-038 2026-09-22 Items added from a quote line wait in pending review. Anything that affects a price or adds to the master catalog is reviewed by an admin first. [src: 2026-09-22-quotation-picker-catalog-approval-returns L180, L198]
 - D-039 2026-09-22 One master catalog, not a separate quotes section. Each price shows its source (historical quotation or vendor invoice) and its date. [src: 2026-09-22-quotation-picker-catalog-approval-returns L220]
+- D-053 2026-09-30 New vendors without invoices are created with fake emails; the fake email is replaced when the first real invoice from that vendor arrives. [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L128-133]
 
 ## confirmed-order
 - D-014 2026-09-04 Quote, confirmed order and vendor PO lists drop the email column and show client, vessel, category and the confirm order number instead of the quotation number. [src: 2026-09-04-case-counts-po-linking-shipserv L255, L259]
 
 ## ai-extraction
 - D-018 2026-09-07 An agreed invoice format will be requested from Lawrence Marketing only, not from other suppliers. [src: 2026-09-07-master-catalogue-case-pricing-review L175]
+- D-052 2026-09-30 Agility will study a batch of vendor invoices and train its model, instead of fixing vendor invoice extraction one invoice at a time. [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L190-193]
 
 ## returns
 - D-025 2026-09-14 A short delivery is handled with the existing return receipt: load the billed quantity, then return the missing quantity so its price and quantity are removed. [src: 2026-09-14-bug-review-bills-returns-pricing L203-208]
 - D-026 2026-09-14 A return caused by USC gets an internal credit note. When the supplier issues a credit note, USC uses the supplier's number. [src: 2026-09-14-bug-review-bills-returns-pricing L208-211]
+- D-055 2026-09-30 The document USC gives a client is a credit note; the document USC gives a vendor is a debit note, and the vendor sends back a credit note. [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L458-462]
 
 ## users-roles
 - D-045 2026-09-24 Changes by non-admin users go to Review for admin approval. Admin changes apply directly to the master catalog. [src: 2026-09-24-quotation-price-vat-bill-status L349]
