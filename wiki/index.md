@@ -1,3 +1,28 @@
-Next IDs: D-001 R-001 Q-001 P-001
+Next IDs: D-004 R-012 Q-006 P-009
 
 # Index
+
+## Core pages
+- [overview.md](overview.md): current state of the project, one line per module and the top open issues.
+- [calendar.md](calendar.md): every meeting by month, newest first.
+- [decisions.md](decisions.md): every decision, grouped by module (D-001 to D-003).
+- [open.md](open.md): open questions and promises both ways (Q-001 to Q-005, P-001 to P-008).
+- [people.md](people.md): everyone who speaks, side, role, speaker-label aliases.
+- [glossary.md](glossary.md): USC terms, product terms, supplier names.
+- [log.md](log.md): append-only list of operations.
+
+## Meetings
+- [meetings/2026-08-03-vendor-invoice-price-list-demo.md](meetings/2026-08-03-vendor-invoice-price-list-demo.md): vendor invoice allocation rules, client price list demo, VAT view.
+
+## Modules
+- [modules/vendor-bill.md](modules/vendor-bill.md): vendor invoice upload, allocation to inventory or vessel, links to client invoices.
+- [modules/client-invoice.md](modules/client-invoice.md): client invoice numbering, stock or purchase per line, supplier trace.
+- [modules/stock-ledger.md](modules/stock-ledger.md): part-case use, weighed cases, stock first.
+- [modules/items-vendor-lines.md](modules/items-vendor-lines.md): assorted items such as yoghurt and cookies.
+- [modules/rfq-quotation.md](modules/rfq-quotation.md): client price list, quotation, export, client view.
+- [modules/confirmed-order.md](modules/confirmed-order.md): convert price list reply to a confirmed order.
+- [modules/ai-extraction.md](modules/ai-extraction.md): confidence score, warnings, verify.
+- [modules/commercial.md](modules/commercial.md): VAT rules, quotation validity.
+
+## Specs and prep
+- None yet.

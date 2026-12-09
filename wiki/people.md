@@ -1,1 +1,6 @@
 # People
+
+- Deborah Abraham. Side: USC. Role: buys for vessels, bills clients, manages a stockman and staff. Aliases: none seen. The name "JP" is used toward this label at L48 and by this label at L147 of 2026-08-03-vendor-invoice-price-list-demo; unresolved whether a second USC person spoke under it. [src: 2026-08-03-vendor-invoice-price-list-demo L12, L74, L314, L48, L147]
+- Kalpesh Matang. Side: Agility (inferred: speaks as one of the builders). Role: asks about data links, recommends fields; started the transcription. Aliases: none seen. [src: 2026-08-03-vendor-invoice-price-list-demo L5, L23, L27, L167]
+- Kaushal Bakrania. Side: Agility (inferred: commits to build features). Role: takes the feature commitments. Aliases: speaker label "Kaushal  Bakrania" with two spaces. [src: 2026-08-03-vendor-invoice-price-list-demo L93, L129, L167]
+- Ayushi Soni. Side: Agility (inferred: demos the product). Role: demoed the vendor invoice screen and the client price list. Aliases: none seen. [src: 2026-08-03-vendor-invoice-price-list-demo L136, L200, L321]

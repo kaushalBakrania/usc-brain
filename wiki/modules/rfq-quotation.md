@@ -1,0 +1,24 @@
+# rfq-quotation
+
+## Current state
+- A client price list is built from the master catalogue. The app gives a copy-link: the client enters quantities and remarks and submits an order. [src: 2026-08-03-vendor-invoice-price-list-demo L200-208]
+- The demo order showed 50 units at 0.65, no VAT because the item carries none. The remark entered in the demo did not appear (Q-005). [src: 2026-08-03-vendor-invoice-price-list-demo L210]
+- The 5% beside the price is markup, not VAT; markup is editable per list (example 5 to 10). [src: 2026-08-03-vendor-invoice-price-list-demo L214, L266-268]
+- Status shows not sent or sent. Send emails the list to the client with a subject and flips the status. [src: 2026-08-03-vendor-invoice-price-list-demo L260-262]
+- Whether VAT applies comes from the master catalogue. [src: 2026-08-03-vendor-invoice-price-list-demo L270]
+- Export downloads an Excel file; on 2026-08-03 it was the same file the client receives. Ayushi said she removed the markup column and would rename extension price to total selling price. [src: 2026-08-03-vendor-invoice-price-list-demo L274, L284-286, L306]
+- Price list versus quotation: a price list has about 700 items and the client picks; its prices are used 6 to 12 months and run a little higher. A quotation answers the client's own list with exact quantities, is more current, and is valid one month. [src: 2026-08-03-vendor-invoice-price-list-demo L329-335, L340-342]
+- D-001 2026-08-03 The client view shows the selling price only, no VAT column. [src: 2026-08-03-vendor-invoice-price-list-demo L228-229]
+
+## Requirements
+- R-008 The client sees description, unit of measure, quantity, unit price, extension and remarks. Staff also see source (which supplier's price) and last updated. (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L281-295]
+- R-009 Export is for the client only; staff get a separate internal view, and can preview what the client will get before sending, because an email cannot be recalled. (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L305-316]
+
+## Open
+- Q-004 OPEN Client export versus internal view. Q-005 OPEN Missing remark. P-004, P-005 OPEN. See [open.md](../open.md).
+
+## History
+- 2026-08-03 First meeting: D-001 agreed; R-008, R-009 raised. [src: 2026-08-03-vendor-invoice-price-list-demo L200-316]
+
+## Related
+confirmed-order, commercial (VAT, validity), client-invoice, items-vendor-lines.

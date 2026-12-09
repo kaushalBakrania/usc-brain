@@ -1,1 +1,20 @@
 # Open
+
+## Questions
+- Q-001 2026-08-03 OPEN How to process very long supermarket receipts that do not fit one photo. Video upload is not supported; PDF and image only. Asked by Deborah Abraham. [src: 2026-08-03-vendor-invoice-price-list-demo L177-186]
+- Q-002 2026-08-03 OPEN How does a vendor invoice assigned to ship A or B show up in the client invoice quantities? Asked by Deborah Abraham. Ayushi had not explored client invoices yet. [src: 2026-08-03-vendor-invoice-price-list-demo L193-196]
+- Q-003 2026-08-03 OPEN How will assorted items (yoghurt, cookies) be held as one item while supplier lines carry flavours? Asked by Deborah Abraham; Kaushal said the team does not yet know how. [src: 2026-08-03-vendor-invoice-price-list-demo L149-153, L166-167]
+- Q-004 2026-08-03 OPEN How to split the price list export into a client-only export and an internal view, with a preview before sending? Raised by Deborah Abraham. [src: 2026-08-03-vendor-invoice-price-list-demo L304-316]
+- Q-005 2026-08-03 OPEN Why did the remark entered on the client price list order not appear in the app? Asked by Ayushi Soni. [src: 2026-08-03-vendor-invoice-price-list-demo L210]
+
+## Promises: Agility owes USC
+- P-001 2026-08-03 Agility to USC: plan for assorted items, tomorrow (2026-08-04). Kaushal. OPEN [src: 2026-08-03-vendor-invoice-price-list-demo L167-169]
+- P-002 2026-08-03 Agility to USC: build the inventory-or-vessel prompt on vendor invoice upload (D-002) and the stock-or-purchase prompt on client invoices (D-003). Kaushal: "We will start developing these two features". No date given. OPEN [src: 2026-08-03-vendor-invoice-price-list-demo L93, L115, L129]
+- P-003 2026-08-03 Agility to USC: Ayushi to explain how vendor invoice assignment shows in client invoices (Q-002), tomorrow (2026-08-04). OPEN [src: 2026-08-03-vendor-invoice-price-list-demo L196]
+- P-004 2026-08-03 Agility to USC: Ayushi to say what can be done about client export versus internal view (Q-004), tomorrow (2026-08-04). OPEN [src: 2026-08-03-vendor-invoice-price-list-demo L304]
+- P-005 2026-08-03 Agility to USC: Ayushi to remove the price-with-VAT column from the client view of the price list (D-001). No date given. OPEN [src: 2026-08-03-vendor-invoice-price-list-demo L228]
+- P-006 2026-08-03 Agility to USC: Ayushi to demo the other modules at the next meeting ("7 only, same time"), tomorrow (2026-08-04). OPEN [src: 2026-08-03-vendor-invoice-price-list-demo L319-321]
+- P-007 2026-08-03 Agility to USC: Kaushal to plan for very long receipts (Q-001) and report tomorrow (2026-08-04). OPEN [src: 2026-08-03-vendor-invoice-price-list-demo L183]
+
+## Promises: USC owes Agility
+- P-008 2026-08-03 USC to Agility: Deborah to use the vendor invoice module for two or three days and send any additions. OPEN [src: 2026-08-03-vendor-invoice-price-list-demo L174-175]

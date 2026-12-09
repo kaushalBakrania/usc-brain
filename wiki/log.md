@@ -1,1 +1,4 @@
 # Log
+
+2026-12-09 copy | 43 transcript files from Downloads into raw/originals (checksums match)
+2026-12-09 ingest | 2026-08-03-vendor-invoice-price-list-demo
