@@ -37,6 +37,8 @@
 - One delivery can contain boxes of the same item with different weights. [src: 2026-11-19-bug-review-go-live-plan L175]
 - One speaker says the system already keeps such lines separate (speaker unclear, label Deborah). [src: 2026-11-19-bug-review-go-live-plan L187]
 - The ship chandler inventory lists items currently in USC's warehouse; confirm and sync now updates the existing row. [src: 2026-11-27-inbox-invoice-packs-ifs-pricing L127]
+- Uploading and confirming a vendor invoice with sync adds the goods to inventory, and Kaushal says this is already done. [src: 2026-12-07-bill-scans-ifs-pricesmart-update L242]
+- USC stock only appears after the vendor invoice is uploaded, confirmed and synced. [src: 2026-12-07-bill-scans-ifs-pricesmart-update L244]
 
 ## Requirements
 - R-004 Weight lines: cases differ in weight (9.5 to 10.1 kg), so allocate to a vessel by the actual weighed quantity; the balance stays for the next vessel (100 kg: 50.1 to one ship, 49.9 to the next). (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L72-83]
@@ -53,6 +55,7 @@
 - R-225 USC wants a list of the main items in stock with their quantities. (first raised 2026-11-09, last 2026-11-09, 1 meeting) [src: 2026-11-09-supplier-bill-matching-test-plan L150]
 - R-249 Stock must let the stock man pick one specific box by weight, and a single box can be returned. (first raised 2026-11-19, last 2026-11-19, 1 meeting) [src: 2026-11-19-bug-review-go-live-plan L162-163]
 - R-250 When quoting, USC wants to see how much stock it has so it can use stock instead of buying. (first raised 2026-11-19, last 2026-11-19, 1 meeting) [src: 2026-11-19-bug-review-go-live-plan L44]
+- R-292 USC stock must stay separate from pantry stock. (first raised 2026-12-07, last 2026-12-07, 1 meeting) [src: 2026-12-07-bill-scans-ifs-pricesmart-update L243]
 
 ## Open
 - None recorded yet.
@@ -67,6 +70,7 @@
 - P-178 Give USC a demo of the inventory. (status in open.md)
 
 ## History
+- 2026-12-07 R-292 raised: USC stock must stay separate from pantry stock.
 - 2026-11-19 D-110 agreed: Stock keeps a separate entry per box, each with its own weight; the item total is the sum. [src: 2026-11-19-bug-review-go-live-plan L173-175, L186-188] R-249 raised: Stock must let the stock man pick one specific box by weight, and a single box can be returned. R-250 raised: When quoting, USC wants to see how much stock it has so it can use stock instead of buying.
 - 2026-11-09 R-224 raised: Stock must keep the price it was bought at so a special price can be used on a later client invoice. R-225 raised: USC wants a list of the main items in stock with their quantities. Q-066 opened: What does 'stock in and stock out by hand' mean? Kaushal said it needs the inventory demo first.
 - 2026-11-06 R-220 raised: Inventory should be basic stock in and out, tracked by which vessel it went to. Q-064 opened: How will inventory connect to the invoices? Deborah wants it shown on its own when that part is built.

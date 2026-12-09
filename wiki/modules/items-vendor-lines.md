@@ -90,6 +90,13 @@
 - D-122 2026-12-01 A PriceSmart item number found on the website is stored in the master catalogue so it is not fetched again. JP agreed. [src: 2026-12-01-real-bill-test-pack-ocado-pricesmart L332, L339]
 - The master catalogue already holds the roughly 700 PriceSmart items from JP's earlier Excel. [src: 2026-12-01-real-bill-test-pack-ocado-pricesmart L301]
 - A PriceSmart item picked on the website showed 21 packs per case and 85 g or 3 oz per pack. [src: 2026-12-01-real-bill-test-pack-ocado-pricesmart L316]
+- D-124 2026-12-07 Dylan's prices keep coming as an Excel file uploaded by USC; the vendor-fills-a-link page is not used for now, maybe added later. [src: 2026-12-07-bill-scans-ifs-pricesmart-update L301-305]
+- The IFS page matches items and shows cost, markup and an adjusted markup of 30%; the markup is not yet editable. [src: 2026-12-07-bill-scans-ifs-pricesmart-update L87]
+- PriceSmart web or link prices are final prices and include VAT when the item has VAT. [src: 2026-12-07-bill-scans-ifs-pricesmart-update L102]
+- In Trinidad, Deborah says luxury items carry VAT and basic food items do not, and the list can change by year with the government. [src: 2026-12-07-bill-scans-ifs-pricesmart-update L120-122]
+- A new item code on a vendor invoice is searched on the PriceSmart page to get a proper name and pack size. [src: 2026-12-07-bill-scans-ifs-pricesmart-update L127-129]
+- Fresh vegetables and fruit pull prices only from Dylan's price list, not from finalised quotations. [src: 2026-12-07-bill-scans-ifs-pricesmart-update L335]
+- Dylan's special prices for one vessel are given verbally, not by email. [src: 2026-12-07-bill-scans-ifs-pricesmart-update L338]
 
 ## Requirements
 - R-001 Assorted items are one item in stock, on the client invoice and in the generator, even though supplier lines carry flavours (example: 10 vanilla, 10 chocolate, 5 other = 30 packs shown as one line). (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L149-153, L158-160]
@@ -121,6 +128,9 @@
 - R-275 When matching an IFS line to the catalogue, show about three to five candidate items so Deborah can choose. (first raised 2026-11-27, last 2026-11-27, 1 meeting) [src: 2026-11-27-inbox-invoice-packs-ifs-pricing L554]
 - R-276 Item origin (rump NZ, US, Uruguay) must be identifiable in the item. (first raised 2026-11-27, last 2026-11-27, 1 meeting) [src: 2026-11-27-inbox-invoice-packs-ifs-pricing L453]
 - R-286 Deborah wants the PriceSmart list of usual purchases used with the website to fill unit sizes, because staff may enter wrong unit sizes. (first raised 2026-12-01, last 2026-12-01, 1 meeting) [src: 2026-12-01-real-bill-test-pack-ocado-pricesmart L392]
+- R-288 Prices loaded into the master catalog from bills must be correct, including VAT handling. (first raised 2026-12-07, last 2026-12-07, 1 meeting) [src: 2026-12-07-bill-scans-ifs-pricesmart-update L188]
+- R-293 Dylan's fresh produce price list should be refreshed every month. (first raised 2026-12-07, last 2026-12-07, 1 meeting) [src: 2026-12-07-bill-scans-ifs-pricesmart-update L276]
+- R-294 A special price from a vendor for one ship must not flow automatically into the AI system or other quotations. (first raised 2026-12-07, last 2026-12-07, 1 meeting) [src: 2026-12-07-bill-scans-ifs-pricesmart-update L314]
 
 ## Open
 - Q-003 OPEN How to build assorted items. P-001 OPEN Agility plan due 2026-08-04. See [open.md](../open.md).
@@ -160,8 +170,11 @@
 - P-220 Send the IFS file to Agility today. Deborah reminded him later (L412). (status in open.md)
 - P-221 Send the two things Kaushal asked for (inferred: the IFS file and the 1500-item PriceSmart list; the second is not named). (status in open.md)
 - P-226 Write and run a script that looks up each PriceSmart item number on the website and saves the results. He says 'I can', so the commitment is soft. (status in open.md)
+- P-228 Add the ability to change the IFS markup. (status in open.md)
+- P-229 Keep building the average price from 3 vendors. (status in open.md)
 
 ## History
+- 2026-12-07 D-124 agreed: Dylan's prices keep coming as an Excel file uploaded by USC; the vendor-fills-a-link page is not used for now, maybe ad... [src: 2026-12-07-bill-scans-ifs-pricesmart-update L301-305] R-288 raised: Prices loaded into the master catalog from bills must be correct, including VAT handling. R-293 raised: Dylan's fresh produce price list should be refreshed every month. R-294 raised: A special price from a vendor for one ship must not flow automatically into the AI system or other quotations.
 - 2026-12-01 D-121 agreed: For PriceSmart items, the item code comes from JP's Excel list and everything else comes from the PriceSmart website. D... [src: 2026-12-01-real-bill-test-pack-ocado-pricesmart L392-396] D-122 agreed: A PriceSmart item number found on the website is stored in the master catalogue so it is not fetched again. JP agreed. [src: 2026-12-01-real-bill-test-pack-ocado-pricesmart L332, L339] R-286 raised: Deborah wants the PriceSmart list of usual purchases used with the website to fill unit sizes, because staff ...
 - 2026-11-27 R-275 raised: When matching an IFS line to the catalogue, show about three to five candidate items so Deborah can choose. R-276 raised: Item origin (rump NZ, US, Uruguay) must be identifiable in the item. Q-078 opened: How should the system tell that a branded item (for example Hans tomato sauce) and a generic tomato sauce lin...
 - 2026-11-24 R-258 raised: Item categories must be extensible: the basic set plus added categories as RFQs need them. R-262 raised: USC needs current prices in the master catalog to quote, loaded from an Excel supplier price list. Q-074 opened: How big is USC's real catalog compared with the 1700 items in the master catalog? Deborah said 'Yeah' but gav...

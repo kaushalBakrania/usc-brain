@@ -102,6 +102,7 @@
 - D-119 2026-12-01 When delivered quantity exceeds what the vessel asked for, the client invoice will offer suggestions based on pack sizes, not a free third option. Deborah accepted. [src: 2026-12-01-real-bill-test-pack-ocado-pricesmart L122-123]
 - When more arrived than the vessel asked for, the screen offers keep the requested amount, and the rest goes to stock. [src: 2026-12-01-real-bill-test-pack-ocado-pricesmart L118]
 - The stock man packs the truck, then returns to the invoice person to compare what was packed with the invoice. [src: 2026-12-01-real-bill-test-pack-ocado-pricesmart L145]
+- The client invoice screen was slimmed down by removing unneeded features. [src: 2026-12-07-bill-scans-ifs-pricesmart-update L81]
 
 ## Requirements
 - R-002 The client invoice worksheet shows, per line, whether it came from stock or which vendor (short supplier code), so USC can trace quality problems back to a supplier. (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L120-124]

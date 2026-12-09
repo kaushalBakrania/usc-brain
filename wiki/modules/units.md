@@ -83,6 +83,8 @@
 - Pages read packs in two to three different ways today, so case conversion can show differently on different screens. [src: 2026-12-01-real-bill-test-pack-ocado-pricesmart L35]
 - Equal total sizes from different packs (2 bottles of 15 oz or 1 of 30 oz) are not yet treated as the same quantity. [src: 2026-12-01-real-bill-test-pack-ocado-pricesmart L39]
 - The system does not yet know a pack cannot be broken. It works from total weight. [src: 2026-12-01-real-bill-test-pack-ocado-pricesmart L71]
+- Some retail items are one sale unit holding two or more packs, so USC divides the set price to quote one pack. [src: 2026-12-07-bill-scans-ifs-pricesmart-update L130-132]
+- Quantities that are broken out of a case follow whole-pack steps, for example 10 or 15 pounds but not 13. [src: 2026-12-07-bill-scans-ifs-pricesmart-update L250]
 
 ## Requirements
 - R-014 The system should calculate the per kg price itself when the line is entered in kg, instead of staff dividing by hand. (first raised 2026-08-20, last 2026-08-20, 1 meeting) [src: 2026-08-20-vendor-bill-units-per-case-review L183]
@@ -110,6 +112,7 @@
 - R-236 The system should suggest whole packs for pre-packed goods and not tell staff to break a pack. (first raised 2026-11-18, last 2026-11-18, 1 meeting) [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L234]
 - R-251 When a line is exactly one whole case (for example 12 packs in a case), packing details should fill in 1 case automatically; staff enter packing manually only for a broken case. (first raised 2026-11-19, last 2026-11-19, 1 meeting) [src: 2026-11-19-bug-review-go-live-plan L256-261]
 - R-278 Billed quantities must be whole packs. JP says 12 kg cannot be billed if it would mean breaking an individual pack (transcript says 'path'). (first raised 2026-12-01, last 2026-12-01, 1 meeting) [src: 2026-12-01-real-bill-test-pack-ocado-pricesmart L103]
+- R-289 Deborah needs to be able to split a set price by the number of packs when quoting one pack. (first raised 2026-12-07, last 2026-12-07, 1 meeting) [src: 2026-12-07-bill-scans-ifs-pricesmart-update L142]
 
 ## Open
 - P-010 Look into converting the per case price to a per kg price automatically. (status in open.md)
@@ -137,8 +140,10 @@
 - Q-079 Which kinds of packs may be broken and which may not? The system has to be taught this. (status in open.md)
 - P-223 Find the root cause of the unit changes between RFQ, PO and invoice, and fix it. (status in open.md)
 - P-224 Push an update with unified pack reading so pack data carries between modules and 2 x 15 oz equals 1 x 30 oz. He hedges with 'I guess'. (status in open.md)
+- Q-081 Deborah asks whether a unit quantity will convert into packs; Kaushal calls it a major point but the answer is cut off. (status in open.md)
 
 ## History
+- 2026-12-07 R-289 raised: Deborah needs to be able to split a set price by the number of packs when quoting one pack. Q-081 opened: Deborah asks whether a unit quantity will convert into packs; Kaushal calls it a major point but the answer i...
 - 2026-12-01 R-278 raised: Billed quantities must be whole packs. JP says 12 kg cannot be billed if it would mean breaking an individual... Q-079 opened: Which kinds of packs may be broken and which may not? The system has to be taught this.
 - 2026-11-27 D-117 agreed: For a 25 count tea box the unit size is one piece and one pack holds 25 pieces; Deborah and JP agreed. [src: 2026-11-27-inbox-invoice-packs-ifs-pricing L144-148]
 - 2026-11-19 R-251 raised: When a line is exactly one whole case (for example 12 packs in a case), packing details should fill in 1 case...

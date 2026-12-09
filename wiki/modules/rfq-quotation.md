@@ -96,6 +96,9 @@
 - Kaushal showed that several RFQs for the same ship appear with their categories, such as others and bonded stores. [src: 2026-11-24-categories-client-invoice-split-cash L73]
 - JP says the RFQ is good and the PO was good. [src: 2026-12-01-real-bill-test-pack-ocado-pricesmart L365]
 - A quotation can now be turned into a PO. Kaushal says the remaining problems sit after that step. [src: 2026-12-01-real-bill-test-pack-ocado-pricesmart L235]
+- A new RFQ can be created manually in the meantime. [src: 2026-12-07-bill-scans-ifs-pricesmart-update L72]
+- Deborah approves every quotation before it goes out, so she can change prices by hand. [src: 2026-12-07-bill-scans-ifs-pricesmart-update L317]
+- For a special price Deborah phones Dylan and types the price into the cost price in the quotation generator. [src: 2026-12-07-bill-scans-ifs-pricesmart-update L327]
 
 ## Requirements
 - R-008 The client sees description, unit of measure, quantity, unit price, extension and remarks. Staff also see source (which supplier's price) and last updated. (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L281-295]
@@ -132,6 +135,8 @@
 - R-252 The quotation list needs a category or type column next to the vessel name. (first raised 2026-11-19, last 2026-11-19, 1 meeting) [src: 2026-11-19-bug-review-go-live-plan L407]
 - R-253 When a client asks for several sections, USC must keep them as asked; each is built separately even though there is one delivery. (first raised 2026-11-19, last 2026-11-19, 1 meeting) [src: 2026-11-19-bug-review-go-live-plan L397]
 - R-254 The exported quote file should be grouped into sub-categories, and must follow the client's own format when the client sends a categorised list. (first raised 2026-11-19, last 2026-11-19, 1 meeting) [src: 2026-11-19-bug-review-go-live-plan L353]
+- R-287 RFQs must pick up the most recent, correct price from the master catalog. (first raised 2026-12-07, last 2026-12-07, 1 meeting) [src: 2026-12-07-bill-scans-ifs-pricesmart-update L178]
+- R-295 Other quotations must not pull a price reduction that applies only to one client and vessel; the two kinds of price must be kept apart. (first raised 2026-12-07, last 2026-12-07, 1 meeting) [src: 2026-12-07-bill-scans-ifs-pricesmart-update L323-325]
 
 ## Open
 - Q-004 OPEN Client export versus internal view. Q-005 OPEN Missing remark. P-004, P-005 OPEN. See [open.md](../open.md).
@@ -168,6 +173,7 @@
 - P-222 Use Tidal for the first quotation he is doing today. (status in open.md)
 
 ## History
+- 2026-12-07 R-287 raised: RFQs must pick up the most recent, correct price from the master catalog. R-295 raised: Other quotations must not pull a price reduction that applies only to one client and vessel; the two kinds of...
 - 2026-11-19 R-252 raised: The quotation list needs a category or type column next to the vessel name. R-253 raised: When a client asks for several sections, USC must keep them as asked; each is built separately even though th... R-254 raised: The exported quote file should be grouped into sub-categories, and must follow the client's own format when t...
 - 2026-11-18 R-245 raised: The offered pack size must go into the quotation remarks so the vessel sees it, otherwise they think the pric...
 - 2026-11-03 R-201 raised: Freeze the top information block of the review screen while scrolling a long RFQ.

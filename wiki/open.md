@@ -81,6 +81,10 @@
 - Q-078 2026-11-27 OPEN How should the system tell that a branded item (for example Hans tomato sauce) and a generic tomato sauce line in the IFS list are the same product? Asked by Kaushal Bakrania. [src: 2026-11-27-inbox-invoice-packs-ifs-pricing L549]
 - Q-079 2026-12-01 OPEN Which kinds of packs may be broken and which may not? The system has to be taught this. Asked by Kaushal. [src: 2026-12-01-real-bill-test-pack-ocado-pricesmart L75]
 - Q-080 2026-12-01 OPEN Will Tidal alert on the invoice side when what the stock man packed differs from what was billed? Deborah does not know if it will. Asked by deborah. [src: 2026-12-01-real-bill-test-pack-ocado-pricesmart L147]
+- Q-081 2026-12-07 OPEN Deborah asks whether a unit quantity will convert into packs; Kaushal calls it a major point but the answer is cut off. Asked by Deborah. [src: 2026-12-07-bill-scans-ifs-pricesmart-update L160-161]
+- Q-082 2026-12-07 OPEN Kaushal asks whether the scans should also be uploaded as vendor invoices or only into the master catalog; Deborah's garbled reply leans to master catalog only for now. Asked by Kaushal. [src: 2026-12-07-bill-scans-ifs-pricesmart-update L195-198]
+- Q-083 2026-12-07 OPEN Will the system mix up the check vouchers left in the scans with vendor invoices? Asked by Deborah. [src: 2026-12-07-bill-scans-ifs-pricesmart-update L220]
+- Q-084 2026-12-07 OPEN Are all the October and November bills in the scans, or were some left out? Asked by Deborah. [src: 2026-12-07-bill-scans-ifs-pricesmart-update L205]
 
 ## Promises: Agility owes USC
 - P-001 2026-08-03 Agility to USC: plan for assorted items, tomorrow (2026-08-04). Kaushal. OPEN [src: 2026-08-03-vendor-invoice-price-list-demo L167-169]
@@ -162,7 +166,7 @@
 - P-115 2026-10-13 Agility to USC: Kaushal Bakrania: Check why the test confirmation email did not create a confirmed order. OPEN [src: 2026-10-13-client-invoice-feedback-confirm-test L199]
 - P-116 2026-10-13 Agility to USC: Kaushal Bakrania: Configure the client invoice PDF from the sample invoices Deborah sent. DONE 2026-10-16 [src: 2026-10-13-client-invoice-feedback-confirm-test L257; 2026-10-16-quote-to-invoice-test-walkthrough L41]
 - P-117 2026-10-13 Agility to USC: Kaushal Bakrania: Work out how header, logo and long descriptions fit on a page, and ask if questions come up. OPEN [src: 2026-10-13-client-invoice-feedback-confirm-test L341-343]
-- P-119 2026-10-13 Agility to USC: Kaushal Bakrania: Configure the delivery slip and packing list once the samples arrive. OPEN [src: 2026-10-13-client-invoice-feedback-confirm-test L355]
+- P-119 2026-10-13 Agility to USC: Kaushal Bakrania: Configure the delivery slip and packing list once the samples arrive. DONE 2026-12-07 [src: 2026-10-13-client-invoice-feedback-confirm-test L355; 2026-12-07-bill-scans-ifs-pricesmart-update L252]
 - P-120 2026-10-13 Agility to USC: Kaushal Bakrania: Finish the changes by Friday and tell Deborah on WhatsApp whether the full flow call is Friday or Monday. Due 2026-10-16. OPEN [src: 2026-10-13-client-invoice-feedback-confirm-test L383]
 - P-121 2026-10-13 Agility to USC: Kaushal Bakrania: Build the one-page order view, which he said will take some time. OPEN [src: 2026-10-13-client-invoice-feedback-confirm-test L81]
 - P-122 2026-10-16 Agility to USC: Preet Dave: Look into linking per-category invoices for one vessel and the same-vendor PO question, check with Kaushal, and report back on the next call. OPEN [src: 2026-10-16-quote-to-invoice-test-walkthrough L13]
@@ -243,6 +247,11 @@
 - P-225 2026-12-01 Agility to USC: Kaushal: Use the scanned vendor invoices to train the system to tell Ocado Foods from the other Ocado vendor. OPEN [src: 2026-12-01-real-bill-test-pack-ocado-pricesmart L174]
 - P-226 2026-12-01 Agility to USC: Kaushal: Write and run a script that looks up each PriceSmart item number on the website and saves the results. He says 'I can', so the commitment is soft. OPEN [src: 2026-12-01-real-bill-test-pack-ocado-pricesmart L325]
 - P-227 2026-12-01 Agility to USC: Kaushal: Message JP at 6:30 on 2026-12-02 to say whether the work is done, otherwise text that they can meet another day. Time zone not stated. Due 2026-12-02. OPEN [src: 2026-12-01-real-bill-test-pack-ocado-pricesmart L493]
+- P-228 2026-12-07 Agility to USC: Kaushal: Add the ability to change the IFS markup. OPEN [src: 2026-12-07-bill-scans-ifs-pricesmart-update L87]
+- P-229 2026-12-07 Agility to USC: Kaushal: Keep building the average price from 3 vendors. OPEN [src: 2026-12-07-bill-scans-ifs-pricesmart-update L89]
+- P-230 2026-12-07 Agility to USC: Kaushal: Load the emailed bill scans into the master catalog; he aims for 2026-12-08 and says Wednesday 2026-12-09 for sure. Due 2026-12-09. OPEN [src: 2026-12-07-bill-scans-ifs-pricesmart-update L183]
+- P-231 2026-12-07 Agility to USC: Kaushal: Check the loaded prices and calculations and send Deborah the items that do not match. OPEN [src: 2026-12-07-bill-scans-ifs-pricesmart-update L185]
+- P-232 2026-12-07 Agility to USC: Kaushal: Hold a long call the next day for full testing, if the catalog load is done tonight. Due 2026-12-08. OPEN [src: 2026-12-07-bill-scans-ifs-pricesmart-update L254]
 
 ## Promises: USC owes Agility
 - P-008 2026-08-03 USC to Agility: Deborah to use the vendor invoice module for two or three days and send any additions. OPEN [src: 2026-08-03-vendor-invoice-price-list-demo L174-175]
@@ -312,3 +321,5 @@
 - P-220 2026-12-01 USC to Agility: JP: Send the IFS file to Agility today. Deborah reminded him later (L412). Due 2026-12-01. OPEN [src: 2026-12-01-real-bill-test-pack-ocado-pricesmart L387]
 - P-221 2026-12-01 USC to Agility: JP: Send the two things Kaushal asked for (inferred: the IFS file and the 1500-item PriceSmart list; the second is not named). OPEN [src: 2026-12-01-real-bill-test-pack-ocado-pricesmart L411]
 - P-222 2026-12-01 USC to Agility: JP: Use Tidal for the first quotation he is doing today. Due 2026-12-01. OPEN [src: 2026-12-01-real-bill-test-pack-ocado-pricesmart L376]
+- P-233 2026-12-07 USC to Agility: Deborah: Create one RFQ for the live test. Due 2026-12-08. OPEN [src: 2026-12-07-bill-scans-ifs-pricesmart-update L256]
+- P-234 2026-12-07 USC to Agility: Deborah: Run more tests on her own and report back to Kaushal. OPEN [src: 2026-12-07-bill-scans-ifs-pricesmart-update L231]

@@ -31,6 +31,7 @@
 - A PriceSmart item code Excel is already used in the master catalogue, so its item codes are remembered. [src: 2026-11-12-ocean-victory-order-stock-po-test L561]
 - The vendor bill AI reads everything, so descriptions can differ from the catalogue and spelling errors occur. [src: 2026-11-19-bug-review-go-live-plan L452]
 - The PriceSmart bill read gets codes, prices and VAT right, but item names stay empty. [src: 2026-12-01-real-bill-test-pack-ocado-pricesmart L266]
+- Kaushal says the system will learn on its own which items carry VAT. [src: 2026-12-07-bill-scans-ifs-pricesmart-update L113]
 
 ## Requirements
 - None recorded yet.

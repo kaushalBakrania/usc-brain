@@ -30,12 +30,14 @@
 - Agility found issues in testing the day before and is re-planning, so no new build is out for USC to test. [src: 2026-11-24-categories-client-invoice-split-cash L144]
 - Deborah has nothing to test on client invoices because she has no information to enter. [src: 2026-11-24-categories-client-invoice-split-cash L141]
 - JP says USC staff have to use the system for it to improve. [src: 2026-12-01-real-bill-test-pack-ocado-pricesmart L376]
+- D-123 2026-12-07 Kaushal and Deborah agree to a live end-to-end test the next day (2026-12-08), from one RFQ to the client invoice. [src: 2026-12-07-bill-scans-ifs-pricesmart-update L259-262]
 
 ## Requirements
 - R-019 Deborah wants a status column on her Google Sheet showing which issues are completed. (first raised 2026-08-20, last 2026-08-20, 1 meeting) [src: 2026-08-20-vendor-bill-units-per-case-review L598]
 - R-115 Deborah wants the system live as soon as possible so USC depends less on individual staff. (first raised 2026-10-05, last 2026-10-05, 1 meeting) [src: 2026-10-05-live-rfq-ifs-pricing-plan L132]
 - R-200 A walkthrough video once the app is finished, so staff can learn from it. (first raised 2026-10-29, last 2026-10-29, 1 meeting) [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L300]
 - R-212 Deb needs to learn how to make fake (test) client invoices. (first raised 2026-11-03, last 2026-11-03, 1 meeting) [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L455]
+- R-291 USC wants to test the full chain from RFQ to client invoice. (first raised 2026-12-07, last 2026-12-07, 1 meeting) [src: 2026-12-07-bill-scans-ifs-pricesmart-update L214]
 
 ## Open
 - P-012 Most of the changes discussed this week go live in production the next day. (status in open.md)
@@ -77,8 +79,12 @@
 - P-208 Tell USC in the WhatsApp group when development and testing are done, then hold a meeting to show the changes. (status in open.md)
 - P-215 No meeting on Monday 2026-11-30 while the team works on the system; Preet will let USC know on Tuesday (about what is not stated). (status in open.md)
 - P-227 Message JP at 6:30 on 2026-12-02 to say whether the work is done, otherwise text that they can meet another day. Time zone not stated. (status in open.md)
+- P-232 Hold a long call the next day for full testing, if the catalog load is done tonight. (status in open.md)
+- P-233 Create one RFQ for the live test. (status in open.md)
+- P-234 Run more tests on her own and report back to Kaushal. (status in open.md)
 
 ## History
+- 2026-12-07 D-123 agreed: Kaushal and Deborah agree to a live end-to-end test the next day (2026-12-08), from one RFQ to the client invoice. [src: 2026-12-07-bill-scans-ifs-pricesmart-update L259-262] R-291 raised: USC wants to test the full chain from RFQ to client invoice.
 - 2026-11-19 D-111 agreed: USC will start making its quotes in the system instead of Excel, module by module. [src: 2026-11-19-bug-review-go-live-plan L293-294]
 - 2026-11-12 D-104 agreed: Go-live follows a successful test with one real quotation. [src: 2026-11-12-ocean-victory-order-stock-po-test L482-483]
 - 2026-11-09 D-100 agreed: Agility uploads the new build on 2026-11-10 and USC tests it on Tuesday 2026-11-10 and Wednesday 2026-11-11. [src: 2026-11-09-supplier-bill-matching-test-plan L179-180] D-101 agreed: The next meeting is Thursday morning, 2026-11-12. [src: 2026-11-09-supplier-bill-matching-test-plan L192-193]

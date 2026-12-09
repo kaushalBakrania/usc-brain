@@ -18,6 +18,9 @@
 - Tidal moves an email thread through RFQ, quotation and confirmed order stages by itself, and users can retag by hand. [src: 2026-11-27-inbox-invoice-packs-ifs-pricing L27]
 - Non-business mail sits in Others for seven days, then leaves Tidal. [src: 2026-11-27-inbox-invoice-packs-ifs-pricing L29]
 - CProc RFPs could come in directly if CProc gives an API like ShipServ. [src: 2026-11-27-inbox-invoice-packs-ifs-pricing L678]
+- The ship show automation uses USC's ship show login; the other portals are not connected yet. [src: 2026-12-07-bill-scans-ifs-pricesmart-update L70-72]
+- The inbox now groups conversations into threads and fetches vendor invoices from email. [src: 2026-12-07-bill-scans-ifs-pricesmart-update L74]
+- Only emails relevant to the system are shown; others go to an Others bucket. [src: 2026-12-07-bill-scans-ifs-pricesmart-update L79]
 
 ## Requirements
 - R-211 A way to confirm an order manually when the confirmation email is not recognized. (first raised 2026-11-03, last 2026-11-03, 1 meeting) [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L435]

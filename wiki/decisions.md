@@ -99,6 +99,7 @@
 - D-097 2026-11-06 A manual option to match items whose names differ will be provided. [src: 2026-11-06-vendor-invoice-auto-matching-review L67]
 - D-121 2026-12-01 For PriceSmart items, the item code comes from JP's Excel list and everything else comes from the PriceSmart website. Deborah and JP agreed. [src: 2026-12-01-real-bill-test-pack-ocado-pricesmart L392-396]
 - D-122 2026-12-01 A PriceSmart item number found on the website is stored in the master catalogue so it is not fetched again. JP agreed. [src: 2026-12-01-real-bill-test-pack-ocado-pricesmart L332, L339]
+- D-124 2026-12-07 Dylan's prices keep coming as an Excel file uploaded by USC; the vendor-fills-a-link page is not used for now, maybe added later. [src: 2026-12-07-bill-scans-ifs-pricesmart-update L301-305]
 
 ## confirmed-order
 - D-014 2026-09-04 Quote, confirmed order and vendor PO lists drop the email column and show client, vessel, category and the confirm order number instead of the quotation number. [src: 2026-09-04-case-counts-po-linking-shipserv L255, L259]
@@ -120,6 +121,7 @@
 - D-056 2026-10-05 Agility will delete the stale quotations, confirm orders and vendor POs and keep the master catalog, removing its double and wrong entries. Deborah agreed. [src: 2026-10-05-live-rfq-ifs-pricing-plan L297-300]
 - D-102 2026-11-09 Price and supplier updates before go-live are made in the master file, not through a vendor bill. [src: 2026-11-09-supplier-bill-matching-test-plan L204-205]
 - D-114 2026-11-27 Vendor invoices go to Agility as one photo per invoice in a zip folder by email; no PDF is needed. [src: 2026-11-27-inbox-invoice-packs-ifs-pricing L98, L106-107]
+- D-125 2026-12-07 The scanned October/November vendor bills are loaded into the master catalog so RFQs use current prices. [src: 2026-12-07-bill-scans-ifs-pricesmart-update L177-178]
 
 ## training-rollout
 - D-057 2026-10-05 USC and Agility will run two RFQs through the full process live on Friday 2026-10-09. [src: 2026-10-05-live-rfq-ifs-pricing-plan L326-327]
@@ -132,6 +134,7 @@
 - D-101 2026-11-09 The next meeting is Thursday morning, 2026-11-12. [src: 2026-11-09-supplier-bill-matching-test-plan L192-193]
 - D-104 2026-11-12 Go-live follows a successful test with one real quotation. [src: 2026-11-12-ocean-victory-order-stock-po-test L482-483]
 - D-111 2026-11-19 USC will start making its quotes in the system instead of Excel, module by module. [src: 2026-11-19-bug-review-go-live-plan L293-294]
+- D-123 2026-12-07 Kaushal and Deborah agree to a live end-to-end test the next day (2026-12-08), from one RFQ to the client invoice. [src: 2026-12-07-bill-scans-ifs-pricesmart-update L259-262]
 
 ## order-workspace
 - D-065 2026-10-13 Build a one-page order view (RFQ email, quotation, confirmed order, POs, vendor invoices, client invoice at high level, detail pages separate). Deborah agreed in reply, though her lines are garbled. [src: 2026-10-13-client-invoice-feedback-confirm-test L81-82, L118-120]

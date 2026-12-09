@@ -126,6 +126,8 @@
 - A bill already in inventory cannot have its vendor changed. A bill not yet in inventory can be changed with Change vendor. [src: 2026-12-01-real-bill-test-pack-ocado-pricesmart L184]
 - The PriceSmart bill has no item size. Deborah expected the item code to link to the size, and JP says it is not connected. [src: 2026-12-01-real-bill-test-pack-ocado-pricesmart L293]
 - A new PriceSmart item must be filled in by hand the first time. [src: 2026-12-01-real-bill-test-pack-ocado-pricesmart L278]
+- A PriceSmart bill shows the price before VAT and a column marking which items carry VAT, so VAT status is known from the bill but not from the web. [src: 2026-12-07-bill-scans-ifs-pricesmart-update L104-108]
+- A vendor invoice that does not match its PO can be overridden with a question prompt, so Deborah can test with real current invoices. [src: 2026-12-07-bill-scans-ifs-pricesmart-update L152-155]
 
 ## Requirements
 - R-003 USC wants vendor invoices linked to client invoice numbers (U0001 and up), shown both ways, so it can see where a purchase went. (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L65-70, L130-134]

@@ -1,6 +1,7 @@
 # Calendar
 
 ## 2026-12
+- 2026-12-07 | Progress update, bill scan load and special prices | progress update and test planning | Kaushal summarised three weeks of work: the ship show portal is live, a threaded inbox that also catches vendor invoices, a slimmed client invoice, t... | [summary](meetings/2026-12-07-bill-scans-ifs-pricesmart-update.md)
 - 2026-12-01 | JP real-bill test: packs, Ocado, PriceSmart | test feedback | JP ran a full test with real vendor bills from past orders. The quotation and PO worked, and he plans to use Tidal for his first real quotation the s... | [summary](meetings/2026-12-01-real-bill-test-pack-ocado-pricesmart.md)
 
 ## 2026-11
