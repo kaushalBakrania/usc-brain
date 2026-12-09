@@ -23,3 +23,4 @@
 2026-12-09 ingest | 2026-10-20-client-invoice-cost-and-customs-review
 2026-12-09 ingest | 2026-10-21-cost-price-order-flow-walkthrough
 2026-12-09 ingest | 2026-10-23-case-conversion-vendor-invoice-price-demo
+2026-12-09 ingest | 2026-10-26-vendor-po-unit-change-rules

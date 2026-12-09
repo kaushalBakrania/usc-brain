@@ -58,6 +58,9 @@
 - Q-055 2026-10-23 OPEN How will USC see the list of items deleted from a client invoice? Preet said they are only in the backend. No commitment to show them. Asked by Deborah. [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L361-362]
 - Q-056 2026-10-23 OPEN Why does the PO screen say Hako is not a vendor, and why does creating the vendor say it may already exist? Preet points to a name mismatch and will look. Asked by JP. [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L398-403]
 - Q-057 2026-10-23 OPEN Preet has to check why some vendor prices (older, two to three months) were picked ahead of others. Transcript is garbled. Asked by Preet. [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L431-433]
+- Q-058 2026-10-26 OPEN Were the code-only vendor bills uploaded? Preet first said he had to check, then said he was pretty sure they are done and deployed. Asked by Jp. [src: 2026-10-26-vendor-po-unit-change-rules L12-15]
+- Q-059 2026-10-26 OPEN What is the solution for converting ounces to litres? Preet answered for solid items only (kg to grams to ounces), so liquids are not clearly covered. Asked by Jp. [src: 2026-10-26-vendor-po-unit-change-rules L30-31]
+- Q-060 2026-10-26 OPEN Can the price mod bill shown today be uploaded? Preet said it should work and to try it with a quotation or two. Asked by Jp. [src: 2026-10-26-vendor-po-unit-change-rules L64-65]
 
 ## Promises: Agility owes USC
 - P-001 2026-08-03 Agility to USC: plan for assorted items, tomorrow (2026-08-04). Kaushal. OPEN [src: 2026-08-03-vendor-invoice-price-list-demo L167-169]
@@ -165,6 +168,9 @@
 - P-145 2026-10-23 Agility to USC: Preet: Turn off PO sending to real vendors while USC tests. OPEN [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L308-310]
 - P-146 2026-10-23 Agility to USC: Preet: Look into the BBQ sauce case conversion and let USC know (transcribed as 'take that'). OPEN [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L317]
 - P-147 2026-10-23 Agility to USC: Preet: Improve vendor name matching and look into the Hako vendor problem. OPEN [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L401, L415]
+- P-150 2026-10-26 Agility to USC: Preet Dave: Check whether the code-only vendor bill uploads are deployed. OPEN [src: 2026-10-26-vendor-po-unit-change-rules L13]
+- P-151 2026-10-26 Agility to USC: Preet Dave: Push the Friday fixes to master once QA testing is done, in about a day. Conditional on the tests passing. Due 2026-10-27. OPEN [src: 2026-10-26-vendor-po-unit-change-rules L61]
+- P-152 2026-10-26 Agility to USC: Preet Dave: Update Jp as soon as the team is happy with the changes and pushes them. OPEN [src: 2026-10-26-vendor-po-unit-change-rules L71]
 
 ## Promises: USC owes Agility
 - P-008 2026-08-03 USC to Agility: Deborah to use the vendor invoice module for two or three days and send any additions. OPEN [src: 2026-08-03-vendor-invoice-price-list-demo L174-175]
@@ -211,3 +217,4 @@
 - P-140 2026-10-21 USC to Agility: Deborah Abraham (label): Test the system today and tomorrow and report on Friday. Due 2026-10-22. OPEN [src: 2026-10-21-cost-price-order-flow-walkthrough L223]
 - P-148 2026-10-23 USC to Agility: Deborah: Test the system end to end over the weekend. Due 2026-10-25. OPEN [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L339]
 - P-149 2026-10-23 USC to Agility: JP: Enter the Hako vendor manually for now and report the vendor creation glitch as a bug. OPEN [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L412]
+- P-153 2026-10-26 USC to Agility: Jp: Retest the Friday and today's fixes once Agility says they are corrected. OPEN [src: 2026-10-26-vendor-po-unit-change-rules L60]

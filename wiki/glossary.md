@@ -73,6 +73,8 @@
 - Generate Vendor POs: button on the confirmed order page that creates the vendor purchase orders. [src: 2026-10-21-cost-price-order-flow-walkthrough L68]
 - Exit focus: a quotation screen mode USC had to leave to see a line [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L436]
 - Window P.O. and window invoice: transcript errors for vendor PO and vendor invoice [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L128, L192]
+- Vendor PO: the purchase order sent to a vendor. The transcript also shows 'window PO', 'vendor appeal', 'vendor peers' and 'vendor views', probably garbled forms (inferred). [src: 2026-10-26-vendor-po-unit-change-rules L39, L44, L46, L53, L56]
+- QA branch: Agility's test branch where fixes are tested before they are pushed to master. [src: 2026-10-26-vendor-po-unit-change-rules L61]
 
 ## USC terms
 - Assorted yoghurt, assorted cookies: items ordered without flavour; the supplier mixes flavours. [src: 2026-08-03-vendor-invoice-price-list-demo L151-153, L158, L164]
@@ -122,6 +124,7 @@
 - Number 10 tin: large tin of about 6 lb, bought as a substitute for 1 lb tins when stock is out [src: 2026-10-20-client-invoice-cost-and-customs-review L227]
 - Markup 30%: default markup below which a price is flagged for review [src: 2026-10-20-client-invoice-cost-and-customs-review L218]
 - Captain America: name of the test order and client invoice used in the demo (unclear if a vessel) [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L64, L254]
+- Price mod bills: transcript name for the vendor bills with only item codes and no description. Preet links them to PriceSmart ('Prize Smart'). [src: 2026-10-26-vendor-po-unit-change-rules L12, L15, L64]
 
 ## Suppliers
 - LJ Williams: supplies yoghurt (transcript also reads "LG" at L164). [src: 2026-08-03-vendor-invoice-price-list-demo L147, L153, L164]

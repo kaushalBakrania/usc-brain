@@ -17,6 +17,7 @@
 - The confirm order screen lists the attached vendor POs on the left, one by one; the example order has six. [src: 2026-10-20-client-invoice-cost-and-customs-review L45]
 - The confirmed order page has a Generate Vendor POs button that creates the vendor POs for the items required. [src: 2026-10-21-cost-price-order-flow-walkthrough L68]
 - If the inbox does not pick up the client confirmation, staff can change the quotation status and click confirm order by hand. [src: 2026-10-21-cost-price-order-flow-walkthrough L112]
+- The confirmed order has to be in the client's own units, so vendor PO unit changes are put back to client units there. [src: 2026-10-26-vendor-po-unit-change-rules L40]
 
 ## Requirements
 - None recorded yet.

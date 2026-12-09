@@ -56,6 +56,7 @@
 - D-034 2026-09-17 For cups, per kg, per pound and per ounce prices are shown but not used for pricing. [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L182-190]
 - D-070 2026-10-16 Pieces, tins, cans, jars and bottles are treated as the same as pieces automatically, so a price set per can also works for an order in pieces. [src: 2026-10-16-quote-to-invoice-test-walkthrough L183-189]
 - D-071 2026-10-16 Case and box are not treated as equal automatically. The user sets one case equals one box on the item when needed. [src: 2026-10-16-quote-to-invoice-test-walkthrough L152-156]
+- D-086 2026-10-26 Solid items get a conversion: kg to grams and grams to ounces, using the earlier formula. Jp accepted this. [src: 2026-10-26-vendor-po-unit-change-rules L31-32]
 
 ## stock-ledger
 - D-009 2026-08-20 For meat, the exact billed weight (38.7 kg), not the nominal 40 kg, goes into inventory. [src: 2026-08-20-vendor-bill-units-per-case-review L314-315]
@@ -112,6 +113,7 @@
 ## purchase-orders
 - D-072 2026-10-16 The system learns each vendor's billing unit from uploaded vendor invoices and makes POs in that unit. Lines are not all forced into cases up front. [src: 2026-10-16-quote-to-invoice-test-walkthrough L281]
 - D-073 2026-10-16 Vendor PO gets an optional convert-to-cases action. It uses the vendor invoice unit where known and the master catalogue case conversion otherwise. Users choose per PO, so case-breaking vendors can be left as is. [src: 2026-10-16-quote-to-invoice-test-walkthrough L286-296]
+- D-087 2026-10-26 Unit changes such as pack, case or kg apply only to the vendor PO. The confirmed order goes back to the client's units. [src: 2026-10-26-vendor-po-unit-change-rules L40, L44]
 
 ## commercial
 - D-081 2026-10-21 Agility will push the pending changes, including the cost price fix, on Friday 2026-10-23. [src: 2026-10-21-cost-price-order-flow-walkthrough L30]

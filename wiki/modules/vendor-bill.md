@@ -90,6 +90,7 @@
 - Vendor POs are reconciled against vendor invoices and a mismatch is highlighted. [src: 2026-10-21-cost-price-order-flow-walkthrough L124]
 - Invoice reconciliation on the vendor PO attaches a vendor invoice and shows whether it matches and how far the price is from the client invoice. [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L144, L165]
 - Confirm and sync on the vendor invoice sends the price to inventory only; it reaches the client invoice after attaching at the vendor PO (Preet confirmed). [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L205-206]
+- PriceSmart vendor bills list only item codes, with no item description. [src: 2026-10-26-vendor-po-unit-change-rules L15]
 
 ## Requirements
 - R-003 USC wants vendor invoices linked to client invoice numbers (U0001 and up), shown both ways, so it can see where a purchase went. (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L65-70, L130-134]
@@ -112,6 +113,7 @@
 - R-117 When staff enter an invoice, the system should flag a price that moved sharply from the catalogue price, because staff do not check prices themselves. (first raised 2026-10-12, last 2026-10-12, 1 meeting) [src: 2026-10-12-test-quote-po-client-invoice-review L121]
 - R-149 Matching a vendor invoice to a vendor PO should use the invoice number, not only the date. (first raised 2026-10-16, last 2026-10-16, 1 meeting) [src: 2026-10-16-quote-to-invoice-test-walkthrough L332]
 - R-169 When an uploaded vendor invoice price is far above the selling price (for example a bigger pack was bought), the system should alert USC. (first raised 2026-10-21, last 2026-10-21, 1 meeting) [src: 2026-10-21-cost-price-order-flow-walkthrough L181]
+- R-190 Jp wants the price mod bill shown on the call to be uploadable as well. (first raised 2026-10-26, last 2026-10-26, 1 meeting) [src: 2026-10-26-vendor-po-unit-change-rules L64]
 
 ## Open
 - Q-001 OPEN Very long receipts. See [open.md](../open.md).
@@ -149,8 +151,12 @@
 - P-127 Let the new UI link a vendor invoice to a quotation by dragging it. (status in open.md)
 - P-133 Add an option to set the assigned vessel inside the vendor invoice screen as well as outside. (status in open.md)
 - Q-053 Will the system alert USC when a bigger pack makes the vendor invoice cost much higher than the selling price? deb expects it; Preet only replied 'Exactly. Yup.' (status in open.md)
+- Q-058 Were the code-only vendor bills uploaded? Preet first said he had to check, then said he was pretty sure they are done and deployed. (status in open.md)
+- Q-060 Can the price mod bill shown today be uploaded? Preet said it should work and to try it with a quotation or two. (status in open.md)
+- P-150 Check whether the code-only vendor bill uploads are deployed. (status in open.md)
 
 ## History
+- 2026-10-26 R-190 raised: Jp wants the price mod bill shown on the call to be uploadable as well. Q-058 opened: Were the code-only vendor bills uploaded? Preet first said he had to check, then said he was pretty sure they... Q-060 opened: Can the price mod bill shown today be uploaded? Preet said it should work and to try it with a quotation or t...
 - 2026-10-21 R-169 raised: When an uploaded vendor invoice price is far above the selling price (for example a bigger pack was bought), ... Q-053 opened: Will the system alert USC when a bigger pack makes the vendor invoice cost much higher than the selling price...
 - 2026-10-16 R-149 raised: Matching a vendor invoice to a vendor PO should use the invoice number, not only the date.
 - 2026-10-12 D-061 agreed: The price-change alert threshold will be 25 percent instead of the current level above 100 percent. Kaushal also floate... [src: 2026-10-12-test-quote-po-client-invoice-review L176-177] D-063 agreed: For now a purchase with no vendor bill is entered by hand as a client invoice line, not as a vendor invoice. Custom or ... [src: 2026-10-12-test-quote-po-client-invoice-review L390-392, L397, L400] R-117 raised: When staff enter an invoice, the system should flag a price that moved sharply from the catalogue price, beca... Q-042 opened: How should purchases from small suppliers that give no bill be recorded? Deborah floated creating bills by ha... Q-043 opened: Should the price-change alert threshold differ by category, since some items such as meat change price often?

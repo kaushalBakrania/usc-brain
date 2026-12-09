@@ -26,6 +26,7 @@
 - Deborah believes the Blue Waters invoices carried a subtotal. [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L14]
 - Kaushal said Preet found vendor invoice extraction frustrating and Agility is working on it. [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L181]
 - The crawl step takes about 6 to 7 minutes from email arrival to a generated quote. [src: 2026-10-12-test-quote-po-client-invoice-review L36]
+- Preet believes support for the code-only PriceSmart bills is done and deployed. He first said he had to check. [src: 2026-10-26-vendor-po-unit-change-rules L15]
 
 ## Requirements
 - None recorded yet.

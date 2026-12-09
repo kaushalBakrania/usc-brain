@@ -28,6 +28,10 @@
 - Item changes show on the PO only after a refresh of a few minutes. [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L321]
 - Production sends PO emails to real vendor addresses, which is why test POs reached real suppliers. [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L340]
 - Two vendor POs for the same vessel are separate and are not mixed up. [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L192]
+- D-087 2026-10-26 Unit changes such as pack, case or kg apply only to the vendor PO. The confirmed order goes back to the client's units. [src: 2026-10-26-vendor-po-unit-change-rules L40, L44]
+- Changing the unit on the vendor PO changes the quantity. [src: 2026-10-26-vendor-po-unit-change-rules L39]
+- Per Preet, quantity calculation from conversions is already in place in the vendor PO view, with the new conversion to be added. [src: 2026-10-26-vendor-po-unit-change-rules L37-39]
+- Admin-side items, such as the vendor PO side, can be changed to whatever USC wants. [src: 2026-10-26-vendor-po-unit-change-rules L46]
 
 ## Requirements
 - R-026 On a PO, pre-packed goods such as macaroni need the pack size so the vendor sends the right size. (first raised 2026-08-31, last 2026-08-31, 1 meeting) [src: 2026-08-31-vendor-invoice-units-meat-boxes L445]
@@ -42,6 +46,7 @@
 - R-174 A vendor PO line ordered by case must show the case count and the case pack (for example 24 by size), not the loose unit count. (first raised 2026-10-23, last 2026-10-23, 1 meeting) [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L43]
 - R-175 Show the full case pack size (for example 40 by 227 g) on the vendor PO so suppliers send the right item and USC avoids returns. (first raised 2026-10-23, last 2026-10-23, 1 meeting) [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L110-112]
 - R-184 Sending POs to real suppliers must be switchable off while USC tests. (first raised 2026-10-23, last 2026-10-23, 1 meeting) [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L304]
+- R-188 USC wants to change the unit on the vendor PO, for example to cases, even after the PO has been sent, because a vendor may only accept cases. Inferred from garbled lines. (first raised 2026-10-26, last 2026-10-26, 1 meeting) [src: 2026-10-26-vendor-po-unit-change-rules L53-56]
 
 ## Open
 - Q-012 How to keep box notes in item text out of later POs while still sending needed pack size: strip text in brackets, or add a packing note column. (status in open.md)
@@ -56,6 +61,7 @@
 - P-146 Look into the BBQ sauce case conversion and let USC know (transcribed as 'take that'). (status in open.md)
 
 ## History
+- 2026-10-26 D-087 agreed: Unit changes such as pack, case or kg apply only to the vendor PO. The confirmed order goes back to the client's units. [src: 2026-10-26-vendor-po-unit-change-rules L40, L44] R-188 raised: USC wants to change the unit on the vendor PO, for example to cases, even after the PO has been sent, because...
 - 2026-10-23 R-174 raised: A vendor PO line ordered by case must show the case count and the case pack (for example 24 by size), not the... R-175 raised: Show the full case pack size (for example 40 by 227 g) on the vendor PO so suppliers send the right item and ... R-184 raised: Sending POs to real suppliers must be switchable off while USC tests. Q-054 opened: Why did the BBQ sauce line not convert to cases after the pack was set to one piece? Preet suspects a backgro...
 - 2026-10-21 R-168 raised: The system should warn USC when a supplier leaves an item off a vendor PO so USC can resource it.
 - 2026-10-16 D-072 agreed: The system learns each vendor's billing unit from uploaded vendor invoices and makes POs in that unit. Lines are not al... [src: 2026-10-16-quote-to-invoice-test-walkthrough L281] D-073 agreed: Vendor PO gets an optional convert-to-cases action. It uses the vendor invoice unit where known and the master catalogu... [src: 2026-10-16-quote-to-invoice-test-walkthrough L286-296] R-148 raised: The PO should read the case packaging in the master file (for example 12 x 500 ml) and order a whole case. Q-050 opened: Can the same vendor get separate POs for different categories on one vessel? (transcript says 'vendor peers')

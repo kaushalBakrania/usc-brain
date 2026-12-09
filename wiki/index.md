@@ -1,12 +1,12 @@
-Next IDs: D-086 R-187 Q-058 P-150
+Next IDs: D-088 R-191 Q-061 P-154
 
 # Index
 
 ## Core pages
 - [overview.md](overview.md): current state of the project, one line per module and the top open issues.
 - [calendar.md](calendar.md): every meeting by month, newest first.
-- [decisions.md](decisions.md): every decision, grouped by module (D-001 to D-085).
-- [open.md](open.md): open questions and promises both ways (Q-001 to Q-057, P-001 to P-149).
+- [decisions.md](decisions.md): every decision, grouped by module (D-001 to D-087).
+- [open.md](open.md): open questions and promises both ways (Q-001 to Q-060, P-001 to P-153).
 - [people.md](people.md): everyone who speaks, side, role, speaker-label aliases.
 - [glossary.md](glossary.md): USC terms, product terms, supplier names.
 - [log.md](log.md): append-only list of operations.
@@ -34,6 +34,7 @@ Next IDs: D-086 R-187 Q-058 P-150
 - [meetings/2026-10-20-client-invoice-cost-and-customs-review.md](meetings/2026-10-20-client-invoice-cost-and-customs-review.md): Tidal demo: invoice cost, substitutions, customs
 - [meetings/2026-10-21-cost-price-order-flow-walkthrough.md](meetings/2026-10-21-cost-price-order-flow-walkthrough.md): Cost price fix status and order flow walkthrough
 - [meetings/2026-10-23-case-conversion-vendor-invoice-price-demo.md](meetings/2026-10-23-case-conversion-vendor-invoice-price-demo.md): Case conversion bug and vendor invoice price demo
+- [meetings/2026-10-26-vendor-po-unit-change-rules.md](meetings/2026-10-26-vendor-po-unit-change-rules.md): Vendor PO unit changes and bill uploads
 
 ## Modules
 - [modules/vendor-bill.md](modules/vendor-bill.md): vendor invoice upload, allocation to inventory or vessel, links to client invoices.
@@ -58,6 +59,7 @@ Next IDs: D-086 R-187 Q-058 P-150
 - [modules/accounts-payable.md](modules/accounts-payable.md): created 2026-09-30.
 - [modules/order-workspace.md](modules/order-workspace.md): created 2026-10-13.
 - [modules/delivery-slip.md](modules/delivery-slip.md): created 2026-10-13.
+- [modules/release-status.md](modules/release-status.md): created 2026-10-26.
 
 ## Specs and prep
 - None yet.

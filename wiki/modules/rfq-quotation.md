@@ -81,6 +81,7 @@
 - Setting a quotation to finalized or sent makes the confirm order button appear. [src: 2026-10-21-cost-price-order-flow-walkthrough L66]
 - Unit conversion is available throughout the quotation and is easy to change. [src: 2026-10-21-cost-price-order-flow-walkthrough L176]
 - A quotation re-uploaded the next day was corrected automatically with the fixes made the day before. [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L440-442]
+- USC cannot change a client's units to packs on a quotation when the client asks for cans or tins. [src: 2026-10-26-vendor-po-unit-change-rules L44]
 
 ## Requirements
 - R-008 The client sees description, unit of measure, quantity, unit price, extension and remarks. Staff also see source (which supplier's price) and last updated. (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L281-295]
@@ -111,6 +112,7 @@
 - R-112 Highlight quote lines whose markup is under 20 percent so USC can review them. (first raised 2026-10-05, last 2026-10-05, 1 meeting) [src: 2026-10-05-live-rfq-ifs-pricing-plan L252]
 - R-114 Compare USC cost price against IFS fixed prices and let USC override any line where the markup is too low. (first raised 2026-10-05, last 2026-10-05, 1 meeting) [src: 2026-10-05-live-rfq-ifs-pricing-plan L232]
 - R-161 Quotes should take prices from the most current vendor invoice, which lives in the master file. (first raised 2026-10-20, last 2026-10-20, 1 meeting) [src: 2026-10-20-client-invoice-cost-and-customs-review L213]
+- R-187 On a client quotation the client's own units must stay. USC cannot switch them to packs when the client asks for cans or tins. (first raised 2026-10-26, last 2026-10-26, 1 meeting) [src: 2026-10-26-vendor-po-unit-change-rules L44]
 
 ## Open
 - Q-004 OPEN Client export versus internal view. Q-005 OPEN Missing remark. P-004, P-005 OPEN. See [open.md](../open.md).
@@ -144,6 +146,7 @@
 - P-123 Check whether the change match prompt after replacing a line is a glitch. (status in open.md)
 
 ## History
+- 2026-10-26 R-187 raised: On a client quotation the client's own units must stay. USC cannot switch them to packs when the client asks ...
 - 2026-10-20 R-161 raised: Quotes should take prices from the most current vendor invoice, which lives in the master file.
 - 2026-10-05 D-058 agreed: The two Friday test quotes will be small, around 40 to 50 lines, not the 203 line quote. [src: 2026-10-05-live-rfq-ifs-pricing-plan L305-307] R-111 raised: When IFS fixed prices are entered against a quote line, show the markup percentage over USC cost price. R-112 raised: Highlight quote lines whose markup is under 20 percent so USC can review them. R-114 raised: Compare USC cost price against IFS fixed prices and let USC override any line where the markup is too low. Q-038 opened: If Deborah enters prices for the missing items, will they go on the review so USC can compare them? Q-040 opened: Deborah had not looked at whether the RFQ screen already shows a markup percentage over cost; Kaushal began t...
 - 2026-09-30 Q-034 opened: Why did JP's RFQs, by upload and by email, still end in the error section? Kaushal said he would have to look...
