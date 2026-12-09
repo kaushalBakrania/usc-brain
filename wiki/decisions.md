@@ -31,6 +31,7 @@
 - D-061 2026-10-12 The price-change alert threshold will be 25 percent instead of the current level above 100 percent. Kaushal also floated different thresholds per category. [src: 2026-10-12-test-quote-po-client-invoice-review L176-177]
 - D-063 2026-10-12 For now a purchase with no vendor bill is entered by hand as a client invoice line, not as a vendor invoice. Custom or manual vendor bills wait until the core flow works. [src: 2026-10-12-test-quote-po-client-invoice-review L390-392, L397, L400]
 - D-098 2026-11-06 Automation first: Agility automates what it can and a human intervenes only when the match fails; Deborah agrees. [src: 2026-11-06-vendor-invoice-auto-matching-review L105-108]
+- D-109 2026-11-19 Admins get an override to continue when a vendor bill total does not match; the system asks for a reason and USC keeps a note. [src: 2026-11-19-bug-review-go-live-plan L148-152]
 
 ## client-invoice
 - D-003 2026-08-03 A client invoice asks, per line, whether the item comes from stock or from a purchase. [src: 2026-08-03-vendor-invoice-price-list-demo L115-118]
@@ -72,6 +73,7 @@
 - D-054 2026-09-30 Once stock is in inventory the quantity is locked; to change it, make a vendor return. [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L478-481]
 - D-059 2026-10-05 Pantry and ship chandlery stock will be kept as two separate inventories. Deborah agreed. [src: 2026-10-05-live-rfq-ifs-pricing-plan L25-26]
 - D-089 2026-10-29 Case conversion changes are allowed but apply only to goods that come in later, not to stock already in inventory. Deborah agreed. [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L187-188]
+- D-110 2026-11-19 Stock keeps a separate entry per box, each with its own weight; the item total is the sum. [src: 2026-11-19-bug-review-go-live-plan L173-175, L186-188]
 
 ## items-vendor-lines
 - D-011 2026-08-31 The same item in different packaging is kept as separate rows, and the quotation generator shows the other packaging as an option. [src: 2026-08-31-vendor-invoice-units-meat-boxes L220]
@@ -119,6 +121,7 @@
 - D-100 2026-11-09 Agility uploads the new build on 2026-11-10 and USC tests it on Tuesday 2026-11-10 and Wednesday 2026-11-11. [src: 2026-11-09-supplier-bill-matching-test-plan L179-180]
 - D-101 2026-11-09 The next meeting is Thursday morning, 2026-11-12. [src: 2026-11-09-supplier-bill-matching-test-plan L192-193]
 - D-104 2026-11-12 Go-live follows a successful test with one real quotation. [src: 2026-11-12-ocean-victory-order-stock-po-test L482-483]
+- D-111 2026-11-19 USC will start making its quotes in the system instead of Excel, module by module. [src: 2026-11-19-bug-review-go-live-plan L293-294]
 
 ## order-workspace
 - D-065 2026-10-13 Build a one-page order view (RFQ email, quotation, confirmed order, POs, vendor invoices, client invoice at high level, detail pages separate). Deborah agreed in reply, though her lines are garbled. [src: 2026-10-13-client-invoice-feedback-confirm-test L81-82, L118-120]
@@ -139,3 +142,6 @@
 ## commercial
 - D-081 2026-10-21 Agility will push the pending changes, including the cost price fix, on Friday 2026-10-23. [src: 2026-10-21-cost-price-order-flow-walkthrough L30]
 - D-083 2026-10-21 USC and Agility will talk again on Friday after testing; Preet agreed. [src: 2026-10-21-cost-price-order-flow-walkthrough L225-226]
+
+## portals-inbox
+- D-112 2026-11-19 Portal RFQs are entered manually for now; automation is added step by step. Deborah named 19 December as the point to start automatic (said as 'maybe'). [src: 2026-11-19-bug-review-go-live-plan L340]

@@ -16,11 +16,12 @@
 - D-081 2026-10-21 Agility will push the pending changes, including the cost price fix, on Friday 2026-10-23. [src: 2026-10-21-cost-price-order-flow-walkthrough L30]
 - D-083 2026-10-21 USC and Agility will talk again on Friday after testing; Preet agreed. [src: 2026-10-21-cost-price-order-flow-walkthrough L225-226]
 - Skin-off fish costs more than skin-on. When Deborah must supply skin-off she takes a much lower markup, 0 to 2 percent against about 30. [src: 2026-11-12-ocean-victory-order-stock-po-test L99]
+- IFS is one of USC's major clients and its prices are reset every quarter by hand. [src: 2026-11-19-bug-review-go-live-plan L90]
 
 ## Requirements
 - R-010 VAT must remain possible for local Trinidad-registered vessels, though it is never shown to international clients. (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L223-229]
 - R-011 Quotations are valid for one month. (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L340-342]
-- R-110 USC wants the system to produce a price list for IFS that is updated every quarter. (first raised 2026-10-05, last 2026-10-05, 1 meeting) [src: 2026-10-05-live-rfq-ifs-pricing-plan L218]
+- R-110 USC wants the system to produce a price list for IFS that is updated every quarter. (first raised 2026-10-05, last 2026-11-19, 2 meetings) [src: 2026-10-05-live-rfq-ifs-pricing-plan L218; 2026-11-19-bug-review-go-live-plan L86]
 - R-113 Load IFS fixed prices into the competitor price field automatically instead of typing them in. (first raised 2026-10-05, last 2026-10-05, 1 meeting) [src: 2026-10-05-live-rfq-ifs-pricing-plan L286]
 
 ## Open

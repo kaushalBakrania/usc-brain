@@ -88,6 +88,10 @@
 - Deb entered a customs charge in the quote. It goes in as an added item below the lines. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L380]
 - Deborah recalls from Jp that RFQ, quotation and vendor invoice testing went fine; this is second hand. [src: 2026-11-09-supplier-bill-matching-test-plan L158]
 - Quotations carry the offered packing size, such as 8 oz sour cream quoted against a 16 oz request. [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L353]
+- The quotation has a catalog link, added so a user can fix a wrong catalogue match. [src: 2026-11-19-bug-review-go-live-plan L462]
+- The quotation list shows the email, client name and ship name, and a created date. [src: 2026-11-19-bug-review-go-live-plan L376]
+- Each category from a vessel is billed separately but delivered once. [src: 2026-11-19-bug-review-go-live-plan L384]
+- A captain paying cash for a delivery usually comes as a different email. [src: 2026-11-19-bug-review-go-live-plan L430]
 
 ## Requirements
 - R-008 The client sees description, unit of measure, quantity, unit price, extension and remarks. Staff also see source (which supplier's price) and last updated. (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L281-295]
@@ -121,6 +125,9 @@
 - R-187 On a client quotation the client's own units must stay. USC cannot switch them to packs when the client asks for cans or tins. (first raised 2026-10-26, last 2026-10-26, 1 meeting) [src: 2026-10-26-vendor-po-unit-change-rules L44]
 - R-201 Freeze the top information block of the review screen while scrolling a long RFQ. (first raised 2026-11-03, last 2026-11-03, 1 meeting) [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L23]
 - R-245 The offered pack size must go into the quotation remarks so the vessel sees it, otherwise they think the price is for the requested size. (first raised 2026-11-18, last 2026-11-18, 1 meeting) [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L360]
+- R-252 The quotation list needs a category or type column next to the vessel name. (first raised 2026-11-19, last 2026-11-19, 1 meeting) [src: 2026-11-19-bug-review-go-live-plan L407]
+- R-253 When a client asks for several sections, USC must keep them as asked; each is built separately even though there is one delivery. (first raised 2026-11-19, last 2026-11-19, 1 meeting) [src: 2026-11-19-bug-review-go-live-plan L397]
+- R-254 The exported quote file should be grouped into sub-categories, and must follow the client's own format when the client sends a categorised list. (first raised 2026-11-19, last 2026-11-19, 1 meeting) [src: 2026-11-19-bug-review-go-live-plan L353]
 
 ## Open
 - Q-004 OPEN Client export versus internal view. Q-005 OPEN Missing remark. P-004, P-005 OPEN. See [open.md](../open.md).
@@ -156,6 +163,7 @@
 - P-165 Freeze the top information block on the review screen. (status in open.md)
 
 ## History
+- 2026-11-19 R-252 raised: The quotation list needs a category or type column next to the vessel name. R-253 raised: When a client asks for several sections, USC must keep them as asked; each is built separately even though th... R-254 raised: The exported quote file should be grouped into sub-categories, and must follow the client's own format when t...
 - 2026-11-18 R-245 raised: The offered pack size must go into the quotation remarks so the vessel sees it, otherwise they think the pric...
 - 2026-11-03 R-201 raised: Freeze the top information block of the review screen while scrolling a long RFQ.
 - 2026-10-26 R-187 raised: On a client quotation the client's own units must stay. USC cannot switch them to packs when the client asks ...

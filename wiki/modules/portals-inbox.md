@@ -12,17 +12,24 @@
 - The order and the confirmation can come from different emails; the system matches them by items and ship name. [src: 2026-10-21-cost-price-order-flow-walkthrough L131]
 - A manual confirm button exists for an order whose confirmation email was not matched. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L436]
 - A test PO sent from a USC-domain email was not accepted, because the system treats that domain as USC's own. JP's send from another address went through. [src: 2026-11-12-ocean-victory-order-stock-po-test L52]
+- D-112 2026-11-19 Portal RFQs are entered manually for now; automation is added step by step. Deborah named 19 December as the point to start automatic (said as 'maybe'). [src: 2026-11-19-bug-review-go-live-plan L340]
+- Portal automations are not configured yet; Kaushal needs logins for the portals (ShipServ, ProcureShip and Oceanic as heard). [src: 2026-11-19-bug-review-go-live-plan L65]
+- Kaushal's belief is that ShipServ is the only portal USC uses. [src: 2026-11-19-bug-review-go-live-plan L296]
 
 ## Requirements
 - R-211 A way to confirm an order manually when the confirmation email is not recognized. (first raised 2026-11-03, last 2026-11-03, 1 meeting) [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L435]
+- R-257 USC must be able to reconcile what ShipServ shows with what is in its own system. (first raised 2026-11-19, last 2026-11-19, 1 meeting) [src: 2026-11-19-bug-review-go-live-plan L315]
 
 ## Open
 - P-030 Pay the ShipServ bills to restore the Trade Business account and tell Agility when done. (status in open.md)
 - P-036 Show ShipServ notifications in the Tidal inbox once the business account is in place. (status in open.md)
 - P-097 Stop incoming inboxes and quotations until Friday. (status in open.md)
 - Q-062 Why did the confirmation reply from JP's Gmail still not auto-confirm? Kaushal asked whether the file was attached and the cause was not settled in the call. (status in open.md)
+- Q-073 How many portals does USC use? Kaushal believes only ShipServ; Deborah did not list the others and said she would send a video. (status in open.md)
+- P-199 Send Kaushal a video tomorrow (content tied to the portal question, not stated clearly). (status in open.md)
 
 ## History
+- 2026-11-19 D-112 agreed: Portal RFQs are entered manually for now; automation is added step by step. Deborah named 19 December as the point to s... [src: 2026-11-19-bug-review-go-live-plan L340] R-257 raised: USC must be able to reconcile what ShipServ shows with what is in its own system. Q-073 opened: How many portals does USC use? Kaushal believes only ShipServ; Deborah did not list the others and said she w...
 - 2026-11-03 R-211 raised: A way to confirm an order manually when the confirmation email is not recognized. Q-062 opened: Why did the confirmation reply from JP's Gmail still not auto-confirm? Kaushal asked whether the file was att...
 
 ## Related

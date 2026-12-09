@@ -29,6 +29,7 @@
 - Preet believes support for the code-only PriceSmart bills is done and deployed. He first said he had to check. [src: 2026-10-26-vendor-po-unit-change-rules L15]
 - Where the AI is not confident, the user fixes the match and the system learns from it. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L486]
 - A PriceSmart item code Excel is already used in the master catalogue, so its item codes are remembered. [src: 2026-11-12-ocean-victory-order-stock-po-test L561]
+- The vendor bill AI reads everything, so descriptions can differ from the catalogue and spelling errors occur. [src: 2026-11-19-bug-review-go-live-plan L452]
 
 ## Requirements
 - None recorded yet.

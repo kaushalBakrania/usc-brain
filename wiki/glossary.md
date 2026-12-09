@@ -94,6 +94,7 @@
 - Assign to vessel: step that ties a vendor invoice to an order and its PO [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L82-90]
 - Description: free text on an invoice line that states the pack, read by the stock man and vessel crew [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L221]
 - Invoice quantity: the quantity billed, in the unit the client ordered [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L250]
+- catalog link: link on a quotation line to its master catalogue item, so a wrong match can be fixed by the user [src: 2026-11-19-bug-review-go-live-plan L462]
 
 ## USC terms
 - Assorted yoghurt, assorted cookies: items ordered without flavour; the supplier mixes flavours. [src: 2026-08-03-vendor-invoice-price-list-demo L151-153, L158, L164]
@@ -160,6 +161,10 @@
 - Shadow Benny (as transcribed): item in the USC price list that coriander should be a keyword for. (L136) [src: 2026-11-12-ocean-victory-order-stock-po-test]
 - Bulk fish: whole fish of mixed sizes in one case, weighed out by hand [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L260]
 - Pre-pack: goods in fixed packs, for example shrimp 6 packs of 5 lb per case [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L252]
+- code (as transcribed): appears to mean a quote or quotation, as in 'every code that you make in Excel' (inferred) [src: 2026-11-19-bug-review-go-live-plan L293]
+- stock man (heard as 'stump man' at L163): the warehouse person who picks stock for a vessel [src: 2026-11-19-bug-review-go-live-plan L163, L188]
+- cash on delivery: a captain pays cash for personal items or private purchases, shown as a separate order [src: 2026-11-19-bug-review-go-live-plan L430, L433]
+- RFQ categories seen: food, hardware, cabin stores, bonded stores, electrical [src: 2026-11-19-bug-review-go-live-plan L388, L396]
 
 ## Suppliers
 - LJ Williams: supplies yoghurt (transcript also reads "LG" at L164). [src: 2026-08-03-vendor-invoice-price-list-demo L147, L153, L164]
@@ -199,6 +204,9 @@
 - Trinidad Seafood: supplier whose price list with packaging Deb emailed. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L25]
 - Trinidad Seafood (spelling varies): vendor on the test shrimp and Bangamary PO, which wants pack layouts in pounds. (L212, L247) [src: 2026-11-12-ocean-victory-order-stock-po-test]
 - PriceSmart (Price Mart): retailer used as a supplier, whose bills carry item codes. (L561) [src: 2026-11-12-ocean-victory-order-stock-po-test]
+- ShipServ (heard as 'ship show' and 'ships serve'): portal USC uses; it also sent bills involving RGO [src: 2026-11-19-bug-review-go-live-plan L296, L312, L315]
+- C-Proc, ProcureShip and Oceanic (as heard): other portals Kaushal named [src: 2026-11-19-bug-review-go-live-plan L65, L326]
+- Massey (heard as 'massive distribution' at L157): supplier whose bills list one item by box (inferred) [src: 2026-11-19-bug-review-go-live-plan L157, L161]
 
 ## Vessels and ports
 - Corn ship: vessel name read as a bill line, spelled 'count ship', 'can't ship' and 'conship' elsewhere in the transcript [src: 2026-09-14-bug-review-bills-returns-pricing L127, L131, L188, L192]

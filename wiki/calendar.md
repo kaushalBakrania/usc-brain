@@ -1,6 +1,7 @@
 # Calendar
 
 ## 2026-11
+- 2026-11-19 | Bug review, stock use and go-live plan | bug review and requirements | Kaushal had no demo because the changes from the day before are still in development. He asked how USC mixes stock and supplier buying, then went thr... | [summary](meetings/2026-11-19-bug-review-go-live-plan.md)
 - 2026-11-18 | Client invoice walkthrough: whole cases and descriptions | working session | Kaushal walked Deborah through how a vendor invoice is attached to an order and flows into the client invoice, on the QA site because production was ... | [summary](meetings/2026-11-18-client-invoice-pack-descriptions-walkthrough.md)
 - 2026-11-12 | Ocean Victory order, stock check and vendor PO test | test feedback | Deborah (USC) and JP had been testing the Ocean Victory order. With Kaushal they applied a revised PO's quantities, checked stock before vendor POs, ... | [summary](meetings/2026-11-12-ocean-victory-order-stock-po-test.md)
 - 2026-11-09 | USC and Tidal progress check before testing | check-in | Kaushal walked Deborah through an eight point list in the meeting chat (supplier bill matching, vessel call view, captain signed copies, stock value)... | [summary](meetings/2026-11-09-supplier-bill-matching-test-plan.md)

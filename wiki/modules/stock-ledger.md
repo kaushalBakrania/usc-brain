@@ -31,6 +31,11 @@
 - The purchase cost is remembered for stock because each purchase has its supplier invoice. [src: 2026-11-09-supplier-bill-matching-test-plan L155]
 - The stock check covers only USC inventory today. The pantry inventory will be checked once it is live. [src: 2026-11-12-ocean-victory-order-stock-po-test L163]
 - When a case is broken to fill a smaller order, the remaining fish goes into USC stock. [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L244]
+- D-110 2026-11-19 Stock keeps a separate entry per box, each with its own weight; the item total is the sum. [src: 2026-11-19-bug-review-go-live-plan L173-175, L186-188]
+- USC does not know its stock quantities today. [src: 2026-11-19-bug-review-go-live-plan L38]
+- Small quantities can be served from stock when USC knows it has them; large ones are bought. [src: 2026-11-19-bug-review-go-live-plan L58]
+- One delivery can contain boxes of the same item with different weights. [src: 2026-11-19-bug-review-go-live-plan L175]
+- One speaker says the system already keeps such lines separate (speaker unclear, label Deborah). [src: 2026-11-19-bug-review-go-live-plan L187]
 
 ## Requirements
 - R-004 Weight lines: cases differ in weight (9.5 to 10.1 kg), so allocate to a vessel by the actual weighed quantity; the balance stays for the next vessel (100 kg: 50.1 to one ship, 49.9 to the next). (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L72-83]
@@ -45,6 +50,8 @@
 - R-220 Inventory should be basic stock in and out, tracked by which vessel it went to. (first raised 2026-11-06, last 2026-11-06, 1 meeting) [src: 2026-11-06-vendor-invoice-auto-matching-review L164-166]
 - R-224 Stock must keep the price it was bought at so a special price can be used on a later client invoice. (first raised 2026-11-09, last 2026-11-09, 1 meeting) [src: 2026-11-09-supplier-bill-matching-test-plan L152]
 - R-225 USC wants a list of the main items in stock with their quantities. (first raised 2026-11-09, last 2026-11-09, 1 meeting) [src: 2026-11-09-supplier-bill-matching-test-plan L150]
+- R-249 Stock must let the stock man pick one specific box by weight, and a single box can be returned. (first raised 2026-11-19, last 2026-11-19, 1 meeting) [src: 2026-11-19-bug-review-go-live-plan L162-163]
+- R-250 When quoting, USC wants to see how much stock it has so it can use stock instead of buying. (first raised 2026-11-19, last 2026-11-19, 1 meeting) [src: 2026-11-19-bug-review-go-live-plan L44]
 
 ## Open
 - None recorded yet.
@@ -59,6 +66,7 @@
 - P-178 Give USC a demo of the inventory. (status in open.md)
 
 ## History
+- 2026-11-19 D-110 agreed: Stock keeps a separate entry per box, each with its own weight; the item total is the sum. [src: 2026-11-19-bug-review-go-live-plan L173-175, L186-188] R-249 raised: Stock must let the stock man pick one specific box by weight, and a single box can be returned. R-250 raised: When quoting, USC wants to see how much stock it has so it can use stock instead of buying.
 - 2026-11-09 R-224 raised: Stock must keep the price it was bought at so a special price can be used on a later client invoice. R-225 raised: USC wants a list of the main items in stock with their quantities. Q-066 opened: What does 'stock in and stock out by hand' mean? Kaushal said it needs the inventory demo first.
 - 2026-11-06 R-220 raised: Inventory should be basic stock in and out, tracked by which vessel it went to. Q-064 opened: How will inventory connect to the invoices? Deborah wants it shown on its own when that part is built.
 - 2026-11-03 R-208 raised: A pick list of items to take from inventory, to hand to the stock man.

@@ -82,6 +82,8 @@
 - Today the screen warns when the bought case is larger than the order and says the extra goes to stock. [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L126]
 - The invoice quantity can now be changed on the client invoice screen. It was not allowed yesterday. [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L54]
 - The quoted size from the confirmed order is not shown on the client invoice screen. [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L320]
+- The 'who pays' choice today offers owner or agent. [src: 2026-11-19-bug-review-go-live-plan L438]
+- The price check compares the vendor bill case price with the PO pack price, which gives the 1000% flag. [src: 2026-11-19-bug-review-go-live-plan L476]
 
 ## Requirements
 - R-002 The client invoice worksheet shows, per line, whether it came from stock or which vendor (short supplier code), so USC can trace quality problems back to a supplier. (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L120-124]
@@ -149,6 +151,8 @@
 - R-242 An odd quantity is described as whole cases plus loose pieces, for example one case of 12 plus 2 bottles. (first raised 2026-11-18, last 2026-11-18, 1 meeting) [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L276]
 - R-243 The client invoice line must show the size that was quoted, so staff can see an 8 oz quote against a 16 oz request. (first raised 2026-11-18, last 2026-11-18, 1 meeting) [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L323]
 - R-244 When a different size is supplied (8 oz instead of 16 oz), the description says so, because the vessel may think the wrong size was sold. (first raised 2026-11-18, last 2026-11-18, 1 meeting) [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L332, L334]
+- R-255 The 'who pays' choice needs an Other option, for example a captain paying cash for personal items. (first raised 2026-11-19, last 2026-11-19, 1 meeting) [src: 2026-11-19-bug-review-go-live-plan L415]
+- R-256 Cash on delivery must be stated on the invoice so the crew knows to collect cash. (first raised 2026-11-19, last 2026-11-19, 1 meeting) [src: 2026-11-19-bug-review-go-live-plan L443]
 
 ## Open
 - Q-002 OPEN How vendor invoice assignment shows in client invoice quantities. See [open.md](../open.md).
@@ -189,6 +193,7 @@
 - P-197 Show a solution at the next meeting to settle this quickly. (status in open.md)
 
 ## History
+- 2026-11-19 R-255 raised: The 'who pays' choice needs an Other option, for example a captain paying cash for personal items. R-256 raised: Cash on delivery must be stated on the invoice so the crew knows to collect cash.
 - 2026-11-18 D-106 replaces D-103. [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L197] D-107 agreed: The notice about extra quantity is replaced by a suggestion on the line that staff accept or reject, with the descripti... [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L200-205] D-108 agreed: No automatic pack math for whole-fish cases. Staff enter the weighed quantity and pieces by hand, and Kaushal adds an e... [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L299-303] R-237 raised: The line description states the pack, for example 1 case (60 lb), so the stock man and vessel crew can identi... R-239 raised: Bill in the unit the client ordered (kg for the kingfish order), while the description shows the pack. R-240 raised: For pre-packed goods the screen computes the whole-pack quantity and tells staff when it differs from the ord... R-241 raised: For bulk fish the description records the bag, for example one bag equal to 28 pounds and three pieces of fis... R-242 raised: An odd quantity is described as whole cases plus loose pieces, for example one case of 12 plus 2 bottles. R-243 raised: The client invoice line must show the size that was quoted, so staff can see an 8 oz quote against a 16 oz re... R-244 raised: When a different size is supplied (8 oz instead of 16 oz), the description says so, because the vessel may th... Q-071 opened: Can the pack description (1 case, 60 lb) be filled in automatically on the client invoice line instead of typ... Q-072 opened: Why does the extra-quantity suggestion not appear on the kingfish line?
 - 2026-11-12 D-103 agreed: Deborah will decide at client invoice stage whether extra goods from a full case go to the client or to stock. [src: 2026-11-12-ocean-victory-order-stock-po-test L281-286] R-234 raised: At client invoice stage let her send any extra quantity straight to the client or to stock.
 - 2026-11-09 Q-067 opened: Does uploading the captain signed invoice mean scanning a file, or only marking it as received? The answer wa... Q-068 opened: Has the automatic sorting of bills into client invoices been tested or QA checked? Kaushal answered about tea...

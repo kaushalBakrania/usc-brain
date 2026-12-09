@@ -73,6 +73,7 @@
 - Q-070 2026-11-18 OPEN Will the system add or subtract a pack from the requested quantity when cases are pre-packed, for example 10 packs of 5 lb? Asked by Deborah Abraham. [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L166-168]
 - Q-071 2026-11-18 OPEN Can the pack description (1 case, 60 lb) be filled in automatically on the client invoice line instead of typed? Asked by Deborah Abraham. [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L221]
 - Q-072 2026-11-18 OPEN Why does the extra-quantity suggestion not appear on the kingfish line? Asked by Kaushal Bakrania. [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L337]
+- Q-073 2026-11-19 OPEN How many portals does USC use? Kaushal believes only ShipServ; Deborah did not list the others and said she would send a video. Asked by Kaushal Bakrania. [src: 2026-11-19-bug-review-go-live-plan L296-299]
 
 ## Promises: Agility owes USC
 - P-001 2026-08-03 Agility to USC: plan for assorted items, tomorrow (2026-08-04). Kaushal. OPEN [src: 2026-08-03-vendor-invoice-price-list-demo L167-169]
@@ -216,6 +217,12 @@
 - P-195 2026-11-18 Agility to USC: Kaushal Bakrania: Share the internal remarks from the confirmed order on the client invoice. OPEN [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L324]
 - P-196 2026-11-18 Agility to USC: Kaushal Bakrania: Show the quoted size and the supplied-size description on the client invoice line, as with the sour cream. Due 2026-11-19. OPEN [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L335]
 - P-197 2026-11-18 Agility to USC: Kaushal Bakrania: Show a solution at the next meeting to settle this quickly. Due 2026-11-19. OPEN [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L364]
+- P-200 2026-11-19 Agility to USC: Kaushal Bakrania: Give admins access to continue past a mismatched bill, with a required reason. OPEN [src: 2026-11-19-bug-review-go-live-plan L150]
+- P-201 2026-11-19 Agility to USC: Kaushal Bakrania: Look at why the cake mix case packaging was not converted. OPEN [src: 2026-11-19-bug-review-go-live-plan L230-231]
+- P-202 2026-11-19 Agility to USC: Kaushal Bakrania: Look at auto-filling 1 case in packing details when a line is a whole case. OPEN [src: 2026-11-19-bug-review-go-live-plan L262]
+- P-203 2026-11-19 Agility to USC: Kaushal Bakrania: Try to bring the catalog link to the vendor bill so users can fix a wrong match themselves. OPEN [src: 2026-11-19-bug-review-go-live-plan L464]
+- P-204 2026-11-19 Agility to USC: Kaushal Bakrania: Apply case conversion when matching the vendor bill to the PO in reconciliation. OPEN [src: 2026-11-19-bug-review-go-live-plan L488]
+- P-205 2026-11-19 Agility to USC: Kaushal Bakrania: Try to fix each problem raised in this call. OPEN [src: 2026-11-19-bug-review-go-live-plan L450]
 
 ## Promises: USC owes Agility
 - P-008 2026-08-03 USC to Agility: Deborah to use the vendor invoice module for two or three days and send any additions. OPEN [src: 2026-08-03-vendor-invoice-price-list-demo L174-175]
@@ -275,3 +282,4 @@
 - P-191 2026-11-12 USC to Agility: Deborah: Find a real quotation of about 30 to 40 lines for the live test, within the next week or two. OPEN [src: 2026-11-12-ocean-victory-order-stock-po-test L484, L487]
 - P-192 2026-11-12 USC to Agility: Deborah: Send a video she is working on for the team, probably on Saturday or Sunday (2026-11-14 or 2026-11-15). The line is garbled. OPEN [src: 2026-11-12-ocean-victory-order-stock-po-test L502]
 - P-198 2026-11-18 USC to Agility: Deborah Abraham: Film and send the USC video that Nihar asked for. Due 2026-11-22. OPEN [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L372]
+- P-199 2026-11-19 USC to Agility: Deborah Abraham: Send Kaushal a video tomorrow (content tied to the portal question, not stated clearly). Due 2026-11-20. OPEN [src: 2026-11-19-bug-review-go-live-plan L302]

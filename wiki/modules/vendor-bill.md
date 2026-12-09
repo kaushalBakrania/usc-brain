@@ -112,6 +112,12 @@
 - On upload the system does not know which vessel or order the invoice is for. [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L82]
 - The invoice can be attached to an order from the list and from inside the invoice. [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L96]
 - An invoice can now be attached even when the vendor's PO reference differs from USC's PO number. Yesterday it was refused. [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L98-100]
+- D-109 2026-11-19 Admins get an override to continue when a vendor bill total does not match; the system asks for a reason and USC keeps a note. [src: 2026-11-19-bug-review-go-live-plan L148-152]
+- Today the system does not let a user continue when the bill does not match. [src: 2026-11-19-bug-review-go-live-plan L148]
+- A supplier can bill the same item on several lines, one per box. [src: 2026-11-19-bug-review-go-live-plan L155]
+- Supplier discounts are temporary and USC does not know when they end. [src: 2026-11-19-bug-review-go-live-plan L280]
+- Vendor bills carry the vendor's own item code, but the catalogue has no unique ID to match it with. [src: 2026-11-19-bug-review-go-live-plan L458]
+- Vendor bill lines are matched to the catalogue by words and synonyms, so a wrong match can lack the case conversion. [src: 2026-11-19-bug-review-go-live-plan L462]
 
 ## Requirements
 - R-003 USC wants vendor invoices linked to client invoice numbers (U0001 and up), shown both ways, so it can see where a purchase went. (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L65-70, L130-134]
@@ -137,6 +143,9 @@
 - R-190 Jp wants the price mod bill shown on the call to be uploadable as well. (first raised 2026-10-26, last 2026-10-26, 1 meeting) [src: 2026-10-26-vendor-po-unit-change-rules L64]
 - R-198 Tell vendor invoices for a ship apart from vendor invoices for company expenses, which go to payables. (first raised 2026-10-29, last 2026-10-29, 1 meeting) [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L304]
 - R-216 Several vendor invoices for one PO should be matched automatically. (first raised 2026-11-06, last 2026-11-06, 1 meeting) [src: 2026-11-06-vendor-invoice-auto-matching-review L102]
+- R-246 USC must be able to continue past a bill whose total does not match when the supplier made an error, with a note that the invoice is under query. (first raised 2026-11-19, last 2026-11-19, 1 meeting) [src: 2026-11-19-bug-review-go-live-plan L140]
+- R-247 The system must keep the reason and the error for each override. (first raised 2026-11-19, last 2026-11-19, 1 meeting) [src: 2026-11-19-bug-review-go-live-plan L151]
+- R-248 USC needs to see the invoices it did not finalize so it can follow up with the supplier (for example a credit note). (first raised 2026-11-19, last 2026-11-19, 1 meeting) [src: 2026-11-19-bug-review-go-live-plan L151]
 
 ## Open
 - Q-001 OPEN Very long receipts. See [open.md](../open.md).
@@ -182,8 +191,13 @@
 - P-187 Look into why all test vendor bill uploads failed. (status in open.md)
 - P-188 Continue the client invoice test the next day and upload a PriceSmart bill there. (status in open.md)
 - P-190 Get a PriceSmart bill for the next day's test. (status in open.md)
+- P-200 Give admins access to continue past a mismatched bill, with a required reason. (status in open.md)
+- P-203 Try to bring the catalog link to the vendor bill so users can fix a wrong match themselves. (status in open.md)
+- P-204 Apply case conversion when matching the vendor bill to the PO in reconciliation. (status in open.md)
+- P-205 Try to fix each problem raised in this call. (status in open.md)
 
 ## History
+- 2026-11-19 D-109 agreed: Admins get an override to continue when a vendor bill total does not match; the system asks for a reason and USC keeps ... [src: 2026-11-19-bug-review-go-live-plan L148-152] R-246 raised: USC must be able to continue past a bill whose total does not match when the supplier made an error, with a n... R-247 raised: The system must keep the reason and the error for each override. R-248 raised: USC needs to see the invoices it did not finalize so it can follow up with the supplier (for example a credit...
 - 2026-11-12 Q-069 opened: Why did every test vendor bill upload fail? Kaushal ruled out a duplicate of an existing bill and suspects th...
 - 2026-11-06 D-098 agreed: Automation first: Agility automates what it can and a human intervenes only when the match fails; Deborah agrees. [src: 2026-11-06-vendor-invoice-auto-matching-review L105-108] R-216 raised: Several vendor invoices for one PO should be matched automatically.
 - 2026-10-29 R-198 raised: Tell vendor invoices for a ship apart from vendor invoices for company expenses, which go to payables.
