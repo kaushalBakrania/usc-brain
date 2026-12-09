@@ -74,6 +74,8 @@
 - Q-071 2026-11-18 OPEN Can the pack description (1 case, 60 lb) be filled in automatically on the client invoice line instead of typed? Asked by Deborah Abraham. [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L221]
 - Q-072 2026-11-18 OPEN Why does the extra-quantity suggestion not appear on the kingfish line? Asked by Kaushal Bakrania. [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L337]
 - Q-073 2026-11-19 OPEN How many portals does USC use? Kaushal believes only ShipServ; Deborah did not list the others and said she would send a video. Asked by Kaushal Bakrania. [src: 2026-11-19-bug-review-go-live-plan L296-299]
+- Q-074 2026-11-24 OPEN How big is USC's real catalog compared with the 1700 items in the master catalog? Deborah said 'Yeah' but gave no size. Asked by Kaushal. [src: 2026-11-24-categories-client-invoice-split-cash L52-53]
+- Q-075 2026-11-24 OPEN Which exchange rate applies for the USD-billed client who pays in TT is not stated. Deborah said it depends on what USC decides. Asked by Deborah. [src: 2026-11-24-categories-client-invoice-split-cash L138]
 
 ## Promises: Agility owes USC
 - P-001 2026-08-03 Agility to USC: plan for assorted items, tomorrow (2026-08-04). Kaushal. OPEN [src: 2026-08-03-vendor-invoice-price-list-demo L167-169]
@@ -223,6 +225,10 @@
 - P-203 2026-11-19 Agility to USC: Kaushal Bakrania: Try to bring the catalog link to the vendor bill so users can fix a wrong match themselves. OPEN [src: 2026-11-19-bug-review-go-live-plan L464]
 - P-204 2026-11-19 Agility to USC: Kaushal Bakrania: Apply case conversion when matching the vendor bill to the PO in reconciliation. OPEN [src: 2026-11-19-bug-review-go-live-plan L488]
 - P-205 2026-11-19 Agility to USC: Kaushal Bakrania: Try to fix each problem raised in this call. OPEN [src: 2026-11-19-bug-review-go-live-plan L450]
+- P-206 2026-11-24 Agility to USC: Kaushal: Build the captain cash flow: signed delivery note upload, cash received prompt on cash invoices, accounts receivable updates only on yes. OPEN [src: 2026-11-24-categories-client-invoice-split-cash L69-71]
+- P-207 2026-11-24 Agility to USC: Kaushal: Add splitting a finalized client invoice into a new invoice to the development plan. OPEN [src: 2026-11-24-categories-client-invoice-split-cash L127]
+- P-208 2026-11-24 Agility to USC: Kaushal: Tell USC in the WhatsApp group when development and testing are done, then hold a meeting to show the changes. OPEN [src: 2026-11-24-categories-client-invoice-split-cash L127]
+- P-209 2026-11-24 Agility to USC: Kaushal: Tell Deborah when she can test client invoices. He asked for maybe a couple of days. OPEN [src: 2026-11-24-categories-client-invoice-split-cash L144-146]
 
 ## Promises: USC owes Agility
 - P-008 2026-08-03 USC to Agility: Deborah to use the vendor invoice module for two or three days and send any additions. OPEN [src: 2026-08-03-vendor-invoice-price-list-demo L174-175]
@@ -283,3 +289,5 @@
 - P-192 2026-11-12 USC to Agility: Deborah: Send a video she is working on for the team, probably on Saturday or Sunday (2026-11-14 or 2026-11-15). The line is garbled. OPEN [src: 2026-11-12-ocean-victory-order-stock-po-test L502]
 - P-198 2026-11-18 USC to Agility: Deborah Abraham: Film and send the USC video that Nihar asked for. Due 2026-11-22. OPEN [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L372]
 - P-199 2026-11-19 USC to Agility: Deborah Abraham: Send Kaushal a video tomorrow (content tied to the portal question, not stated clearly). Due 2026-11-20. OPEN [src: 2026-11-19-bug-review-go-live-plan L302]
+- P-210 2026-11-24 USC to Agility: Deborah: Test the client invoices on USC's side once Agility finishes. OPEN [src: 2026-11-24-categories-client-invoice-split-cash L147]
+- P-211 2026-11-24 USC to Agility: JP: Gather from each supplier the items USC uses often as an Excel list with package, price before VAT and VAT, for price list upload. Deborah asked, JP answered 'Mhm, mhm. Yeah.' OPEN [src: 2026-11-24-categories-client-invoice-split-cash L59-62]

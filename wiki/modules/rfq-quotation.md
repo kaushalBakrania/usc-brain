@@ -92,6 +92,8 @@
 - The quotation list shows the email, client name and ship name, and a created date. [src: 2026-11-19-bug-review-go-live-plan L376]
 - Each category from a vessel is billed separately but delivered once. [src: 2026-11-19-bug-review-go-live-plan L384]
 - A captain paying cash for a delivery usually comes as a different email. [src: 2026-11-19-bug-review-go-live-plan L430]
+- Kaushal said most of the code generator is done and working. [src: 2026-11-24-categories-client-invoice-split-cash L50]
+- Kaushal showed that several RFQs for the same ship appear with their categories, such as others and bonded stores. [src: 2026-11-24-categories-client-invoice-split-cash L73]
 
 ## Requirements
 - R-008 The client sees description, unit of measure, quantity, unit price, extension and remarks. Staff also see source (which supplier's price) and last updated. (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L281-295]

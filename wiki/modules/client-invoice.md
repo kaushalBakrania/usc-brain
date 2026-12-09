@@ -84,6 +84,11 @@
 - The quoted size from the confirmed order is not shown on the client invoice screen. [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L320]
 - The 'who pays' choice today offers owner or agent. [src: 2026-11-19-bug-review-go-live-plan L438]
 - The price check compares the vendor bill case price with the PO pack price, which gives the 1000% flag. [src: 2026-11-19-bug-review-go-live-plan L476]
+- D-113 2026-11-24 For a cash client invoice (captain purchases), after the signed delivery note is uploaded the app asks whether cash was received. Accounts receivable updates only if yes. Deborah agreed. [src: 2026-11-24-categories-client-invoice-split-cash L69-70]
+- The additional invoice option exists today but it only adds new items. [src: 2026-11-24-categories-client-invoice-split-cash L119]
+- USC's manual split: give the moved items a new invoice number and remove them from the original invoice. [src: 2026-11-24-categories-client-invoice-split-cash L122]
+- In last week's case the client had one purchase order covering both the food and the cabin items. [src: 2026-11-24-categories-client-invoice-split-cash L116]
+- One USC client is billed in US dollars but pays in TT dollars. [src: 2026-11-24-categories-client-invoice-split-cash L132]
 
 ## Requirements
 - R-002 The client invoice worksheet shows, per line, whether it came from stock or which vendor (short supplier code), so USC can trace quality problems back to a supplier. (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L120-124]
@@ -153,6 +158,10 @@
 - R-244 When a different size is supplied (8 oz instead of 16 oz), the description says so, because the vessel may think the wrong size was sold. (first raised 2026-11-18, last 2026-11-18, 1 meeting) [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L332, L334]
 - R-255 The 'who pays' choice needs an Other option, for example a captain paying cash for personal items. (first raised 2026-11-19, last 2026-11-19, 1 meeting) [src: 2026-11-19-bug-review-go-live-plan L415]
 - R-256 Cash on delivery must be stated on the invoice so the crew knows to collect cash. (first raised 2026-11-19, last 2026-11-19, 1 meeting) [src: 2026-11-19-bug-review-go-live-plan L443]
+- R-259 Client invoices must be split by category when the client wants it, for example food, cabin, bonded each on its own invoice. (first raised 2026-11-24, last 2026-11-24, 1 meeting) [src: 2026-11-24-categories-client-invoice-split-cash L110]
+- R-260 The category (such as deck stores or cabin stores) must show on the client invoice. (first raised 2026-11-24, last 2026-11-24, 1 meeting) [src: 2026-11-24-categories-client-invoice-split-cash L92]
+- R-261 After an invoice is finalized and shipped, USC needs to open a new invoice number and move items such as cabin into it from the original. (first raised 2026-11-24, last 2026-11-24, 1 meeting) [src: 2026-11-24-categories-client-invoice-split-cash L118]
+- R-263 A special exchange rate is needed for the client who is billed in USD but pays in TT dollars. (first raised 2026-11-24, last 2026-11-24, 1 meeting) [src: 2026-11-24-categories-client-invoice-split-cash L138]
 
 ## Open
 - Q-002 OPEN How vendor invoice assignment shows in client invoice quantities. See [open.md](../open.md).
@@ -191,8 +200,14 @@
 - P-195 Share the internal remarks from the confirmed order on the client invoice. (status in open.md)
 - P-196 Show the quoted size and the supplied-size description on the client invoice line, as with the sour cream. (status in open.md)
 - P-197 Show a solution at the next meeting to settle this quickly. (status in open.md)
+- Q-075 Which exchange rate applies for the USD-billed client who pays in TT is not stated. Deborah said it depends on what USC decides. (status in open.md)
+- P-206 Build the captain cash flow: signed delivery note upload, cash received prompt on cash invoices, accounts receivable updates only on yes. (status in open.md)
+- P-207 Add splitting a finalized client invoice into a new invoice to the development plan. (status in open.md)
+- P-209 Tell Deborah when she can test client invoices. He asked for maybe a couple of days. (status in open.md)
+- P-210 Test the client invoices on USC's side once Agility finishes. (status in open.md)
 
 ## History
+- 2026-11-24 D-113 agreed: For a cash client invoice (captain purchases), after the signed delivery note is uploaded the app asks whether cash was... [src: 2026-11-24-categories-client-invoice-split-cash L69-70] R-259 raised: Client invoices must be split by category when the client wants it, for example food, cabin, bonded each on i... R-260 raised: The category (such as deck stores or cabin stores) must show on the client invoice. R-261 raised: After an invoice is finalized and shipped, USC needs to open a new invoice number and move items such as cabi... R-263 raised: A special exchange rate is needed for the client who is billed in USD but pays in TT dollars. Q-075 opened: Which exchange rate applies for the USD-billed client who pays in TT is not stated. Deborah said it depends o...
 - 2026-11-19 R-255 raised: The 'who pays' choice needs an Other option, for example a captain paying cash for personal items. R-256 raised: Cash on delivery must be stated on the invoice so the crew knows to collect cash.
 - 2026-11-18 D-106 replaces D-103. [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L197] D-107 agreed: The notice about extra quantity is replaced by a suggestion on the line that staff accept or reject, with the descripti... [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L200-205] D-108 agreed: No automatic pack math for whole-fish cases. Staff enter the weighed quantity and pieces by hand, and Kaushal adds an e... [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L299-303] R-237 raised: The line description states the pack, for example 1 case (60 lb), so the stock man and vessel crew can identi... R-239 raised: Bill in the unit the client ordered (kg for the kingfish order), while the description shows the pack. R-240 raised: For pre-packed goods the screen computes the whole-pack quantity and tells staff when it differs from the ord... R-241 raised: For bulk fish the description records the bag, for example one bag equal to 28 pounds and three pieces of fis... R-242 raised: An odd quantity is described as whole cases plus loose pieces, for example one case of 12 plus 2 bottles. R-243 raised: The client invoice line must show the size that was quoted, so staff can see an 8 oz quote against a 16 oz re... R-244 raised: When a different size is supplied (8 oz instead of 16 oz), the description says so, because the vessel may th... Q-071 opened: Can the pack description (1 case, 60 lb) be filled in automatically on the client invoice line instead of typ... Q-072 opened: Why does the extra-quantity suggestion not appear on the kingfish line?
 - 2026-11-12 D-103 agreed: Deborah will decide at client invoice stage whether extra goods from a full case go to the client or to stock. [src: 2026-11-12-ocean-victory-order-stock-po-test L281-286] R-234 raised: At client invoice stage let her send any extra quantity straight to the client or to stock.

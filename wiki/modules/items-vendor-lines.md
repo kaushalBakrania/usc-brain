@@ -79,6 +79,10 @@
 - A change pack control sits under each item and applies the chosen option with a use button. [src: 2026-11-12-ocean-victory-order-stock-po-test L333-336]
 - New items reach the master catalogue by an Excel upload or automatically from vendor bills as they come in. [src: 2026-11-12-ocean-victory-order-stock-po-test L402-404]
 - The catalogue does not yet hold cost prices for every item, so a real quotation will have unpriced lines. [src: 2026-11-12-ocean-victory-order-stock-po-test L484]
+- Item categories today: provisions, bonded, cabin, dock, deck, engine, safety, plus an E2E frozen goods test category. [src: 2026-11-24-categories-client-invoice-split-cash L85]
+- The master catalog has 1700 items, per Kaushal. [src: 2026-11-24-categories-client-invoice-split-cash L52]
+- Deborah says the master file gets updated through invoices and that part is not finished. [src: 2026-11-24-categories-client-invoice-split-cash L57]
+- Kaushal said USC already sent an Excel file of prices, so loading a price list is not a problem. [src: 2026-11-24-categories-client-invoice-split-cash L67]
 
 ## Requirements
 - R-001 Assorted items are one item in stock, on the client invoice and in the generator, even though supplier lines carry flavours (example: 10 vanilla, 10 chocolate, 5 other = 30 packs shown as one line). (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L149-153, L158-160]
@@ -105,6 +109,8 @@
 - R-215 The system should learn from manual matches over time. (first raised 2026-11-06, last 2026-11-06, 1 meeting) [src: 2026-11-06-vendor-invoice-auto-matching-review L80]
 - R-229 Keep a coriander keyword and a fresh vegetables category on the item so fresh coriander does not match sauerkraut flavoured with coriander. (first raised 2026-11-12, last 2026-11-12, 1 meeting) [src: 2026-11-12-ocean-victory-order-stock-po-test L138-140]
 - R-230 Add a sub-category drop-down on items, for example cheeses under dairy and fresh vegetables and fruits. (first raised 2026-11-12, last 2026-11-12, 1 meeting) [src: 2026-11-12-ocean-victory-order-stock-po-test L147-149]
+- R-258 Item categories must be extensible: the basic set plus added categories as RFQs need them. (first raised 2026-11-24, last 2026-11-24, 1 meeting) [src: 2026-11-24-categories-client-invoice-split-cash L80-84]
+- R-262 USC needs current prices in the master catalog to quote, loaded from an Excel supplier price list. (first raised 2026-11-24, last 2026-11-24, 1 meeting) [src: 2026-11-24-categories-client-invoice-split-cash L53]
 
 ## Open
 - Q-003 OPEN How to build assorted items. P-001 OPEN Agility plan due 2026-08-04. See [open.md](../open.md).
@@ -137,8 +143,11 @@
 - P-177 Put the seafood price list together on the live app tomorrow morning. (status in open.md)
 - P-184 Add a sub-category setting beside item categories. (status in open.md)
 - P-186 Fix the shrimp easy-peel name mismatch so its pack options appear. (status in open.md)
+- Q-074 How big is USC's real catalog compared with the 1700 items in the master catalog? Deborah said 'Yeah' but gave no size. (status in open.md)
+- P-211 Gather from each supplier the items USC uses often as an Excel list with package, price before VAT and VAT, for price list upload. Deborah asked, JP answered 'Mhm, mhm. Yeah.' (status in open.md)
 
 ## History
+- 2026-11-24 R-258 raised: Item categories must be extensible: the basic set plus added categories as RFQs need them. R-262 raised: USC needs current prices in the master catalog to quote, loaded from an Excel supplier price list. Q-074 opened: How big is USC's real catalog compared with the 1700 items in the master catalog? Deborah said 'Yeah' but gav...
 - 2026-11-12 R-229 raised: Keep a coriander keyword and a fresh vegetables category on the item so fresh coriander does not match sauerk... R-230 raised: Add a sub-category drop-down on items, for example cheeses under dairy and fresh vegetables and fruits.
 - 2026-11-06 D-097 agreed: A manual option to match items whose names differ will be provided. [src: 2026-11-06-vendor-invoice-auto-matching-review L67] R-214 raised: Staff need a manual way to say that two differently named items are the same item. R-215 raised: The system should learn from manual matches over time.
 - 2026-11-03 D-093 agreed: After Deb explained which specs matter (shrimp count, lobster and clam sizes) and which do not (thickness, general spec... [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L109-112] R-202 raised: Keep every vendor pack option and its cost in the master file. Q-063 opened: Why was an item matched to the wrong catalogue entry, giving a wrong PO pack quantity, even after the check s...

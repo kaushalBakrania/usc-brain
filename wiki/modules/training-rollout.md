@@ -27,6 +27,8 @@
 - D-104 2026-11-12 Go-live follows a successful test with one real quotation. [src: 2026-11-12-ocean-victory-order-stock-po-test L482-483]
 - D-111 2026-11-19 USC will start making its quotes in the system instead of Excel, module by module. [src: 2026-11-19-bug-review-go-live-plan L293-294]
 - Deborah plans to enter everything manually at first to keep control. [src: 2026-11-19-bug-review-go-live-plan L332]
+- Agility found issues in testing the day before and is re-planning, so no new build is out for USC to test. [src: 2026-11-24-categories-client-invoice-split-cash L144]
+- Deborah has nothing to test on client invoices because she has no information to enter. [src: 2026-11-24-categories-client-invoice-split-cash L141]
 
 ## Requirements
 - R-019 Deborah wants a status column on her Google Sheet showing which issues are completed. (first raised 2026-08-20, last 2026-08-20, 1 meeting) [src: 2026-08-20-vendor-bill-units-per-case-review L598]
@@ -71,6 +73,7 @@
 - P-189 Make the changes discussed in the call during the week. Deborah said it and Kaushal agreed. (status in open.md)
 - P-191 Find a real quotation of about 30 to 40 lines for the live test, within the next week or two. (status in open.md)
 - P-192 Send a video she is working on for the team, probably on Saturday or Sunday (2026-11-14 or 2026-11-15). The line is garbled. (status in open.md)
+- P-208 Tell USC in the WhatsApp group when development and testing are done, then hold a meeting to show the changes. (status in open.md)
 
 ## History
 - 2026-11-19 D-111 agreed: USC will start making its quotes in the system instead of Excel, module by module. [src: 2026-11-19-bug-review-go-live-plan L293-294]

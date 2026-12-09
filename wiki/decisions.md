@@ -49,6 +49,7 @@
 - D-106 2026-11-18 When a whole case exceeds the ordered quantity, the extra is not sent to USC stock. The whole case is sent to the client and the invoice quantity is edited up. [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L197]
 - D-107 2026-11-18 The notice about extra quantity is replaced by a suggestion on the line that staff accept or reject, with the description added, as on the PO screen. [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L200-205]
 - D-108 2026-11-18 No automatic pack math for whole-fish cases. Staff enter the weighed quantity and pieces by hand, and Kaushal adds an entry button on the line. [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L299-303]
+- D-113 2026-11-24 For a cash client invoice (captain purchases), after the signed delivery note is uploaded the app asks whether cash was received. Accounts receivable updates only if yes. Deborah agreed. [src: 2026-11-24-categories-client-invoice-split-cash L69-70]
 
 ## units
 - D-004 2026-08-20 Units per case is left empty, not 1, for items counted individually. It is filled only when the pack unit is case. [src: 2026-08-20-vendor-bill-units-per-case-review L21]
