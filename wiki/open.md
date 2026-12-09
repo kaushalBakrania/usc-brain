@@ -52,6 +52,8 @@
 - Q-049 2026-10-16 OPEN Is it feasible to link separate per-category invoices for one vessel delivery? Asked by Preet Dave. [src: 2026-10-16-quote-to-invoice-test-walkthrough L13]
 - Q-050 2026-10-16 OPEN Can the same vendor get separate POs for different categories on one vessel? (transcript says 'vendor peers') Asked by Preet Dave. [src: 2026-10-16-quote-to-invoice-test-walkthrough L19]
 - Q-051 2026-10-20 OPEN How should the system handle items that are out of stock where a different pack size or brand is bought? Deborah wants this looked at after the cost price fix. Asked by deborah. [src: 2026-10-20-client-invoice-cost-and-customs-review L387]
+- Q-052 2026-10-21 OPEN Does the system give a total comparing the confirmed order with what is billed on the client invoice? No answer was captured, the next speaker interrupted. Asked by deb. [src: 2026-10-21-cost-price-order-flow-walkthrough L127-128]
+- Q-053 2026-10-21 OPEN Will the system alert USC when a bigger pack makes the vendor invoice cost much higher than the selling price? deb expects it; Preet only replied 'Exactly. Yup.' Asked by deb. [src: 2026-10-21-cost-price-order-flow-walkthrough L171, L182]
 
 ## Promises: Agility owes USC
 - P-001 2026-08-03 Agility to USC: plan for assorted items, tomorrow (2026-08-04). Kaushal. OPEN [src: 2026-08-03-vendor-invoice-price-list-demo L167-169]
@@ -149,6 +151,9 @@
 - P-133 2026-10-20 Agility to USC: Kaushal Bakrania: Add an option to set the assigned vessel inside the vendor invoice screen as well as outside. OPEN [src: 2026-10-20-client-invoice-cost-and-customs-review L360]
 - P-134 2026-10-20 Agility to USC: Kaushal Bakrania: Fix the invoice cost price and add the changes discussed, then message USC on WhatsApp to schedule a call. OPEN [src: 2026-10-20-client-invoice-cost-and-customs-review L390-392]
 - P-135 2026-10-20 Agility to USC: Kaushal Bakrania: Preet will join the next day's call, since Kaushal is away until next Tuesday. Due 2026-10-21. OPEN [src: 2026-10-20-client-invoice-cost-and-customs-review L416]
+- P-137 2026-10-21 Agility to USC: Preet Dave: Push the cost price fix and the other pending changes on Friday. Due 2026-10-23. OPEN [src: 2026-10-21-cost-price-order-flow-walkthrough L30]
+- P-138 2026-10-21 Agility to USC: Preet Dave: Try to ship the cost price fix to production before Friday and tell USC when it is done. OPEN [src: 2026-10-21-cost-price-order-flow-walkthrough L161]
+- P-139 2026-10-21 Agility to USC: Preet Dave: Build any further USC requests that arrive in time for the Friday meeting. OPEN [src: 2026-10-21-cost-price-order-flow-walkthrough L30]
 
 ## Promises: USC owes Agility
 - P-008 2026-08-03 USC to Agility: Deborah to use the vendor invoice module for two or three days and send any additions. OPEN [src: 2026-08-03-vendor-invoice-price-list-demo L174-175]
@@ -192,3 +197,4 @@
 - P-118 2026-10-13 USC to Agility: Deborah Abraham: Send sample delivery slips and packing lists. DONE 2026-10-16 [src: 2026-10-13-client-invoice-feedback-confirm-test L366; 2026-10-16-quote-to-invoice-test-walkthrough L36-39]
 - P-131 2026-10-19 USC to Agility: Deborah: USC will be available to meet tomorrow for the system tour, although JP and Matthew are busy now. Due 2026-10-20. OPEN [src: 2026-10-19-partial-deliveries-and-demo-scheduling L27]
 - P-136 2026-10-20 USC to Agility: deborah: Test on the USC side with real invoices, working backwards from the invoice to an RFQ, and send feedback. OPEN [src: 2026-10-20-client-invoice-cost-and-customs-review L399-401]
+- P-140 2026-10-21 USC to Agility: Deborah Abraham (label): Test the system today and tomorrow and report on Friday. Due 2026-10-22. OPEN [src: 2026-10-21-cost-price-order-flow-walkthrough L223]

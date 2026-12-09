@@ -96,6 +96,7 @@
 - D-057 2026-10-05 USC and Agility will run two RFQs through the full process live on Friday 2026-10-09. [src: 2026-10-05-live-rfq-ifs-pricing-plan L326-327]
 - D-060 2026-10-05 USC will hold its own RFQ testing until the Friday session while Agility cleans the system; Deborah agreed. [src: 2026-10-05-live-rfq-ifs-pricing-plan L323-324]
 - D-064 2026-10-12 Change requests beyond the list Kaushal noted today go in through the report-a-bug screen. [src: 2026-10-12-test-quote-po-client-invoice-review L589-590]
+- D-082 2026-10-21 USC keeps testing the system before Friday; Agility agreed it helps both sides. [src: 2026-10-21-cost-price-order-flow-walkthrough L135-137]
 
 ## order-workspace
 - D-065 2026-10-13 Build a one-page order view (RFQ email, quotation, confirmed order, POs, vendor invoices, client invoice at high level, detail pages separate). Deborah agreed in reply, though her lines are garbled. [src: 2026-10-13-client-invoice-feedback-confirm-test L81-82, L118-120]
@@ -109,3 +110,7 @@
 ## purchase-orders
 - D-072 2026-10-16 The system learns each vendor's billing unit from uploaded vendor invoices and makes POs in that unit. Lines are not all forced into cases up front. [src: 2026-10-16-quote-to-invoice-test-walkthrough L281]
 - D-073 2026-10-16 Vendor PO gets an optional convert-to-cases action. It uses the vendor invoice unit where known and the master catalogue case conversion otherwise. Users choose per PO, so case-breaking vendors can be left as is. [src: 2026-10-16-quote-to-invoice-test-walkthrough L286-296]
+
+## commercial
+- D-081 2026-10-21 Agility will push the pending changes, including the cost price fix, on Friday 2026-10-23. [src: 2026-10-21-cost-price-order-flow-walkthrough L30]
+- D-083 2026-10-21 USC and Agility will talk again on Friday after testing; Preet agreed. [src: 2026-10-21-cost-price-order-flow-walkthrough L225-226]

@@ -86,6 +86,8 @@
 - Split by vessel on a vendor invoice is for splitting items between two vessels. [src: 2026-10-20-client-invoice-cost-and-customs-review L356]
 - Assigned vessel currently exists in one place only, outside the invoice. [src: 2026-10-20-client-invoice-cost-and-customs-review L362]
 - Assigning a vessel is how the system knows which price belongs to which order, shown with a test vessel MV Atlantic trial. [src: 2026-10-20-client-invoice-cost-and-customs-review L348]
+- In the 2026-10-20 test, the vendor invoice cost price did not change the client invoice price. [src: 2026-10-21-cost-price-order-flow-walkthrough L118]
+- Vendor POs are reconciled against vendor invoices and a mismatch is highlighted. [src: 2026-10-21-cost-price-order-flow-walkthrough L124]
 
 ## Requirements
 - R-003 USC wants vendor invoices linked to client invoice numbers (U0001 and up), shown both ways, so it can see where a purchase went. (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L65-70, L130-134]
@@ -107,6 +109,7 @@
 - R-109 Company purchases that are not for ships or pantry (truck parts, stationery, renovations) must be catered for in the system without going into ship stock. (first raised 2026-10-05, last 2026-10-05, 1 meeting) [src: 2026-10-05-live-rfq-ifs-pricing-plan L30-32]
 - R-117 When staff enter an invoice, the system should flag a price that moved sharply from the catalogue price, because staff do not check prices themselves. (first raised 2026-10-12, last 2026-10-12, 1 meeting) [src: 2026-10-12-test-quote-po-client-invoice-review L121]
 - R-149 Matching a vendor invoice to a vendor PO should use the invoice number, not only the date. (first raised 2026-10-16, last 2026-10-16, 1 meeting) [src: 2026-10-16-quote-to-invoice-test-walkthrough L332]
+- R-169 When an uploaded vendor invoice price is far above the selling price (for example a bigger pack was bought), the system should alert USC. (first raised 2026-10-21, last 2026-10-21, 1 meeting) [src: 2026-10-21-cost-price-order-flow-walkthrough L181]
 
 ## Open
 - Q-001 OPEN Very long receipts. See [open.md](../open.md).
@@ -143,8 +146,10 @@
 - P-126 Add a way to know for sure which vendor invoice matches which vendor PO. (status in open.md)
 - P-127 Let the new UI link a vendor invoice to a quotation by dragging it. (status in open.md)
 - P-133 Add an option to set the assigned vessel inside the vendor invoice screen as well as outside. (status in open.md)
+- Q-053 Will the system alert USC when a bigger pack makes the vendor invoice cost much higher than the selling price? deb expects it; Preet only replied 'Exactly. Yup.' (status in open.md)
 
 ## History
+- 2026-10-21 R-169 raised: When an uploaded vendor invoice price is far above the selling price (for example a bigger pack was bought), ... Q-053 opened: Will the system alert USC when a bigger pack makes the vendor invoice cost much higher than the selling price...
 - 2026-10-16 R-149 raised: Matching a vendor invoice to a vendor PO should use the invoice number, not only the date.
 - 2026-10-12 D-061 agreed: The price-change alert threshold will be 25 percent instead of the current level above 100 percent. Kaushal also floate... [src: 2026-10-12-test-quote-po-client-invoice-review L176-177] D-063 agreed: For now a purchase with no vendor bill is entered by hand as a client invoice line, not as a vendor invoice. Custom or ... [src: 2026-10-12-test-quote-po-client-invoice-review L390-392, L397, L400] R-117 raised: When staff enter an invoice, the system should flag a price that moved sharply from the catalogue price, beca... Q-042 opened: How should purchases from small suppliers that give no bill be recorded? Deborah floated creating bills by ha... Q-043 opened: Should the price-change alert threshold differ by category, since some items such as meat change price often?
 - 2026-10-05 R-109 raised: Company purchases that are not for ships or pantry (truck parts, stationery, renovations) must be catered for... Q-037 opened: How will purchases that are not for the ship (office, vehicles, online grocery) be handled? Deborah did not k...

@@ -19,6 +19,7 @@
 - Vendors that break cases and give exact quantities are AP Scott (heard as EP Scott) and Roshan (heard as Bhushan). Names as heard. [src: 2026-10-16-quote-to-invoice-test-walkthrough L278]
 - The convert-all-to-cases button is not shown on POs that were already sent. [src: 2026-10-20-client-invoice-cost-and-customs-review L51]
 - The PO to cases conversion was asked about and Kaushal said they all work. [src: 2026-10-20-client-invoice-cost-and-customs-review L330-331]
+- A vendor PO has a send button that picks up the vendor email directly. [src: 2026-10-21-cost-price-order-flow-walkthrough L70]
 
 ## Requirements
 - R-026 On a PO, pre-packed goods such as macaroni need the pack size so the vendor sends the right size. (first raised 2026-08-31, last 2026-08-31, 1 meeting) [src: 2026-08-31-vendor-invoice-units-meat-boxes L445]
@@ -29,6 +30,7 @@
 - R-121 The vessel name must be left off the PO for a vendor that is also a ship chandler, so a per vendor choice is needed. (first raised 2026-10-12, last 2026-10-12, 1 meeting) [src: 2026-10-12-test-quote-po-client-invoice-review L440-442]
 - R-122 A general remarks box for the whole PO, near the vessel name, in addition to the per line remarks. (first raised 2026-10-12, last 2026-10-12, 1 meeting) [src: 2026-10-12-test-quote-po-client-invoice-review L444-448]
 - R-148 The PO should read the case packaging in the master file (for example 12 x 500 ml) and order a whole case. (first raised 2026-10-16, last 2026-10-16, 1 meeting) [src: 2026-10-16-quote-to-invoice-test-walkthrough L238-240]
+- R-168 The system should warn USC when a supplier leaves an item off a vendor PO so USC can resource it. (first raised 2026-10-21, last 2026-10-21, 1 meeting) [src: 2026-10-21-cost-price-order-flow-walkthrough L121-123]
 
 ## Open
 - Q-012 How to keep box notes in item text out of later POs while still sending needed pack size: strip text in brackets, or add a packing note column. (status in open.md)
@@ -39,6 +41,7 @@
 - P-125 Add an optional button on the vendor PO to put all lines into cases. (status in open.md)
 
 ## History
+- 2026-10-21 R-168 raised: The system should warn USC when a supplier leaves an item off a vendor PO so USC can resource it.
 - 2026-10-16 D-072 agreed: The system learns each vendor's billing unit from uploaded vendor invoices and makes POs in that unit. Lines are not al... [src: 2026-10-16-quote-to-invoice-test-walkthrough L281] D-073 agreed: Vendor PO gets an optional convert-to-cases action. It uses the vendor invoice unit where known and the master catalogu... [src: 2026-10-16-quote-to-invoice-test-walkthrough L286-296] R-148 raised: The PO should read the case packaging in the master file (for example 12 x 500 ml) and order a whole case. Q-050 opened: Can the same vendor get separate POs for different categories on one vessel? (transcript says 'vendor peers')
 - 2026-10-12 R-120 raised: The vessel name, or stock if the goods are for stock, must show on the PO that goes to the vendor. R-121 raised: The vessel name must be left off the PO for a vendor that is also a ship chandler, so a per vendor choice is ... R-122 raised: A general remarks box for the whole PO, near the vessel name, in addition to the per line remarks.
 - 2026-09-24 R-088 raised: The supplier and packaging data from the quote is what purchase orders are built from.

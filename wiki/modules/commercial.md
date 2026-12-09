@@ -13,6 +13,8 @@
 - USC's markup is normally 30 percent and ranges from 25 to 35 percent. [src: 2026-10-12-test-quote-po-client-invoice-review L139]
 - Deborah supplies a loss-making item only if the overall markup on the order stays good; otherwise she tells staff not to supply it. [src: 2026-10-12-test-quote-po-client-invoice-review L550]
 - Agility told Matthew go-live is possible within two weeks. [src: 2026-10-12-test-quote-po-client-invoice-review L463]
+- D-081 2026-10-21 Agility will push the pending changes, including the cost price fix, on Friday 2026-10-23. [src: 2026-10-21-cost-price-order-flow-walkthrough L30]
+- D-083 2026-10-21 USC and Agility will talk again on Friday after testing; Preet agreed. [src: 2026-10-21-cost-price-order-flow-walkthrough L225-226]
 
 ## Requirements
 - R-010 VAT must remain possible for local Trinidad-registered vessels, though it is never shown to international clients. (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L223-229]
@@ -24,8 +26,10 @@
 - None recorded yet.
 - P-098 Add automatic loading of IFS fixed prices into the competitor price field, after the 12-module test. (status in open.md)
 - P-110 Make the requested changes by Friday once USC sends the list; date is the Friday after this Monday meeting. (status in open.md)
+- P-139 Build any further USC requests that arrive in time for the Friday meeting. (status in open.md)
 
 ## History
+- 2026-10-21 D-081 agreed: Agility will push the pending changes, including the cost price fix, on Friday 2026-10-23. [src: 2026-10-21-cost-price-order-flow-walkthrough L30] D-083 agreed: USC and Agility will talk again on Friday after testing; Preet agreed. [src: 2026-10-21-cost-price-order-flow-walkthrough L225-226]
 - 2026-10-05 R-110 raised: USC wants the system to produce a price list for IFS that is updated every quarter. R-113 raised: Load IFS fixed prices into the competitor price field automatically instead of typing them in.
 - 2026-08-03 First meeting: VAT rules and quotation validity stated. [src: 2026-08-03-vendor-invoice-price-list-demo L213-231, L340-344]
 

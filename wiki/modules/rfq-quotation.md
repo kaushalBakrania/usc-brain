@@ -78,6 +78,8 @@
 - A quotation with an unresolved line cannot be confirmed. JP saw this for the BBQ sauce line. [src: 2026-10-16-quote-to-invoice-test-walkthrough L76]
 - After replacing the line, the screen still said one of 18 lines needs confirmation. [src: 2026-10-16-quote-to-invoice-test-walkthrough L217]
 - Preet says the check shown when changing a match is there to stop replacements USC does not want. [src: 2026-10-16-quote-to-invoice-test-walkthrough L207]
+- Setting a quotation to finalized or sent makes the confirm order button appear. [src: 2026-10-21-cost-price-order-flow-walkthrough L66]
+- Unit conversion is available throughout the quotation and is easy to change. [src: 2026-10-21-cost-price-order-flow-walkthrough L176]
 
 ## Requirements
 - R-008 The client sees description, unit of measure, quantity, unit price, extension and remarks. Staff also see source (which supplier's price) and last updated. (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L281-295]

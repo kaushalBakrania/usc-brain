@@ -60,6 +60,9 @@
 - A case conversion in the master catalog is applied automatically when converting. [src: 2026-10-20-client-invoice-cost-and-customs-review L406]
 - Older orders are not converted to cases; new ones are. [src: 2026-10-20-client-invoice-cost-and-customs-review L88]
 - A tin, can or jar is counted as one piece. [src: 2026-10-20-client-invoice-cost-and-customs-review L33]
+- Unit conversion is taken from the system, so USC enters nothing unless a prompt appears or a vendor changed a price. [src: 2026-10-21-cost-price-order-flow-walkthrough L94-96]
+- When a supplier substitutes a different pack size, USC changes units and quantity by hand today. [src: 2026-10-21-cost-price-order-flow-walkthrough L164]
+- USC example: priced at 2 US dollars per pound and a tin of 6 pounds, so the tin price is six times the pound price. [src: 2026-10-21-cost-price-order-flow-walkthrough L183]
 
 ## Requirements
 - R-014 The system should calculate the per kg price itself when the line is entered in kg, instead of staff dividing by hand. (first raised 2026-08-20, last 2026-08-20, 1 meeting) [src: 2026-08-20-vendor-bill-units-per-case-review L183]

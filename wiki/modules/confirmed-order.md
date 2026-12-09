@@ -15,6 +15,8 @@
 - Kaushal says automatic confirmation from email is already in place and worked in internal tests. [src: 2026-10-13-client-invoice-feedback-confirm-test L201]
 - The confirmed order view shows how many vendor POs were issued and that no invoices have come in yet. [src: 2026-10-16-quote-to-invoice-test-walkthrough L21]
 - The confirm order screen lists the attached vendor POs on the left, one by one; the example order has six. [src: 2026-10-20-client-invoice-cost-and-customs-review L45]
+- The confirmed order page has a Generate Vendor POs button that creates the vendor POs for the items required. [src: 2026-10-21-cost-price-order-flow-walkthrough L68]
+- If the inbox does not pick up the client confirmation, staff can change the quotation status and click confirm order by hand. [src: 2026-10-21-cost-price-order-flow-walkthrough L112]
 
 ## Requirements
 - None recorded yet.

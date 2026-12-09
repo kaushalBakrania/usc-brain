@@ -14,6 +14,8 @@
 - D-064 2026-10-12 Change requests beyond the list Kaushal noted today go in through the report-a-bug screen. [src: 2026-10-12-test-quote-po-client-invoice-review L589-590]
 - Vendor invoices must be uploaded first so the system learns each vendor's unit before POs come out in cases. [src: 2026-10-16-quote-to-invoice-test-walkthrough L267]
 - Tidal is not yet ready to show as of this call; Agility says it should be ready the next day. [src: 2026-10-19-partial-deliveries-and-demo-scheduling L10, L16]
+- D-082 2026-10-21 USC keeps testing the system before Friday; Agility agreed it helps both sides. [src: 2026-10-21-cost-price-order-flow-walkthrough L135-137]
+- An in-app copilot help bot at the bottom left answers common how-to questions. [src: 2026-10-21-cost-price-order-flow-walkthrough L42-46]
 
 ## Requirements
 - R-019 Deborah wants a status column on her Google Sheet showing which issues are completed. (first raised 2026-08-20, last 2026-08-20, 1 meeting) [src: 2026-08-20-vendor-bill-units-per-case-review L598]
@@ -41,8 +43,10 @@
 - P-131 USC will be available to meet tomorrow for the system tour, although JP and Matthew are busy now. (status in open.md)
 - P-135 Preet will join the next day's call, since Kaushal is away until next Tuesday. (status in open.md)
 - P-136 Test on the USC side with real invoices, working backwards from the invoice to an RFQ, and send feedback. (status in open.md)
+- P-140 Test the system today and tomorrow and report on Friday. (status in open.md)
 
 ## History
+- 2026-10-21 D-082 agreed: USC keeps testing the system before Friday; Agility agreed it helps both sides. [src: 2026-10-21-cost-price-order-flow-walkthrough L135-137]
 - 2026-10-12 D-064 agreed: Change requests beyond the list Kaushal noted today go in through the report-a-bug screen. [src: 2026-10-12-test-quote-po-client-invoice-review L589-590]
 - 2026-10-05 D-057 agreed: USC and Agility will run two RFQs through the full process live on Friday 2026-10-09. [src: 2026-10-05-live-rfq-ifs-pricing-plan L326-327] D-060 agreed: USC will hold its own RFQ testing until the Friday session while Agility cleans the system; Deborah agreed. [src: 2026-10-05-live-rfq-ifs-pricing-plan L323-324] R-115 raised: Deborah wants the system live as soon as possible so USC depends less on individual staff.
 - 2026-08-20 R-019 raised: Deborah wants a status column on her Google Sheet showing which issues are completed.

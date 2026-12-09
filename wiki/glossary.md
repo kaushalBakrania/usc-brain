@@ -68,6 +68,9 @@
 - Assigned vessel: field on a vendor invoice that ties it to a vessel; currently set outside the invoice [src: 2026-10-20-client-invoice-cost-and-customs-review L358-366]
 - Split by vessel: vendor invoice action for splitting items between two vessels [src: 2026-10-20-client-invoice-cost-and-customs-review L356]
 - Cost from PO: label on the client invoice showing cost comes from the purchase order, not the vendor invoice [src: 2026-10-20-client-invoice-cost-and-customs-review L154-158]
+- Invoice flow: button on the confirmed order page that generates the client invoice. [src: 2026-10-21-cost-price-order-flow-walkthrough L72]
+- Copilot: in-app help bot at the bottom left that answers how-to questions. [src: 2026-10-21-cost-price-order-flow-walkthrough L42-46]
+- Generate Vendor POs: button on the confirmed order page that creates the vendor purchase orders. [src: 2026-10-21-cost-price-order-flow-walkthrough L68]
 
 ## USC terms
 - Assorted yoghurt, assorted cookies: items ordered without flavour; the supplier mixes flavours. [src: 2026-08-03-vendor-invoice-price-list-demo L151-153, L158, L164]
@@ -158,3 +161,4 @@
 - Professor X: name used for the test vessel in the demo, inferred from the way it is used [src: 2026-10-16-quote-to-invoice-test-walkthrough L300, L535]
 - MV Caribbean: vessel on the current client invoice (transcript: 'M.B. Caribbean') [src: 2026-10-20-client-invoice-cost-and-customs-review L94]
 - MV Atlantic trial: test vessel added for the demo [src: 2026-10-20-client-invoice-cost-and-customs-review L348]
+- Navi Moon (as transcribed, possibly garbled): the ship name shown in the demo. [src: 2026-10-21-cost-price-order-flow-walkthrough L124]
