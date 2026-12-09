@@ -47,6 +47,7 @@
 - From the PO screen the user can export or mail it directly. [src: 2026-11-12-ocean-victory-order-stock-po-test L456-458]
 - There is no PO preview. The PO must be downloaded to be seen, and it matches the screen including vessel name and PO number. [src: 2026-11-12-ocean-victory-order-stock-po-test L460-466]
 - The PO screen offers suggestions such as buying one case or two cases to cover extra quantity. [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L202]
+- Changing the supplier on a PO line does not bring the new supplier's pack. The user types it. [src: 2026-12-01-real-bill-test-pack-ocado-pricesmart L34]
 
 ## Requirements
 - R-026 On a PO, pre-packed goods such as macaroni need the pack size so the vendor sends the right size. (first raised 2026-08-31, last 2026-08-31, 1 meeting) [src: 2026-08-31-vendor-invoice-units-meat-boxes L445]

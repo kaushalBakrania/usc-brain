@@ -33,3 +33,4 @@
 2026-12-09 ingest | 2026-11-19-bug-review-go-live-plan
 2026-12-09 ingest | 2026-11-24-categories-client-invoice-split-cash
 2026-12-09 ingest | 2026-11-27-inbox-invoice-packs-ifs-pricing
+2026-12-09 ingest | 2026-12-01-real-bill-test-pack-ocado-pricesmart

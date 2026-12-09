@@ -98,6 +98,8 @@
 - Item categories: Settings list that drives categories in the master catalog, e.g. provisions, bonded, cabin, dock, deck, engine, safety [src: 2026-11-24-categories-client-invoice-split-cash L85, L87]
 - Others: inbox section for non-business mail, removed from Tidal after seven days [src: 2026-11-27-inbox-invoice-packs-ifs-pricing L29]
 - Split by category: client invoice option that splits one RFQ into invoices per category [src: 2026-11-27-inbox-invoice-packs-ifs-pricing L64]
+- Change vendor: action on a vendor bill. It works only before the bill is in inventory. [src: 2026-12-01-real-bill-test-pack-ocado-pricesmart L184, L208]
+- Pack reading function: Agility's planned single function for reading pack sizes across all pages. [src: 2026-12-01-real-bill-test-pack-ocado-pricesmart L37]
 
 ## USC terms
 - Assorted yoghurt, assorted cookies: items ordered without flavour; the supplier mixes flavours. [src: 2026-08-03-vendor-invoice-price-list-demo L151-153, L158, L164]
@@ -173,6 +175,8 @@
 - Bonded store: lines a client wants moved out and billed on a separate invoice [src: 2026-11-27-inbox-invoice-packs-ifs-pricing L215-217]
 - Rump: beef cut priced by origin (New Zealand, Uruguay, USA) [src: 2026-11-27-inbox-invoice-packs-ifs-pricing L453]
 - CProc and ShipServ: procurement portals; the transcript spells them 'C proc', 'ship show' and 'ship serve' [src: 2026-11-27-inbox-invoice-packs-ifs-pricing L678]
+- Case notation such as 6 by 5 pounds: 6 packs in a case, 5 pounds in each pack. [src: 2026-12-01-real-bill-test-pack-ocado-pricesmart L127]
+- Packing list, invoice and delivery slip: packing list is for the stock man, invoice is the bill, delivery slip is for the vessel cook to confirm receipt. The transcript says 'delivery step'. [src: 2026-12-01-real-bill-test-pack-ocado-pricesmart L151]
 
 ## Suppliers
 - LJ Williams: supplies yoghurt (transcript also reads "LG" at L164). [src: 2026-08-03-vendor-invoice-price-list-demo L147, L153, L164]
@@ -215,6 +219,8 @@
 - ShipServ (heard as 'ship show' and 'ships serve'): portal USC uses; it also sent bills involving RGO [src: 2026-11-19-bug-review-go-live-plan L296, L312, L315]
 - C-Proc, ProcureShip and Oceanic (as heard): other portals Kaushal named [src: 2026-11-19-bug-review-go-live-plan L65, L326]
 - Massey (heard as 'massive distribution' at L157): supplier whose bills list one item by box (inferred) [src: 2026-11-19-bug-review-go-live-plan L157, L161]
+- Ocado Foods and Ocado Distribution: two subsidiaries USC pays separately. Kaushal's names for the second are garbled ('Ocado Trinidad Limited', L158). [src: 2026-12-01-real-bill-test-pack-ocado-pricesmart L158, L171]
+- Lentil supplier spelled Brighton, Bridon and Brydon in the transcript. [src: 2026-12-01-real-bill-test-pack-ocado-pricesmart L30, L34]
 
 ## Vessels and ports
 - Corn ship: vessel name read as a bill line, spelled 'count ship', 'can't ship' and 'conship' elsewhere in the transcript [src: 2026-09-14-bug-review-bills-returns-pricing L127, L131, L188, L192]

@@ -79,6 +79,8 @@
 - Q-076 2026-11-27 OPEN If a quotation is already done and someone re-tags the email as RFQ, how is it avoided that the quotation is replaced, and will the next user see it was done already? Preet said a duplicate would replace it. Asked by Deborah. [src: 2026-11-27-inbox-invoice-packs-ifs-pricing L45-48]
 - Q-077 2026-11-27 OPEN Should each IFS item be linked to one vendor? Deborah leans to keeping it by vendor with JP choosing; Preet suggested picking the cheapest or the average automatically. Asked by Preet Dave. [src: 2026-11-27-inbox-invoice-packs-ifs-pricing L514]
 - Q-078 2026-11-27 OPEN How should the system tell that a branded item (for example Hans tomato sauce) and a generic tomato sauce line in the IFS list are the same product? Asked by Kaushal Bakrania. [src: 2026-11-27-inbox-invoice-packs-ifs-pricing L549]
+- Q-079 2026-12-01 OPEN Which kinds of packs may be broken and which may not? The system has to be taught this. Asked by Kaushal. [src: 2026-12-01-real-bill-test-pack-ocado-pricesmart L75]
+- Q-080 2026-12-01 OPEN Will Tidal alert on the invoice side when what the stock man packed differs from what was billed? Deborah does not know if it will. Asked by deborah. [src: 2026-12-01-real-bill-test-pack-ocado-pricesmart L147]
 
 ## Promises: Agility owes USC
 - P-001 2026-08-03 Agility to USC: plan for assorted items, tomorrow (2026-08-04). Kaushal. OPEN [src: 2026-08-03-vendor-invoice-price-list-demo L167-169]
@@ -236,6 +238,11 @@
 - P-213 2026-11-27 Agility to USC: Kaushal Bakrania: Check that the loaded vendor bills go properly into every section of the master file. OPEN [src: 2026-11-27-inbox-invoice-packs-ifs-pricing L110-111]
 - P-214 2026-11-27 Agility to USC: Kaushal Bakrania: Rework pack size handling so a changed pack size is detected and carried to the client invoice. First said over the weekend with a demo Monday, later said that is too much for the weekend and asked for a few days. OPEN [src: 2026-11-27-inbox-invoice-packs-ifs-pricing L427-429, L695]
 - P-215 2026-11-27 Agility to USC: Preet Dave: No meeting on Monday 2026-11-30 while the team works on the system; Preet will let USC know on Tuesday (about what is not stated). Due 2026-12-01. OPEN [src: 2026-11-27-inbox-invoice-packs-ifs-pricing L714-715]
+- P-223 2026-12-01 Agility to USC: Kaushal: Find the root cause of the unit changes between RFQ, PO and invoice, and fix it. OPEN [src: 2026-12-01-real-bill-test-pack-ocado-pricesmart L238]
+- P-224 2026-12-01 Agility to USC: Kaushal: Push an update with unified pack reading so pack data carries between modules and 2 x 15 oz equals 1 x 30 oz. He hedges with 'I guess'. OPEN [src: 2026-12-01-real-bill-test-pack-ocado-pricesmart L39]
+- P-225 2026-12-01 Agility to USC: Kaushal: Use the scanned vendor invoices to train the system to tell Ocado Foods from the other Ocado vendor. OPEN [src: 2026-12-01-real-bill-test-pack-ocado-pricesmart L174]
+- P-226 2026-12-01 Agility to USC: Kaushal: Write and run a script that looks up each PriceSmart item number on the website and saves the results. He says 'I can', so the commitment is soft. OPEN [src: 2026-12-01-real-bill-test-pack-ocado-pricesmart L325]
+- P-227 2026-12-01 Agility to USC: Kaushal: Message JP at 6:30 on 2026-12-02 to say whether the work is done, otherwise text that they can meet another day. Time zone not stated. Due 2026-12-02. OPEN [src: 2026-12-01-real-bill-test-pack-ocado-pricesmart L493]
 
 ## Promises: USC owes Agility
 - P-008 2026-08-03 USC to Agility: Deborah to use the vendor invoice module for two or three days and send any additions. OPEN [src: 2026-08-03-vendor-invoice-price-list-demo L174-175]
@@ -301,3 +308,7 @@
 - P-216 2026-11-27 USC to Agility: Deborah: Have staff photograph the November (and October) vendor bills next week and send them as a zip. OPEN [src: 2026-11-27-inbox-invoice-packs-ifs-pricing L436, L439]
 - P-217 2026-11-27 USC to Agility: Jean-Paul Abraham: Send Agility the IFS files, including the file that compares last year prices with new prices. OPEN [src: 2026-11-27-inbox-invoice-packs-ifs-pricing L484, L701-702]
 - P-218 2026-11-27 USC to Agility: Jean-Paul Abraham: Create the missing drop-down options for a sub sub category in settings. OPEN [src: 2026-11-27-inbox-invoice-packs-ifs-pricing L364-366]
+- P-219 2026-12-01 USC to Agility: JP: Send Agility the zip of scanned vendor invoices once USC finishes scanning. He hopes that is the same day (2026-12-01). OPEN [src: 2026-12-01-real-bill-test-pack-ocado-pricesmart L21]
+- P-220 2026-12-01 USC to Agility: JP: Send the IFS file to Agility today. Deborah reminded him later (L412). Due 2026-12-01. OPEN [src: 2026-12-01-real-bill-test-pack-ocado-pricesmart L387]
+- P-221 2026-12-01 USC to Agility: JP: Send the two things Kaushal asked for (inferred: the IFS file and the 1500-item PriceSmart list; the second is not named). OPEN [src: 2026-12-01-real-bill-test-pack-ocado-pricesmart L411]
+- P-222 2026-12-01 USC to Agility: JP: Use Tidal for the first quotation he is doing today. Due 2026-12-01. OPEN [src: 2026-12-01-real-bill-test-pack-ocado-pricesmart L376]

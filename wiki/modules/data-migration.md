@@ -11,6 +11,7 @@
 - At go-live the first step is to make quotations, then upload invoices; only master catalogue data with correct price and supplier is needed. [src: 2026-11-09-supplier-bill-matching-test-plan L205-207]
 - Kaushal's plan: review current prices and keep the current data only if they are the latest. [src: 2026-11-09-supplier-bill-matching-test-plan L201]
 - D-114 2026-11-27 Vendor invoices go to Agility as one photo per invoice in a zip folder by email; no PDF is needed. [src: 2026-11-27-inbox-invoice-packs-ifs-pricing L98, L106-107]
+- USC is scanning all vendor invoices into a zip file for upload to Tidal. [src: 2026-12-01-real-bill-test-pack-ocado-pricesmart L21]
 
 ## Requirements
 - R-277 USC wants October and November vendor bills loaded into the master file before it starts doing RFQs in Tidal. (first raised 2026-11-27, last 2026-11-27, 1 meeting) [src: 2026-11-27-inbox-invoice-packs-ifs-pricing L93]

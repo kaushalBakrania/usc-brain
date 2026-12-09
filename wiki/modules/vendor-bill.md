@@ -121,6 +121,11 @@
 - A vendor invoice is first matched to a PO by number, then by lines, and reconciled against the invoice and the PO. [src: 2026-11-27-inbox-invoice-packs-ifs-pricing L123]
 - Vendor bill matching compares case to case and does not yet compare pack sizes. [src: 2026-11-27-inbox-invoice-packs-ifs-pricing L385]
 - More than one vendor invoice can be attached to one PO. [src: 2026-11-27-inbox-invoice-packs-ifs-pricing L189]
+- D-120 2026-12-01 Ocado Foods and Ocado Distribution stay separate vendors, and scanned vendor invoices will be used to teach the system which is which. [src: 2026-12-01-real-bill-test-pack-ocado-pricesmart L171, L174]
+- A bill whose vendor differs from the PO vendor cannot be used for that vessel. [src: 2026-12-01-real-bill-test-pack-ocado-pricesmart L205-208]
+- A bill already in inventory cannot have its vendor changed. A bill not yet in inventory can be changed with Change vendor. [src: 2026-12-01-real-bill-test-pack-ocado-pricesmart L184]
+- The PriceSmart bill has no item size. Deborah expected the item code to link to the size, and JP says it is not connected. [src: 2026-12-01-real-bill-test-pack-ocado-pricesmart L293]
+- A new PriceSmart item must be filled in by hand the first time. [src: 2026-12-01-real-bill-test-pack-ocado-pricesmart L278]
 
 ## Requirements
 - R-003 USC wants vendor invoices linked to client invoice numbers (U0001 and up), shown both ways, so it can see where a purchase went. (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L65-70, L130-134]
@@ -149,6 +154,7 @@
 - R-246 USC must be able to continue past a bill whose total does not match when the supplier made an error, with a note that the invoice is under query. (first raised 2026-11-19, last 2026-11-19, 1 meeting) [src: 2026-11-19-bug-review-go-live-plan L140]
 - R-247 The system must keep the reason and the error for each override. (first raised 2026-11-19, last 2026-11-19, 1 meeting) [src: 2026-11-19-bug-review-go-live-plan L151]
 - R-248 USC needs to see the invoices it did not finalize so it can follow up with the supplier (for example a credit note). (first raised 2026-11-19, last 2026-11-19, 1 meeting) [src: 2026-11-19-bug-review-go-live-plan L151]
+- R-285 JP wants to force a match between two items himself, even when the bill supplier differs from the PO supplier. (first raised 2026-12-01, last 2026-12-01, 1 meeting) [src: 2026-12-01-real-bill-test-pack-ocado-pricesmart L262]
 
 ## Open
 - Q-001 OPEN Very long receipts. See [open.md](../open.md).
@@ -198,8 +204,11 @@
 - P-203 Try to bring the catalog link to the vendor bill so users can fix a wrong match themselves. (status in open.md)
 - P-204 Apply case conversion when matching the vendor bill to the PO in reconciliation. (status in open.md)
 - P-205 Try to fix each problem raised in this call. (status in open.md)
+- P-219 Send Agility the zip of scanned vendor invoices once USC finishes scanning. He hopes that is the same day (2026-12-01). (status in open.md)
+- P-225 Use the scanned vendor invoices to train the system to tell Ocado Foods from the other Ocado vendor. (status in open.md)
 
 ## History
+- 2026-12-01 D-120 agreed: Ocado Foods and Ocado Distribution stay separate vendors, and scanned vendor invoices will be used to teach the system ... [src: 2026-12-01-real-bill-test-pack-ocado-pricesmart L171, L174] R-285 raised: JP wants to force a match between two items himself, even when the bill supplier differs from the PO supplier.
 - 2026-11-19 D-109 agreed: Admins get an override to continue when a vendor bill total does not match; the system asks for a reason and USC keeps ... [src: 2026-11-19-bug-review-go-live-plan L148-152] R-246 raised: USC must be able to continue past a bill whose total does not match when the supplier made an error, with a n... R-247 raised: The system must keep the reason and the error for each override. R-248 raised: USC needs to see the invoices it did not finalize so it can follow up with the supplier (for example a credit...
 - 2026-11-12 Q-069 opened: Why did every test vendor bill upload fail? Kaushal ruled out a duplicate of an existing bill and suspects th...
 - 2026-11-06 D-098 agreed: Automation first: Agility automates what it can and a human intervenes only when the match fails; Deborah agrees. [src: 2026-11-06-vendor-invoice-auto-matching-review L105-108] R-216 raised: Several vendor invoices for one PO should be matched automatically.

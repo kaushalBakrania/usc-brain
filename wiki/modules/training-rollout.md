@@ -29,6 +29,7 @@
 - Deborah plans to enter everything manually at first to keep control. [src: 2026-11-19-bug-review-go-live-plan L332]
 - Agility found issues in testing the day before and is re-planning, so no new build is out for USC to test. [src: 2026-11-24-categories-client-invoice-split-cash L144]
 - Deborah has nothing to test on client invoices because she has no information to enter. [src: 2026-11-24-categories-client-invoice-split-cash L141]
+- JP says USC staff have to use the system for it to improve. [src: 2026-12-01-real-bill-test-pack-ocado-pricesmart L376]
 
 ## Requirements
 - R-019 Deborah wants a status column on her Google Sheet showing which issues are completed. (first raised 2026-08-20, last 2026-08-20, 1 meeting) [src: 2026-08-20-vendor-bill-units-per-case-review L598]
@@ -75,6 +76,7 @@
 - P-192 Send a video she is working on for the team, probably on Saturday or Sunday (2026-11-14 or 2026-11-15). The line is garbled. (status in open.md)
 - P-208 Tell USC in the WhatsApp group when development and testing are done, then hold a meeting to show the changes. (status in open.md)
 - P-215 No meeting on Monday 2026-11-30 while the team works on the system; Preet will let USC know on Tuesday (about what is not stated). (status in open.md)
+- P-227 Message JP at 6:30 on 2026-12-02 to say whether the work is done, otherwise text that they can meet another day. Time zone not stated. (status in open.md)
 
 ## History
 - 2026-11-19 D-111 agreed: USC will start making its quotes in the system instead of Excel, module by module. [src: 2026-11-19-bug-review-go-live-plan L293-294]

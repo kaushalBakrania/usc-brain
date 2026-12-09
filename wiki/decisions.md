@@ -32,6 +32,7 @@
 - D-063 2026-10-12 For now a purchase with no vendor bill is entered by hand as a client invoice line, not as a vendor invoice. Custom or manual vendor bills wait until the core flow works. [src: 2026-10-12-test-quote-po-client-invoice-review L390-392, L397, L400]
 - D-098 2026-11-06 Automation first: Agility automates what it can and a human intervenes only when the match fails; Deborah agrees. [src: 2026-11-06-vendor-invoice-auto-matching-review L105-108]
 - D-109 2026-11-19 Admins get an override to continue when a vendor bill total does not match; the system asks for a reason and USC keeps a note. [src: 2026-11-19-bug-review-go-live-plan L148-152]
+- D-120 2026-12-01 Ocado Foods and Ocado Distribution stay separate vendors, and scanned vendor invoices will be used to teach the system which is which. [src: 2026-12-01-real-bill-test-pack-ocado-pricesmart L171, L174]
 
 ## client-invoice
 - D-003 2026-08-03 A client invoice asks, per line, whether the item comes from stock or from a purchase. [src: 2026-08-03-vendor-invoice-price-list-demo L115-118]
@@ -53,6 +54,7 @@
 - D-115 2026-11-27 The custom TT rate is used only when the TT invoice is produced; the rest of Tidal stays at the normal rate. [src: 2026-11-27-inbox-invoice-packs-ifs-pricing L73-74]
 - D-116 2026-11-27 On a short supply USC bills what was received, and a later vendor invoice attached to the same PO adds the balance. [src: 2026-11-27-inbox-invoice-packs-ifs-pricing L183-185, L189]
 - D-118 2026-11-27 Alternative pack options with margins are wanted only when the supplier cannot give the quoted size, not as a standing suggestion. [src: 2026-11-27-inbox-invoice-packs-ifs-pricing L266-269]
+- D-119 2026-12-01 When delivered quantity exceeds what the vessel asked for, the client invoice will offer suggestions based on pack sizes, not a free third option. Deborah accepted. [src: 2026-12-01-real-bill-test-pack-ocado-pricesmart L122-123]
 
 ## units
 - D-004 2026-08-20 Units per case is left empty, not 1, for items counted individually. It is filled only when the pack unit is case. [src: 2026-08-20-vendor-bill-units-per-case-review L21]
@@ -95,6 +97,8 @@
 - D-088 2026-10-29 Agility will drop the exact word-for-word item name match as the way vendor invoice cost reaches the client invoice, shipping Friday 2026-10-30. The replacement matching rule was not stated. [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L44, L46]
 - D-093 2026-11-03 After Deb explained which specs matter (shrimp count, lobster and clam sizes) and which do not (thickness, general spec column), Kaushal said Agility will implement it that way. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L109-112]
 - D-097 2026-11-06 A manual option to match items whose names differ will be provided. [src: 2026-11-06-vendor-invoice-auto-matching-review L67]
+- D-121 2026-12-01 For PriceSmart items, the item code comes from JP's Excel list and everything else comes from the PriceSmart website. Deborah and JP agreed. [src: 2026-12-01-real-bill-test-pack-ocado-pricesmart L392-396]
+- D-122 2026-12-01 A PriceSmart item number found on the website is stored in the master catalogue so it is not fetched again. JP agreed. [src: 2026-12-01-real-bill-test-pack-ocado-pricesmart L332, L339]
 
 ## confirmed-order
 - D-014 2026-09-04 Quote, confirmed order and vendor PO lists drop the email column and show client, vessel, category and the confirm order number instead of the quotation number. [src: 2026-09-04-case-counts-po-linking-shipserv L255, L259]

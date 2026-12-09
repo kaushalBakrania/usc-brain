@@ -1,5 +1,8 @@
 # Calendar
 
+## 2026-12
+- 2026-12-01 | JP real-bill test: packs, Ocado, PriceSmart | test feedback | JP ran a full test with real vendor bills from past orders. The quotation and PO worked, and he plans to use Tidal for his first real quotation the s... | [summary](meetings/2026-12-01-real-bill-test-pack-ocado-pricesmart.md)
+
 ## 2026-11
 - 2026-11-27 | Tidal demo: inbox, invoices, pack changes, IFS prices | demo and requirements | Preet showed the improved inbox (automatic classification, an Others section) and Kaushal demoed client invoice updates: split by category, cash paym... | [summary](meetings/2026-11-27-inbox-invoice-packs-ifs-pricing.md)
 - 2026-11-24 | USC X Tidal: categories, invoice split, captain cash | check-in | Agility is still fixing issues found in testing yesterday, so nothing new was pushed. Kaushal wants to take quotations live first and estimated the I... | [summary](meetings/2026-11-24-categories-client-invoice-split-cash.md)

@@ -80,6 +80,9 @@
 - A 25 count tea box has no unit size, so one piece is the unit size and one pack is 25 pieces. [src: 2026-11-27-inbox-invoice-packs-ifs-pricing L133, L147]
 - Blue Waters normally comes as 12 bottles of 1.5 per case, and Deborah expects that pack to show. [src: 2026-11-27-inbox-invoice-packs-ifs-pricing L152]
 - Case conversion used to cause many issues and now works, so Kaushal wants the same approach for pack size. [src: 2026-11-27-inbox-invoice-packs-ifs-pricing L427]
+- Pages read packs in two to three different ways today, so case conversion can show differently on different screens. [src: 2026-12-01-real-bill-test-pack-ocado-pricesmart L35]
+- Equal total sizes from different packs (2 bottles of 15 oz or 1 of 30 oz) are not yet treated as the same quantity. [src: 2026-12-01-real-bill-test-pack-ocado-pricesmart L39]
+- The system does not yet know a pack cannot be broken. It works from total weight. [src: 2026-12-01-real-bill-test-pack-ocado-pricesmart L71]
 
 ## Requirements
 - R-014 The system should calculate the per kg price itself when the line is entered in kg, instead of staff dividing by hand. (first raised 2026-08-20, last 2026-08-20, 1 meeting) [src: 2026-08-20-vendor-bill-units-per-case-review L183]
@@ -106,6 +109,7 @@
 - R-235 A pre-packed pack is never broken. The client gets at least one whole pack and quantities are whole packs. (first raised 2026-11-18, last 2026-11-18, 1 meeting) [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L270]
 - R-236 The system should suggest whole packs for pre-packed goods and not tell staff to break a pack. (first raised 2026-11-18, last 2026-11-18, 1 meeting) [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L234]
 - R-251 When a line is exactly one whole case (for example 12 packs in a case), packing details should fill in 1 case automatically; staff enter packing manually only for a broken case. (first raised 2026-11-19, last 2026-11-19, 1 meeting) [src: 2026-11-19-bug-review-go-live-plan L256-261]
+- R-278 Billed quantities must be whole packs. JP says 12 kg cannot be billed if it would mean breaking an individual pack (transcript says 'path'). (first raised 2026-12-01, last 2026-12-01, 1 meeting) [src: 2026-12-01-real-bill-test-pack-ocado-pricesmart L103]
 
 ## Open
 - P-010 Look into converting the per case price to a per kg price automatically. (status in open.md)
@@ -130,8 +134,12 @@
 - P-201 Look at why the cake mix case packaging was not converted. (status in open.md)
 - P-202 Look at auto-filling 1 case in packing details when a line is a whole case. (status in open.md)
 - P-214 Rework pack size handling so a changed pack size is detected and carried to the client invoice. First said over the weekend with a demo Monday, later said that is too much for the weekend and asked for a few days. (status in open.md)
+- Q-079 Which kinds of packs may be broken and which may not? The system has to be taught this. (status in open.md)
+- P-223 Find the root cause of the unit changes between RFQ, PO and invoice, and fix it. (status in open.md)
+- P-224 Push an update with unified pack reading so pack data carries between modules and 2 x 15 oz equals 1 x 30 oz. He hedges with 'I guess'. (status in open.md)
 
 ## History
+- 2026-12-01 R-278 raised: Billed quantities must be whole packs. JP says 12 kg cannot be billed if it would mean breaking an individual... Q-079 opened: Which kinds of packs may be broken and which may not? The system has to be taught this.
 - 2026-11-27 D-117 agreed: For a 25 count tea box the unit size is one piece and one pack holds 25 pieces; Deborah and JP agreed. [src: 2026-11-27-inbox-invoice-packs-ifs-pricing L144-148]
 - 2026-11-19 R-251 raised: When a line is exactly one whole case (for example 12 packs in a case), packing details should fill in 1 case...
 - 2026-11-18 R-235 raised: A pre-packed pack is never broken. The client gets at least one whole pack and quantities are whole packs. R-236 raised: The system should suggest whole packs for pre-packed goods and not tell staff to break a pack. Q-070 opened: Will the system add or subtract a pack from the requested quantity when cases are pre-packed, for example 10 ...

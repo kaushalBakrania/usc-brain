@@ -86,6 +86,10 @@
 - The master catalogue still has duplicate entries where the SKU is the same. [src: 2026-11-27-inbox-invoice-packs-ifs-pricing L125]
 - One tomato search in the master catalogue returns several brands, and the AI cannot tell if a branded and a generic line are the same product. [src: 2026-11-27-inbox-invoice-packs-ifs-pricing L547, L551]
 - A sub sub category can lack a drop-down because options must be created in settings. [src: 2026-11-27-inbox-invoice-packs-ifs-pricing L364-366]
+- D-121 2026-12-01 For PriceSmart items, the item code comes from JP's Excel list and everything else comes from the PriceSmart website. Deborah and JP agreed. [src: 2026-12-01-real-bill-test-pack-ocado-pricesmart L392-396]
+- D-122 2026-12-01 A PriceSmart item number found on the website is stored in the master catalogue so it is not fetched again. JP agreed. [src: 2026-12-01-real-bill-test-pack-ocado-pricesmart L332, L339]
+- The master catalogue already holds the roughly 700 PriceSmart items from JP's earlier Excel. [src: 2026-12-01-real-bill-test-pack-ocado-pricesmart L301]
+- A PriceSmart item picked on the website showed 21 packs per case and 85 g or 3 oz per pack. [src: 2026-12-01-real-bill-test-pack-ocado-pricesmart L316]
 
 ## Requirements
 - R-001 Assorted items are one item in stock, on the client invoice and in the generator, even though supplier lines carry flavours (example: 10 vanilla, 10 chocolate, 5 other = 30 packs shown as one line). (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L149-153, L158-160]
@@ -116,6 +120,7 @@
 - R-262 USC needs current prices in the master catalog to quote, loaded from an Excel supplier price list. (first raised 2026-11-24, last 2026-11-24, 1 meeting) [src: 2026-11-24-categories-client-invoice-split-cash L53]
 - R-275 When matching an IFS line to the catalogue, show about three to five candidate items so Deborah can choose. (first raised 2026-11-27, last 2026-11-27, 1 meeting) [src: 2026-11-27-inbox-invoice-packs-ifs-pricing L554]
 - R-276 Item origin (rump NZ, US, Uruguay) must be identifiable in the item. (first raised 2026-11-27, last 2026-11-27, 1 meeting) [src: 2026-11-27-inbox-invoice-packs-ifs-pricing L453]
+- R-286 Deborah wants the PriceSmart list of usual purchases used with the website to fill unit sizes, because staff may enter wrong unit sizes. (first raised 2026-12-01, last 2026-12-01, 1 meeting) [src: 2026-12-01-real-bill-test-pack-ocado-pricesmart L392]
 
 ## Open
 - Q-003 OPEN How to build assorted items. P-001 OPEN Agility plan due 2026-08-04. See [open.md](../open.md).
@@ -152,8 +157,12 @@
 - P-211 Gather from each supplier the items USC uses often as an Excel list with package, price before VAT and VAT, for price list upload. Deborah asked, JP answered 'Mhm, mhm. Yeah.' (status in open.md)
 - Q-078 How should the system tell that a branded item (for example Hans tomato sauce) and a generic tomato sauce line in the IFS list are the same product? (status in open.md)
 - P-218 Create the missing drop-down options for a sub sub category in settings. (status in open.md)
+- P-220 Send the IFS file to Agility today. Deborah reminded him later (L412). (status in open.md)
+- P-221 Send the two things Kaushal asked for (inferred: the IFS file and the 1500-item PriceSmart list; the second is not named). (status in open.md)
+- P-226 Write and run a script that looks up each PriceSmart item number on the website and saves the results. He says 'I can', so the commitment is soft. (status in open.md)
 
 ## History
+- 2026-12-01 D-121 agreed: For PriceSmart items, the item code comes from JP's Excel list and everything else comes from the PriceSmart website. D... [src: 2026-12-01-real-bill-test-pack-ocado-pricesmart L392-396] D-122 agreed: A PriceSmart item number found on the website is stored in the master catalogue so it is not fetched again. JP agreed. [src: 2026-12-01-real-bill-test-pack-ocado-pricesmart L332, L339] R-286 raised: Deborah wants the PriceSmart list of usual purchases used with the website to fill unit sizes, because staff ...
 - 2026-11-27 R-275 raised: When matching an IFS line to the catalogue, show about three to five candidate items so Deborah can choose. R-276 raised: Item origin (rump NZ, US, Uruguay) must be identifiable in the item. Q-078 opened: How should the system tell that a branded item (for example Hans tomato sauce) and a generic tomato sauce lin...
 - 2026-11-24 R-258 raised: Item categories must be extensible: the basic set plus added categories as RFQs need them. R-262 raised: USC needs current prices in the master catalog to quote, loaded from an Excel supplier price list. Q-074 opened: How big is USC's real catalog compared with the 1700 items in the master catalog? Deborah said 'Yeah' but gav...
 - 2026-11-12 R-229 raised: Keep a coriander keyword and a fresh vegetables category on the item so fresh coriander does not match sauerk... R-230 raised: Add a sub-category drop-down on items, for example cheeses under dairy and fresh vegetables and fruits.

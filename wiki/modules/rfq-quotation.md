@@ -94,6 +94,8 @@
 - A captain paying cash for a delivery usually comes as a different email. [src: 2026-11-19-bug-review-go-live-plan L430]
 - Kaushal said most of the code generator is done and working. [src: 2026-11-24-categories-client-invoice-split-cash L50]
 - Kaushal showed that several RFQs for the same ship appear with their categories, such as others and bonded stores. [src: 2026-11-24-categories-client-invoice-split-cash L73]
+- JP says the RFQ is good and the PO was good. [src: 2026-12-01-real-bill-test-pack-ocado-pricesmart L365]
+- A quotation can now be turned into a PO. Kaushal says the remaining problems sit after that step. [src: 2026-12-01-real-bill-test-pack-ocado-pricesmart L235]
 
 ## Requirements
 - R-008 The client sees description, unit of measure, quantity, unit price, extension and remarks. Staff also see source (which supplier's price) and last updated. (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L281-295]
@@ -163,6 +165,7 @@
 - P-123 Check whether the change match prompt after replacing a line is a glitch. (status in open.md)
 - P-156 Have the client module and the full RFQ, confirmed order, Vendor PO and client invoice journey sorted by Friday (inventory not included). (status in open.md)
 - P-165 Freeze the top information block on the review screen. (status in open.md)
+- P-222 Use Tidal for the first quotation he is doing today. (status in open.md)
 
 ## History
 - 2026-11-19 R-252 raised: The quotation list needs a category or type column next to the vessel name. R-253 raised: When a client asks for several sections, USC must keep them as asked; each is built separately even though th... R-254 raised: The exported quote file should be grouped into sub-categories, and must follow the client's own format when t...

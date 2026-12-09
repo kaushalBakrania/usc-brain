@@ -1,12 +1,12 @@
-Next IDs: D-119 R-278 Q-079 P-219
+Next IDs: D-123 R-287 Q-081 P-228
 
 # Index
 
 ## Core pages
 - [overview.md](overview.md): current state of the project, one line per module and the top open issues.
 - [calendar.md](calendar.md): every meeting by month, newest first.
-- [decisions.md](decisions.md): every decision, grouped by module (D-001 to D-118).
-- [open.md](open.md): open questions and promises both ways (Q-001 to Q-078, P-001 to P-218).
+- [decisions.md](decisions.md): every decision, grouped by module (D-001 to D-122).
+- [open.md](open.md): open questions and promises both ways (Q-001 to Q-080, P-001 to P-227).
 - [people.md](people.md): everyone who speaks, side, role, speaker-label aliases.
 - [glossary.md](glossary.md): USC terms, product terms, supplier names.
 - [log.md](log.md): append-only list of operations.
@@ -44,6 +44,7 @@ Next IDs: D-119 R-278 Q-079 P-219
 - [meetings/2026-11-19-bug-review-go-live-plan.md](meetings/2026-11-19-bug-review-go-live-plan.md): Bug review, stock use and go-live plan
 - [meetings/2026-11-24-categories-client-invoice-split-cash.md](meetings/2026-11-24-categories-client-invoice-split-cash.md): USC X Tidal: categories, invoice split, captain cash
 - [meetings/2026-11-27-inbox-invoice-packs-ifs-pricing.md](meetings/2026-11-27-inbox-invoice-packs-ifs-pricing.md): Tidal demo: inbox, invoices, pack changes, IFS prices
+- [meetings/2026-12-01-real-bill-test-pack-ocado-pricesmart.md](meetings/2026-12-01-real-bill-test-pack-ocado-pricesmart.md): JP real-bill test: packs, Ocado, PriceSmart
 
 ## Modules
 - [modules/vendor-bill.md](modules/vendor-bill.md): vendor invoice upload, allocation to inventory or vessel, links to client invoices.
