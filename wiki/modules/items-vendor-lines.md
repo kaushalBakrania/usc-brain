@@ -57,6 +57,8 @@
 - Tidal remembers a match, so FZ cauliflower is matched to the Flanders item next time even without a keyword. [src: 2026-10-12-test-quote-po-client-invoice-review L193]
 - Master catalog rows come from vendor invoices; an item without an invoice is added by hand with plus item. [src: 2026-10-12-test-quote-po-client-invoice-review L407-409]
 - A vendor must exist in the master catalog to appear in the client invoice. [src: 2026-10-12-test-quote-po-client-invoice-review L415]
+- D-079 2026-10-20 A confirmed and synced vendor invoice updates the master catalog price, and the next quotation uses that price. [src: 2026-10-20-client-invoice-cost-and-customs-review L147]
+- The Add item to master catalog pop-up includes keywords. [src: 2026-10-20-client-invoice-cost-and-customs-review L35]
 
 ## Requirements
 - R-001 Assorted items are one item in stock, on the client invoice and in the generator, even though supplier lines carry flavours (example: 10 vanilla, 10 chocolate, 5 other = 30 packs shown as one line). (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L149-153, L158-160]
@@ -103,6 +105,7 @@
 - P-103 Add a link from the source invoice on a master catalog price straight to the vendor invoice view. (status in open.md)
 
 ## History
+- 2026-10-20 D-079 agreed: A confirmed and synced vendor invoice updates the master catalog price, and the next quotation uses that price. [src: 2026-10-20-client-invoice-cost-and-customs-review L147]
 - 2026-10-12 D-062 agreed: Frozen items get a frozen keyword (frozen, FZ or DF) in the catalogue keywords; items without it are treated as fresh. [src: 2026-10-12-test-quote-po-client-invoice-review L185-189] R-116 raised: Clicking the source invoice shown on a master catalog price should open that vendor invoice directly, instead... R-118 raised: Pack size should not be written in catalogue item names.
 - 2026-09-30 D-053 agreed: New vendors without invoices are created with fake emails; the fake email is replaced when the first real invoice from ... [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L128-133] Q-033 opened: For the 20 items with mismatched prices, is the case price or the unit price correct? JP thinks it is a simpl...
 - 2026-09-25 R-100 raised: Catalogue prices follow the most recent invoice price for every vendor, PriceSmart included, so prices are ev...

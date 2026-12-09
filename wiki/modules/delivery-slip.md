@@ -10,6 +10,9 @@
 - Ships sometimes need food urgently, so USC delivers part of the order first. [src: 2026-10-19-partial-deliveries-and-demo-scheduling L21]
 - Today USC tells the ship which items come today and which come the next day. [src: 2026-10-19-partial-deliveries-and-demo-scheduling L19]
 - A delivery split can run over a couple of days. [src: 2026-10-19-partial-deliveries-and-demo-scheduling L23]
+- D-080 2026-10-20 The delivery slip keeps the customs expense page so the captain sees it. [src: 2026-10-20-client-invoice-cost-and-customs-review L273]
+- Delivery and packing figures stay at zero until something is dispatched. [src: 2026-10-20-client-invoice-cost-and-customs-review L104]
+- The screen has a print delivery slip and packing list action, and a packing list was exported in the demo. [src: 2026-10-20-client-invoice-cost-and-customs-review L106]
 
 ## Requirements
 - R-133 Take packing details for the delivery slip and packing list from the invoice, one source only. (first raised 2026-10-13, last 2026-10-13, 1 meeting) [src: 2026-10-13-client-invoice-feedback-confirm-test L74]
@@ -27,6 +30,7 @@
 - P-130 Build delivery slips and the invoice flow with partial deliveries in mind. (status in open.md)
 
 ## History
+- 2026-10-20 D-080 agreed: The delivery slip keeps the customs expense page so the captain sees it. [src: 2026-10-20-client-invoice-cost-and-customs-review L273]
 - 2026-10-19 D-076 agreed: Agility will build delivery slips with partial deliveries in mind. [src: 2026-10-19-partial-deliveries-and-demo-scheduling L26] R-153 raised: Support partial deliveries: choose only some items of an order for one delivery, with the rest delivered a da... R-154 raised: A delivery slip for a partial delivery lists only the items going out in that delivery. R-155 raised: Put a tick or checkbox against each item being sent so USC knows what was sent, on which dates, and what bala... R-156 raised: Let staff tick each item the ship wants and produce a delivery or packing list from the ticked items.
 - 2026-10-16 D-074 agreed: The delivery slip will let staff choose per line to ship the exact amount, ship extra bottles, or break a case or not. ... [src: 2026-10-16-quote-to-invoice-test-walkthrough L471-473] R-150 raised: Allow changing a line from 10 bottles to the whole case at delivery, as a one-time choice per line.
 - 2026-10-13 D-069 agreed: Packing list page breaks follow the invoice page breaks. [src: 2026-10-13-client-invoice-feedback-confirm-test L348, L355] R-133 raised: Take packing details for the delivery slip and packing list from the invoice, one source only. R-141 raised: The delivery slip carries the same number as the invoice. R-142 raised: Packing list page breaks match the invoice page breaks, so page one of each lists the same items.

@@ -17,6 +17,8 @@
 - Where the vendor's billing unit is known as cases, the PO asks for extra bottles to fill a whole case. Deborah saw this on one item but not others. [src: 2026-10-16-quote-to-invoice-test-walkthrough L258-259]
 - Catalogue data was loaded from the Excel file, and the system only trusts vendor invoices for units. [src: 2026-10-16-quote-to-invoice-test-walkthrough L261]
 - Vendors that break cases and give exact quantities are AP Scott (heard as EP Scott) and Roshan (heard as Bhushan). Names as heard. [src: 2026-10-16-quote-to-invoice-test-walkthrough L278]
+- The convert-all-to-cases button is not shown on POs that were already sent. [src: 2026-10-20-client-invoice-cost-and-customs-review L51]
+- The PO to cases conversion was asked about and Kaushal said they all work. [src: 2026-10-20-client-invoice-cost-and-customs-review L330-331]
 
 ## Requirements
 - R-026 On a PO, pre-packed goods such as macaroni need the pack size so the vendor sends the right size. (first raised 2026-08-31, last 2026-08-31, 1 meeting) [src: 2026-08-31-vendor-invoice-units-meat-boxes L445]

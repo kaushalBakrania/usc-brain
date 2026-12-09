@@ -1,6 +1,7 @@
 # Calendar
 
 ## 2026-10
+- 2026-10-20 | Tidal demo: invoice cost, substitutions, customs | demo and test feedback | Kaushal demoed the latest Tidal build to Deborah (JP likely on the second label): bigger pop-up, convert-all-to-cases on vendor POs, tin/can/jar as o... | [summary](meetings/2026-10-20-client-invoice-cost-and-customs-review.md)
 - 2026-10-19 | Partial delivery needs and demo timing | check-in | Short call. Kaushal says Tidal is still being built and a proper tour should be ready tomorrow (2026-10-20). Agility already has USC's delivery slips... | [summary](meetings/2026-10-19-partial-deliveries-and-demo-scheduling.md)
 - 2026-10-16 | Quote to client invoice test walkthrough | test feedback | Transcript starts mid-call. Deborah asked for per-category invoices to be linked per vessel and for an order status per ship. JP then walked the test... | [summary](meetings/2026-10-16-quote-to-invoice-test-walkthrough.md)
 - 2026-10-13 | Client invoice feedback and confirmed order test | test feedback and working session | Deborah gave feedback on the client invoice price section, description and packing display, and PDF layout. Kaushal agreed to follow USC's existing i... | [summary](meetings/2026-10-13-client-invoice-feedback-confirm-test.md)

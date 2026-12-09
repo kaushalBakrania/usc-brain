@@ -57,6 +57,9 @@
 - D-071 2026-10-16 Case and box are not treated as equal automatically. The user sets one case equals one box on the item when needed. [src: 2026-10-16-quote-to-invoice-test-walkthrough L152-156]
 - The unit dropdown is long because vendors use different names for the same packaging and the AI keeps the vendor's word. [src: 2026-10-16-quote-to-invoice-test-walkthrough L112]
 - A box or case has no fixed size. [src: 2026-10-16-quote-to-invoice-test-walkthrough L131]
+- A case conversion in the master catalog is applied automatically when converting. [src: 2026-10-20-client-invoice-cost-and-customs-review L406]
+- Older orders are not converted to cases; new ones are. [src: 2026-10-20-client-invoice-cost-and-customs-review L88]
+- A tin, can or jar is counted as one piece. [src: 2026-10-20-client-invoice-cost-and-customs-review L33]
 
 ## Requirements
 - R-014 The system should calculate the per kg price itself when the line is entered in kg, instead of staff dividing by hand. (first raised 2026-08-20, last 2026-08-20, 1 meeting) [src: 2026-08-20-vendor-bill-units-per-case-review L183]

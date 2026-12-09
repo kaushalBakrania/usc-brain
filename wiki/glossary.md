@@ -64,6 +64,10 @@
 - Invoice reconciliation: action on a vendor PO used to attach a vendor invoice [src: 2026-10-16-quote-to-invoice-test-walkthrough L320]
 - Import vendor bill: option under confirmed order, invoice flow, that pulls a vendor bill into the client invoice, for traceability [src: 2026-10-16-quote-to-invoice-test-walkthrough L341-343, L353]
 - Delivery slip: the document sent with a delivery; for a partial delivery it lists only the items going out. [src: 2026-10-19-partial-deliveries-and-demo-scheduling L17]
+- Convert all to cases: vendor PO button that converts every line to case units using master catalog conversions [src: 2026-10-20-client-invoice-cost-and-customs-review L51]
+- Assigned vessel: field on a vendor invoice that ties it to a vessel; currently set outside the invoice [src: 2026-10-20-client-invoice-cost-and-customs-review L358-366]
+- Split by vessel: vendor invoice action for splitting items between two vessels [src: 2026-10-20-client-invoice-cost-and-customs-review L356]
+- Cost from PO: label on the client invoice showing cost comes from the purchase order, not the vendor invoice [src: 2026-10-20-client-invoice-cost-and-customs-review L154-158]
 
 ## USC terms
 - Assorted yoghurt, assorted cookies: items ordered without flavour; the supplier mixes flavours. [src: 2026-08-03-vendor-invoice-price-list-demo L151-153, L158, L164]
@@ -109,6 +113,9 @@
 - Vessel colour tag: colour per vessel so warehouse staff find its goods [src: 2026-10-16-quote-to-invoice-test-walkthrough L535-539]
 - Provisions (food), cabin stores and bonded stores: the goods categories supplied to a vessel [src: 2026-10-16-quote-to-invoice-test-walkthrough L16-18]
 - Partial delivery: part of an order goes out first (for example vegetables and frozen items) and the rest the next day, while the invoice stays one document for the whole order. [src: 2026-10-19-partial-deliveries-and-demo-scheduling L17, L19]
+- Customs expense: transport and customs charge billed on a separate page so client discounts do not apply to it [src: 2026-10-20-client-invoice-cost-and-customs-review L265]
+- Number 10 tin: large tin of about 6 lb, bought as a substitute for 1 lb tins when stock is out [src: 2026-10-20-client-invoice-cost-and-customs-review L227]
+- Markup 30%: default markup below which a price is flagged for review [src: 2026-10-20-client-invoice-cost-and-customs-review L218]
 
 ## Suppliers
 - LJ Williams: supplies yoghurt (transcript also reads "LG" at L164). [src: 2026-08-03-vendor-invoice-price-list-demo L147, L153, L164]
@@ -140,6 +147,7 @@
 - AP Scott (heard as EP Scott) and Roshan (heard as Bhushan): suppliers that break cases and give exact quantities. Names as heard [src: 2026-10-16-quote-to-invoice-test-walkthrough L278-280]
 - A vendor heard as Ocado, Carro, Cado, Arcado and SoCal distribution that bills in whole cases. Name garbled, possibly one vendor [src: 2026-10-16-quote-to-invoice-test-walkthrough L223-225, L320, L345, L517]
 - El Brosco (also heard as Rosco): vendor name garbled; JP had not uploaded its invoice [src: 2026-10-16-quote-to-invoice-test-walkthrough L106, L435]
+- AS Brighton: vendor for which a test vendor invoice was uploaded (transcript spelling) [src: 2026-10-20-client-invoice-cost-and-customs-review L143]
 
 ## Vessels and ports
 - Corn ship: vessel name read as a bill line, spelled 'count ship', 'can't ship' and 'conship' elsewhere in the transcript [src: 2026-09-14-bug-review-bills-returns-pricing L127, L131, L188, L192]
@@ -148,3 +156,5 @@
 - Pacific Star: vessel in the demo order, heard as MV Pacific store and FV Pacific Star. [src: 2026-10-13-client-invoice-feedback-confirm-test L106, L112]
 - Atlantic Provider: vessel used as the example for multi-category orders (spelled 'Atlantic provider' in the transcript) [src: 2026-10-16-quote-to-invoice-test-walkthrough L10, L16]
 - Professor X: name used for the test vessel in the demo, inferred from the way it is used [src: 2026-10-16-quote-to-invoice-test-walkthrough L300, L535]
+- MV Caribbean: vessel on the current client invoice (transcript: 'M.B. Caribbean') [src: 2026-10-20-client-invoice-cost-and-customs-review L94]
+- MV Atlantic trial: test vessel added for the demo [src: 2026-10-20-client-invoice-cost-and-customs-review L348]

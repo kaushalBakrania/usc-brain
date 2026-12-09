@@ -79,6 +79,13 @@
 - Deborah asked how the right vendor invoice is picked on the PO. Kaushal said by the date. [src: 2026-10-16-quote-to-invoice-test-walkthrough L326-328]
 - Importing a vendor bill into the client invoice gives traceability if goods are recalled or sent back. [src: 2026-10-16-quote-to-invoice-test-walkthrough L358]
 - The current vendor invoice screen cannot link an invoice to a vessel or quotation. [src: 2026-10-16-quote-to-invoice-test-walkthrough L525]
+- On upload, a prompt says the invoice will update the master catalog price and shows per kg and per item prices. [src: 2026-10-20-client-invoice-cost-and-customs-review L143]
+- Confirm and sync updates the master catalog price used by the next quotation. [src: 2026-10-20-client-invoice-cost-and-customs-review L147]
+- A vendor invoice shows as linked to its vendor PO and quotation. [src: 2026-10-20-client-invoice-cost-and-customs-review L149]
+- Invoice reconciliation on the vendor PO lets staff attach a vendor invoice to that PO. [src: 2026-10-20-client-invoice-cost-and-customs-review L374]
+- Split by vessel on a vendor invoice is for splitting items between two vessels. [src: 2026-10-20-client-invoice-cost-and-customs-review L356]
+- Assigned vessel currently exists in one place only, outside the invoice. [src: 2026-10-20-client-invoice-cost-and-customs-review L362]
+- Assigning a vessel is how the system knows which price belongs to which order, shown with a test vessel MV Atlantic trial. [src: 2026-10-20-client-invoice-cost-and-customs-review L348]
 
 ## Requirements
 - R-003 USC wants vendor invoices linked to client invoice numbers (U0001 and up), shown both ways, so it can see where a purchase went. (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L65-70, L130-134]
@@ -135,6 +142,7 @@
 - P-113 After the dummy invoices arrive, upload them, assign them to ships, and check inventory and the client invoice. (status in open.md)
 - P-126 Add a way to know for sure which vendor invoice matches which vendor PO. (status in open.md)
 - P-127 Let the new UI link a vendor invoice to a quotation by dragging it. (status in open.md)
+- P-133 Add an option to set the assigned vessel inside the vendor invoice screen as well as outside. (status in open.md)
 
 ## History
 - 2026-10-16 R-149 raised: Matching a vendor invoice to a vendor PO should use the invoice number, not only the date.

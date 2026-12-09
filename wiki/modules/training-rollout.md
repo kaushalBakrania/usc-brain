@@ -39,6 +39,8 @@
 - P-120 Finish the changes by Friday and tell Deborah on WhatsApp whether the full flow call is Friday or Monday. (status in open.md)
 - P-129 Give USC a proper tour of the system tomorrow. (status in open.md)
 - P-131 USC will be available to meet tomorrow for the system tour, although JP and Matthew are busy now. (status in open.md)
+- P-135 Preet will join the next day's call, since Kaushal is away until next Tuesday. (status in open.md)
+- P-136 Test on the USC side with real invoices, working backwards from the invoice to an RFQ, and send feedback. (status in open.md)
 
 ## History
 - 2026-10-12 D-064 agreed: Change requests beyond the list Kaushal noted today go in through the report-a-bug screen. [src: 2026-10-12-test-quote-po-client-invoice-review L589-590]

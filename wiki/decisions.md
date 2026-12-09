@@ -37,6 +37,8 @@
 - D-067 2026-10-13 The client invoice PDF follows USC's current invoice format exactly. [src: 2026-10-13-client-invoice-feedback-confirm-test L319]
 - D-068 2026-10-13 Invoice font is the normal size and is reduced only when a description is long. [src: 2026-10-13-client-invoice-feedback-confirm-test L323]
 - D-075 2026-10-16 Kaushal agreed the client invoice should bill the correct delivered amount, such as 12 bottles for a full case, not the amount first asked. [src: 2026-10-16-quote-to-invoice-test-walkthrough L478-481]
+- D-077 2026-10-20 Markup is not changed automatically when cost changes. Staff review the selling price themselves, mainly when a different pack size was bought. [src: 2026-10-20-client-invoice-cost-and-customs-review L218-219]
+- D-078 2026-10-20 Client invoice cost comes from the actual vendor invoice and updates automatically so profitability is correct, with a flag when markup falls below 30%. [src: 2026-10-20-client-invoice-cost-and-customs-review L218]
 
 ## units
 - D-004 2026-08-20 Units per case is left empty, not 1, for items counted individually. It is filled only when the pack unit is case. [src: 2026-08-20-vendor-bill-units-per-case-review L21]
@@ -70,6 +72,7 @@
 - D-039 2026-09-22 One master catalog, not a separate quotes section. Each price shows its source (historical quotation or vendor invoice) and its date. [src: 2026-09-22-quotation-picker-catalog-approval-returns L220]
 - D-053 2026-09-30 New vendors without invoices are created with fake emails; the fake email is replaced when the first real invoice from that vendor arrives. [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L128-133]
 - D-062 2026-10-12 Frozen items get a frozen keyword (frozen, FZ or DF) in the catalogue keywords; items without it are treated as fresh. [src: 2026-10-12-test-quote-po-client-invoice-review L185-189]
+- D-079 2026-10-20 A confirmed and synced vendor invoice updates the master catalog price, and the next quotation uses that price. [src: 2026-10-20-client-invoice-cost-and-customs-review L147]
 
 ## confirmed-order
 - D-014 2026-09-04 Quote, confirmed order and vendor PO lists drop the email column and show client, vessel, category and the confirm order number instead of the quotation number. [src: 2026-09-04-case-counts-po-linking-shipserv L255, L259]
@@ -101,6 +104,7 @@
 - D-069 2026-10-13 Packing list page breaks follow the invoice page breaks. [src: 2026-10-13-client-invoice-feedback-confirm-test L348, L355]
 - D-074 2026-10-16 The delivery slip will let staff choose per line to ship the exact amount, ship extra bottles, or break a case or not. It waits until the client invoice is finished. [src: 2026-10-16-quote-to-invoice-test-walkthrough L471-473]
 - D-076 2026-10-19 Agility will build delivery slips with partial deliveries in mind. [src: 2026-10-19-partial-deliveries-and-demo-scheduling L26]
+- D-080 2026-10-20 The delivery slip keeps the customs expense page so the captain sees it. [src: 2026-10-20-client-invoice-cost-and-customs-review L273]
 
 ## purchase-orders
 - D-072 2026-10-16 The system learns each vendor's billing unit from uploaded vendor invoices and makes POs in that unit. Lines are not all forced into cases up front. [src: 2026-10-16-quote-to-invoice-test-walkthrough L281]
