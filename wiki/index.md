@@ -1,4 +1,4 @@
-Next IDs: D-010 R-020 Q-008 P-015
+Next IDs: D-010 R-020 Q-009 P-016
 
 # Index
 
@@ -6,7 +6,7 @@ Next IDs: D-010 R-020 Q-008 P-015
 - [overview.md](overview.md): current state of the project, one line per module and the top open issues.
 - [calendar.md](calendar.md): every meeting by month, newest first.
 - [decisions.md](decisions.md): every decision, grouped by module (D-001 to D-009).
-- [open.md](open.md): open questions and promises both ways (Q-001 to Q-007, P-001 to P-014).
+- [open.md](open.md): open questions and promises both ways (Q-001 to Q-008, P-001 to P-015).
 - [people.md](people.md): everyone who speaks, side, role, speaker-label aliases.
 - [glossary.md](glossary.md): USC terms, product terms, supplier names.
 - [log.md](log.md): append-only list of operations.
@@ -14,6 +14,7 @@ Next IDs: D-010 R-020 Q-008 P-015
 ## Meetings
 - [meetings/2026-08-03-vendor-invoice-price-list-demo.md](meetings/2026-08-03-vendor-invoice-price-list-demo.md): vendor invoice allocation rules, client price list demo, VAT view.
 - [meetings/2026-08-20-vendor-bill-units-per-case-review.md](meetings/2026-08-20-vendor-bill-units-per-case-review.md): Tidal and USC vendor bill units review
+- [meetings/2026-08-24-units-in-case-upload-fragment.md](meetings/2026-08-24-units-in-case-upload-fragment.md): Tidal X USC: units in a case fragment
 
 ## Modules
 - [modules/vendor-bill.md](modules/vendor-bill.md): vendor invoice upload, allocation to inventory or vessel, links to client invoices.
@@ -26,6 +27,7 @@ Next IDs: D-010 R-020 Q-008 P-015
 - [modules/commercial.md](modules/commercial.md): VAT rules, quotation validity.
 - [modules/units.md](modules/units.md): created 2026-08-20.
 - [modules/training-rollout.md](modules/training-rollout.md): created 2026-08-20.
+- [modules/data-migration.md](modules/data-migration.md): created 2026-08-24.
 
 ## Specs and prep
 - None yet.

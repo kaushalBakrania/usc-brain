@@ -17,6 +17,7 @@
 - Total units: units per case times quantity; if empty, the bill cannot be synced to inventory. [src: 2026-08-20-vendor-bill-units-per-case-review L34-36]
 - Unit size: size of one unit (for example 15 kg or 1.5 kg); only recognized units are accepted. [src: 2026-08-20-vendor-bill-units-per-case-review L34, L383]
 - Splitting logic: breaking a stocked case into its packs in inventory, one layer only. [src: 2026-08-20-vendor-bill-units-per-case-review L170, L345]
+- Units in a case: the count per case (for example 12 or 8) that Deborah enters when she uploads the file. [src: 2026-08-24-units-in-case-upload-fragment L11]
 
 ## USC terms
 - Assorted yoghurt, assorted cookies: items ordered without flavour; the supplier mixes flavours. [src: 2026-08-03-vendor-invoice-price-list-demo L151-153, L158, L164]
