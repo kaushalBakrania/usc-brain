@@ -63,6 +63,8 @@
 - Unit conversion is taken from the system, so USC enters nothing unless a prompt appears or a vendor changed a price. [src: 2026-10-21-cost-price-order-flow-walkthrough L94-96]
 - When a supplier substitutes a different pack size, USC changes units and quantity by hand today. [src: 2026-10-21-cost-price-order-flow-walkthrough L164]
 - USC example: priced at 2 US dollars per pound and a tin of 6 pounds, so the tin price is six times the pound price. [src: 2026-10-21-cost-price-order-flow-walkthrough L183]
+- Gram to kg conversion works for pricing and the quote generator (transcribed as 'code generator') but not for quantity. [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L85]
+- An item can hold ounces and grams together. [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L389]
 
 ## Requirements
 - R-014 The system should calculate the per kg price itself when the line is entered in kg, instead of staff dividing by hand. (first raised 2026-08-20, last 2026-08-20, 1 meeting) [src: 2026-08-20-vendor-bill-units-per-case-review L183]
@@ -78,6 +80,10 @@
 - R-119 When the requested quantity does not fit whole vendor packs, Deborah wants to be able to supply as close as possible with two pack sizes (for example 2 bags of 10 kg plus 2 packs of 2 kg) and wants to test this through POs. (first raised 2026-10-12, last 2026-10-12, 1 meeting) [src: 2026-10-12-test-quote-po-client-invoice-review L212-216]
 - R-146 Keep the unit list short and let case mean a whole case. (first raised 2026-10-16, last 2026-10-16, 1 meeting) [src: 2026-10-16-quote-to-invoice-test-walkthrough L115]
 - R-147 Let the master file say that one bottle equals one pack, one can equals one tin, one case equals one box, per item. (first raised 2026-10-16, last 2026-10-16, 1 meeting) [src: 2026-10-16-quote-to-invoice-test-walkthrough L170]
+- R-176 Weight based requests (kg, oz, g) must convert to a case quantity automatically, as the price conversion already does. (first raised 2026-10-23, last 2026-10-23, 1 meeting) [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L119]
+- R-177 Include weights in the case split logic (transcript is garbled). (first raised 2026-10-23, last 2026-10-23, 1 meeting) [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L105]
+- R-178 The ounce is always the solid ounce: 16 ounces equals 454 grams, even when converting to litres. (first raised 2026-10-23, last 2026-10-23, 1 meeting) [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L381]
+- R-179 An item must be able to hold ounces and grams together, because some suppliers book in imperial and some in metric. (first raised 2026-10-23, last 2026-10-23, 1 meeting) [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L386-390]
 
 ## Open
 - P-010 Look into converting the per case price to a per kg price automatically. (status in open.md)
@@ -95,8 +101,10 @@
 - Q-026 Whether a case of plain ripple cups is 20 packs of 25 is not confirmed. Deborah says she is not 100% sure, then later states it as 20 by 25. (status in open.md)
 - Q-039 On Friday, check whether the vendor POs use the supplier's preferred units, and the same for client documents (wording garbled). (status in open.md)
 - Q-041 How should a 25 kg request be quoted and bought when the vendor sells 10 kg bags and the PO needs whole bags? (status in open.md)
+- P-141 Make case quantity conversion work for kg, ounce and gram lines on vendor POs. Try today, otherwise Monday. (status in open.md)
 
 ## History
+- 2026-10-23 R-176 raised: Weight based requests (kg, oz, g) must convert to a case quantity automatically, as the price conversion alre... R-177 raised: Include weights in the case split logic (transcript is garbled). R-178 raised: The ounce is always the solid ounce: 16 ounces equals 454 grams, even when converting to litres. R-179 raised: An item must be able to hold ounces and grams together, because some suppliers book in imperial and some in m...
 - 2026-10-16 D-070 agreed: Pieces, tins, cans, jars and bottles are treated as the same as pieces automatically, so a price set per can also works... [src: 2026-10-16-quote-to-invoice-test-walkthrough L183-189] D-071 agreed: Case and box are not treated as equal automatically. The user sets one case equals one box on the item when needed. [src: 2026-10-16-quote-to-invoice-test-walkthrough L152-156] R-146 raised: Keep the unit list short and let case mean a whole case. R-147 raised: Let the master file say that one bottle equals one pack, one can equals one tin, one case equals one box, per...
 - 2026-10-12 R-119 raised: When the requested quantity does not fit whole vendor packs, Deborah wants to be able to supply as close as p... Q-041 opened: How should a 25 kg request be quoted and bought when the vendor sells 10 kg bags and the PO needs whole bags?
 - 2026-10-05 Q-039 opened: On Friday, check whether the vendor POs use the supplier's preferred units, and the same for client documents...

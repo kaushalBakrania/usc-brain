@@ -27,6 +27,7 @@
 - R-144 Link or show side by side the separate invoices per goods category for one vessel delivery, so staff see every category for the truck. (first raised 2026-10-16, last 2026-10-16, 1 meeting) [src: 2026-10-16-quote-to-invoice-test-walkthrough L10]
 - R-145 Show a status per ship at a glance: POs issued and invoices received. (first raised 2026-10-16, last 2026-10-16, 1 meeting) [src: 2026-10-16-quote-to-invoice-test-walkthrough L21-28]
 - R-152 Show the vessel colour tag on confirmed orders so goods can be found in the warehouse by colour. (first raised 2026-10-16, last 2026-10-16, 1 meeting) [src: 2026-10-16-quote-to-invoice-test-walkthrough L535]
+- R-183 Two food orders from the same ship with overlapping items (for example crew and guests) must stay separate. (first raised 2026-10-23, last 2026-10-23, 1 meeting) [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L181-183]
 
 ## Open
 - None recorded yet.
@@ -38,6 +39,7 @@
 - P-122 Look into linking per-category invoices for one vessel and the same-vendor PO question, check with Kaushal, and report back on the next call. (status in open.md)
 
 ## History
+- 2026-10-23 R-183 raised: Two food orders from the same ship with overlapping items (for example crew and guests) must stay separate.
 - 2026-10-16 R-144 raised: Link or show side by side the separate invoices per goods category for one vessel delivery, so staff see ever... R-145 raised: Show a status per ship at a glance: POs issued and invoices received. R-152 raised: Show the vessel colour tag on confirmed orders so goods can be found in the warehouse by colour. Q-049 opened: Is it feasible to link separate per-category invoices for one vessel delivery?
 - 2026-10-13 R-143 raised: A client email confirming a quote should turn into a confirmed order that shows in Confirmed orders. Q-045 opened: Why did the confirmation email in the test not create a confirmed order, when internal tests did?
 - 2026-09-24 R-087 raised: The confirmed order should read the supplier and packaging that were chosen on the quote.

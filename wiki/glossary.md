@@ -71,6 +71,8 @@
 - Invoice flow: button on the confirmed order page that generates the client invoice. [src: 2026-10-21-cost-price-order-flow-walkthrough L72]
 - Copilot: in-app help bot at the bottom left that answers how-to questions. [src: 2026-10-21-cost-price-order-flow-walkthrough L42-46]
 - Generate Vendor POs: button on the confirmed order page that creates the vendor purchase orders. [src: 2026-10-21-cost-price-order-flow-walkthrough L68]
+- Exit focus: a quotation screen mode USC had to leave to see a line [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L436]
+- Window P.O. and window invoice: transcript errors for vendor PO and vendor invoice [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L128, L192]
 
 ## USC terms
 - Assorted yoghurt, assorted cookies: items ordered without flavour; the supplier mixes flavours. [src: 2026-08-03-vendor-invoice-price-list-demo L151-153, L158, L164]
@@ -119,6 +121,7 @@
 - Customs expense: transport and customs charge billed on a separate page so client discounts do not apply to it [src: 2026-10-20-client-invoice-cost-and-customs-review L265]
 - Number 10 tin: large tin of about 6 lb, bought as a substitute for 1 lb tins when stock is out [src: 2026-10-20-client-invoice-cost-and-customs-review L227]
 - Markup 30%: default markup below which a price is flagged for review [src: 2026-10-20-client-invoice-cost-and-customs-review L218]
+- Captain America: name of the test order and client invoice used in the demo (unclear if a vessel) [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L64, L254]
 
 ## Suppliers
 - LJ Williams: supplies yoghurt (transcript also reads "LG" at L164). [src: 2026-08-03-vendor-invoice-price-list-demo L147, L153, L164]
@@ -151,6 +154,10 @@
 - A vendor heard as Ocado, Carro, Cado, Arcado and SoCal distribution that bills in whole cases. Name garbled, possibly one vendor [src: 2026-10-16-quote-to-invoice-test-walkthrough L223-225, L320, L345, L517]
 - El Brosco (also heard as Rosco): vendor name garbled; JP had not uploaded its invoice [src: 2026-10-16-quote-to-invoice-test-walkthrough L106, L435]
 - AS Brighton: vendor for which a test vendor invoice was uploaded (transcript spelling) [src: 2026-10-20-client-invoice-cost-and-customs-review L143]
+- Ocado Distribution: supplier the order was first placed with [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L264]
+- Camacho Bros: supplier the PO was changed to; also spoken as Kamacha Brothers [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L254, L264]
+- Hako: tomato juice supplier; stored name unclear (Headco Private Limited on the invoice) [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L396-399]
+- DNM vegetables: vendor for the demo vendor PO (garbled) [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L144]
 
 ## Vessels and ports
 - Corn ship: vessel name read as a bill line, spelled 'count ship', 'can't ship' and 'conship' elsewhere in the transcript [src: 2026-09-14-bug-review-bills-returns-pricing L127, L131, L188, L192]

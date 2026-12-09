@@ -20,6 +20,14 @@
 - The convert-all-to-cases button is not shown on POs that were already sent. [src: 2026-10-20-client-invoice-cost-and-customs-review L51]
 - The PO to cases conversion was asked about and Kaushal said they all work. [src: 2026-10-20-client-invoice-cost-and-customs-review L330-331]
 - A vendor PO has a send button that picks up the vendor email directly. [src: 2026-10-21-cost-price-order-flow-walkthrough L70]
+- Pack info carries from the quotation and confirmed order into the vendor PO. [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L52]
+- When the client quantity is below one case the vendor PO asks whether to buy one case. [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L54]
+- For a 40 by 227 g case the system flags that it is 9.08 kg, not exactly 9 kg. [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L85]
+- Simple case conversions that exist in the catalogue are already picked up by the vendor PO. [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L116]
+- When a line converts to a case the unit price becomes the case price (Preet said yes). [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L243-244]
+- Item changes show on the PO only after a refresh of a few minutes. [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L321]
+- Production sends PO emails to real vendor addresses, which is why test POs reached real suppliers. [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L340]
+- Two vendor POs for the same vessel are separate and are not mixed up. [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L192]
 
 ## Requirements
 - R-026 On a PO, pre-packed goods such as macaroni need the pack size so the vendor sends the right size. (first raised 2026-08-31, last 2026-08-31, 1 meeting) [src: 2026-08-31-vendor-invoice-units-meat-boxes L445]
@@ -31,6 +39,9 @@
 - R-122 A general remarks box for the whole PO, near the vessel name, in addition to the per line remarks. (first raised 2026-10-12, last 2026-10-12, 1 meeting) [src: 2026-10-12-test-quote-po-client-invoice-review L444-448]
 - R-148 The PO should read the case packaging in the master file (for example 12 x 500 ml) and order a whole case. (first raised 2026-10-16, last 2026-10-16, 1 meeting) [src: 2026-10-16-quote-to-invoice-test-walkthrough L238-240]
 - R-168 The system should warn USC when a supplier leaves an item off a vendor PO so USC can resource it. (first raised 2026-10-21, last 2026-10-21, 1 meeting) [src: 2026-10-21-cost-price-order-flow-walkthrough L121-123]
+- R-174 A vendor PO line ordered by case must show the case count and the case pack (for example 24 by size), not the loose unit count. (first raised 2026-10-23, last 2026-10-23, 1 meeting) [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L43]
+- R-175 Show the full case pack size (for example 40 by 227 g) on the vendor PO so suppliers send the right item and USC avoids returns. (first raised 2026-10-23, last 2026-10-23, 1 meeting) [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L110-112]
+- R-184 Sending POs to real suppliers must be switchable off while USC tests. (first raised 2026-10-23, last 2026-10-23, 1 meeting) [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L304]
 
 ## Open
 - Q-012 How to keep box notes in item text out of later POs while still sending needed pack size: strip text in brackets, or add a packing note column. (status in open.md)
@@ -39,8 +50,13 @@
 - P-106 Add a general remarks field for the whole PO. (status in open.md)
 - Q-050 Can the same vendor get separate POs for different categories on one vessel? (transcript says 'vendor peers') (status in open.md)
 - P-125 Add an optional button on the vendor PO to put all lines into cases. (status in open.md)
+- Q-054 Why did the BBQ sauce line not convert to cases after the pack was set to one piece? Preet suspects a background refresh and will look. (status in open.md)
+- P-142 Show the case pack size on vendor PO lines. (status in open.md)
+- P-145 Turn off PO sending to real vendors while USC tests. (status in open.md)
+- P-146 Look into the BBQ sauce case conversion and let USC know (transcribed as 'take that'). (status in open.md)
 
 ## History
+- 2026-10-23 R-174 raised: A vendor PO line ordered by case must show the case count and the case pack (for example 24 by size), not the... R-175 raised: Show the full case pack size (for example 40 by 227 g) on the vendor PO so suppliers send the right item and ... R-184 raised: Sending POs to real suppliers must be switchable off while USC tests. Q-054 opened: Why did the BBQ sauce line not convert to cases after the pack was set to one piece? Preet suspects a backgro...
 - 2026-10-21 R-168 raised: The system should warn USC when a supplier leaves an item off a vendor PO so USC can resource it.
 - 2026-10-16 D-072 agreed: The system learns each vendor's billing unit from uploaded vendor invoices and makes POs in that unit. Lines are not al... [src: 2026-10-16-quote-to-invoice-test-walkthrough L281] D-073 agreed: Vendor PO gets an optional convert-to-cases action. It uses the vendor invoice unit where known and the master catalogu... [src: 2026-10-16-quote-to-invoice-test-walkthrough L286-296] R-148 raised: The PO should read the case packaging in the master file (for example 12 x 500 ml) and order a whole case. Q-050 opened: Can the same vendor get separate POs for different categories on one vessel? (transcript says 'vendor peers')
 - 2026-10-12 R-120 raised: The vessel name, or stock if the goods are for stock, must show on the PO that goes to the vendor. R-121 raised: The vessel name must be left off the PO for a vendor that is also a ship chandler, so a per vendor choice is ... R-122 raised: A general remarks box for the whole PO, near the vessel name, in addition to the per line remarks.

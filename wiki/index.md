@@ -1,12 +1,12 @@
-Next IDs: D-084 R-174 Q-054 P-141
+Next IDs: D-086 R-187 Q-058 P-150
 
 # Index
 
 ## Core pages
 - [overview.md](overview.md): current state of the project, one line per module and the top open issues.
 - [calendar.md](calendar.md): every meeting by month, newest first.
-- [decisions.md](decisions.md): every decision, grouped by module (D-001 to D-083).
-- [open.md](open.md): open questions and promises both ways (Q-001 to Q-053, P-001 to P-140).
+- [decisions.md](decisions.md): every decision, grouped by module (D-001 to D-085).
+- [open.md](open.md): open questions and promises both ways (Q-001 to Q-057, P-001 to P-149).
 - [people.md](people.md): everyone who speaks, side, role, speaker-label aliases.
 - [glossary.md](glossary.md): USC terms, product terms, supplier names.
 - [log.md](log.md): append-only list of operations.
@@ -33,6 +33,7 @@ Next IDs: D-084 R-174 Q-054 P-141
 - [meetings/2026-10-19-partial-deliveries-and-demo-scheduling.md](meetings/2026-10-19-partial-deliveries-and-demo-scheduling.md): Partial delivery needs and demo timing
 - [meetings/2026-10-20-client-invoice-cost-and-customs-review.md](meetings/2026-10-20-client-invoice-cost-and-customs-review.md): Tidal demo: invoice cost, substitutions, customs
 - [meetings/2026-10-21-cost-price-order-flow-walkthrough.md](meetings/2026-10-21-cost-price-order-flow-walkthrough.md): Cost price fix status and order flow walkthrough
+- [meetings/2026-10-23-case-conversion-vendor-invoice-price-demo.md](meetings/2026-10-23-case-conversion-vendor-invoice-price-demo.md): Case conversion bug and vendor invoice price demo
 
 ## Modules
 - [modules/vendor-bill.md](modules/vendor-bill.md): vendor invoice upload, allocation to inventory or vessel, links to client invoices.

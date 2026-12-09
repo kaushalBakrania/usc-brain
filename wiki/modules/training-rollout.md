@@ -16,6 +16,7 @@
 - Tidal is not yet ready to show as of this call; Agility says it should be ready the next day. [src: 2026-10-19-partial-deliveries-and-demo-scheduling L10, L16]
 - D-082 2026-10-21 USC keeps testing the system before Friday; Agility agreed it helps both sides. [src: 2026-10-21-cost-price-order-flow-walkthrough L135-137]
 - An in-app copilot help bot at the bottom left answers common how-to questions. [src: 2026-10-21-cost-price-order-flow-walkthrough L42-46]
+- Agility tests each change by priority, then runs an end-to-end test of the whole system at the end of the day. [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L336]
 
 ## Requirements
 - R-019 Deborah wants a status column on her Google Sheet showing which issues are completed. (first raised 2026-08-20, last 2026-08-20, 1 meeting) [src: 2026-08-20-vendor-bill-units-per-case-review L598]
@@ -44,6 +45,8 @@
 - P-135 Preet will join the next day's call, since Kaushal is away until next Tuesday. (status in open.md)
 - P-136 Test on the USC side with real invoices, working backwards from the invoice to an RFQ, and send feedback. (status in open.md)
 - P-140 Test the system today and tomorrow and report on Friday. (status in open.md)
+- P-143 Push the discussed changes to master within minutes of the call. (status in open.md)
+- P-148 Test the system end to end over the weekend. (status in open.md)
 
 ## History
 - 2026-10-21 D-082 agreed: USC keeps testing the system before Friday; Agility agreed it helps both sides. [src: 2026-10-21-cost-price-order-flow-walkthrough L135-137]

@@ -19,6 +19,7 @@
 - Bottles left over after a broken case stay in inventory. [src: 2026-10-21-cost-price-order-flow-walkthrough L141]
 - A new confirmed order checks inventory first. [src: 2026-10-21-cost-price-order-flow-walkthrough L144]
 - Confirming a vendor invoice adds its items to inventory. [src: 2026-10-21-cost-price-order-flow-walkthrough L153]
+- Inventory takes the price from the vendor invoice that was just confirmed. [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L210]
 
 ## Requirements
 - R-004 Weight lines: cases differ in weight (9.5 to 10.1 kg), so allocate to a vessel by the actual weighed quantity; the balance stays for the next vessel (100 kg: 50.1 to one ship, 49.9 to the next). (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L72-83]

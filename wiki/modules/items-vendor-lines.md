@@ -59,6 +59,10 @@
 - A vendor must exist in the master catalog to appear in the client invoice. [src: 2026-10-12-test-quote-po-client-invoice-review L415]
 - D-079 2026-10-20 A confirmed and synced vendor invoice updates the master catalog price, and the next quotation uses that price. [src: 2026-10-20-client-invoice-cost-and-customs-review L147]
 - The Add item to master catalog pop-up includes keywords. [src: 2026-10-20-client-invoice-cost-and-customs-review L35]
+- D-084 2026-10-23 When a supplier has an item that is not in the catalogue, pack info is added by hand on the PO. The later vendor invoice upload adds the item to the master catalogue. [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L267-269]
+- The vendor invoice price also goes to the master catalogue for items other than vegetables (Preet agreed). [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L229-230]
+- The stored vendor name can differ from the name on the vendor invoice (Headco Private Limited), so the match fails. [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L399]
+- A vendor option with no price for the item cannot be selected on the quotation line. [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L397]
 
 ## Requirements
 - R-001 Assorted items are one item in stock, on the client invoice and in the generator, even though supplier lines carry flavours (example: 10 vanilla, 10 chocolate, 5 other = 30 packs shown as one line). (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L149-153, L158-160]
@@ -103,8 +107,13 @@
 - P-085 Review the 20 items with mismatched case and unit prices and say which is right. (status in open.md)
 - P-086 Update the prices for the 20 items once USC reviews them. (status in open.md)
 - P-103 Add a link from the source invoice on a master catalog price straight to the vendor invoice view. (status in open.md)
+- Q-056 Why does the PO screen say Hako is not a vendor, and why does creating the vendor say it may already exist? Preet points to a name mismatch and will look. (status in open.md)
+- Q-057 Preet has to check why some vendor prices (older, two to three months) were picked ahead of others. Transcript is garbled. (status in open.md)
+- P-147 Improve vendor name matching and look into the Hako vendor problem. (status in open.md)
+- P-149 Enter the Hako vendor manually for now and report the vendor creation glitch as a bug. (status in open.md)
 
 ## History
+- 2026-10-23 D-084 agreed: When a supplier has an item that is not in the catalogue, pack info is added by hand on the PO. The later vendor invoic... [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L267-269] Q-056 opened: Why does the PO screen say Hako is not a vendor, and why does creating the vendor say it may already exist? P... Q-057 opened: Preet has to check why some vendor prices (older, two to three months) were picked ahead of others. Transcrip...
 - 2026-10-20 D-079 agreed: A confirmed and synced vendor invoice updates the master catalog price, and the next quotation uses that price. [src: 2026-10-20-client-invoice-cost-and-customs-review L147]
 - 2026-10-12 D-062 agreed: Frozen items get a frozen keyword (frozen, FZ or DF) in the catalogue keywords; items without it are treated as fresh. [src: 2026-10-12-test-quote-po-client-invoice-review L185-189] R-116 raised: Clicking the source invoice shown on a master catalog price should open that vendor invoice directly, instead... R-118 raised: Pack size should not be written in catalogue item names.
 - 2026-09-30 D-053 agreed: New vendors without invoices are created with fake emails; the fake email is replaced when the first real invoice from ... [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L128-133] Q-033 opened: For the 20 items with mismatched prices, is the case price or the unit price correct? JP thinks it is a simpl...

@@ -39,6 +39,7 @@
 - D-075 2026-10-16 Kaushal agreed the client invoice should bill the correct delivered amount, such as 12 bottles for a full case, not the amount first asked. [src: 2026-10-16-quote-to-invoice-test-walkthrough L478-481]
 - D-077 2026-10-20 Markup is not changed automatically when cost changes. Staff review the selling price themselves, mainly when a different pack size was bought. [src: 2026-10-20-client-invoice-cost-and-customs-review L218-219]
 - D-078 2026-10-20 Client invoice cost comes from the actual vendor invoice and updates automatically so profitability is correct, with a flag when markup falls below 30%. [src: 2026-10-20-client-invoice-cost-and-customs-review L218]
+- D-085 2026-10-23 Items no vendor can supply are deleted by hand from the client invoice; the system does not delete them. [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L359-360]
 
 ## units
 - D-004 2026-08-20 Units per case is left empty, not 1, for items counted individually. It is filled only when the pack unit is case. [src: 2026-08-20-vendor-bill-units-per-case-review L21]
@@ -73,6 +74,7 @@
 - D-053 2026-09-30 New vendors without invoices are created with fake emails; the fake email is replaced when the first real invoice from that vendor arrives. [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L128-133]
 - D-062 2026-10-12 Frozen items get a frozen keyword (frozen, FZ or DF) in the catalogue keywords; items without it are treated as fresh. [src: 2026-10-12-test-quote-po-client-invoice-review L185-189]
 - D-079 2026-10-20 A confirmed and synced vendor invoice updates the master catalog price, and the next quotation uses that price. [src: 2026-10-20-client-invoice-cost-and-customs-review L147]
+- D-084 2026-10-23 When a supplier has an item that is not in the catalogue, pack info is added by hand on the PO. The later vendor invoice upload adds the item to the master catalogue. [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L267-269]
 
 ## confirmed-order
 - D-014 2026-09-04 Quote, confirmed order and vendor PO lists drop the email column and show client, vessel, category and the confirm order number instead of the quotation number. [src: 2026-09-04-case-counts-po-linking-shipserv L255, L259]

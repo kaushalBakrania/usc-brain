@@ -88,6 +88,8 @@
 - Assigning a vessel is how the system knows which price belongs to which order, shown with a test vessel MV Atlantic trial. [src: 2026-10-20-client-invoice-cost-and-customs-review L348]
 - In the 2026-10-20 test, the vendor invoice cost price did not change the client invoice price. [src: 2026-10-21-cost-price-order-flow-walkthrough L118]
 - Vendor POs are reconciled against vendor invoices and a mismatch is highlighted. [src: 2026-10-21-cost-price-order-flow-walkthrough L124]
+- Invoice reconciliation on the vendor PO attaches a vendor invoice and shows whether it matches and how far the price is from the client invoice. [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L144, L165]
+- Confirm and sync on the vendor invoice sends the price to inventory only; it reaches the client invoice after attaching at the vendor PO (Preet confirmed). [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L205-206]
 
 ## Requirements
 - R-003 USC wants vendor invoices linked to client invoice numbers (U0001 and up), shown both ways, so it can see where a purchase went. (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L65-70, L130-134]

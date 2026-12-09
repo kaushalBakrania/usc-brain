@@ -1,6 +1,7 @@
 # Calendar
 
 ## 2026-10
+- 2026-10-23 | Case conversion bug and vendor invoice price demo | test feedback and demo | Preet showed the fixes for USC's two logged bugs: description and packing columns are on the client invoice, the TT cost price column comes with the ... | [summary](meetings/2026-10-23-case-conversion-vendor-invoice-price-demo.md)
 - 2026-10-21 | Cost price fix status and order flow walkthrough | check-in and process walkthrough | Agility said the fix that carries the vendor invoice cost price into the client invoice is on QA but not in production, and everything is pushed on F... | [summary](meetings/2026-10-21-cost-price-order-flow-walkthrough.md)
 - 2026-10-20 | Tidal demo: invoice cost, substitutions, customs | demo and test feedback | Kaushal demoed the latest Tidal build to Deborah (JP likely on the second label): bigger pop-up, convert-all-to-cases on vendor POs, tin/can/jar as o... | [summary](meetings/2026-10-20-client-invoice-cost-and-customs-review.md)
 - 2026-10-19 | Partial delivery needs and demo timing | check-in | Short call. Kaushal says Tidal is still being built and a proper tour should be ready tomorrow (2026-10-20). Agility already has USC's delivery slips... | [summary](meetings/2026-10-19-partial-deliveries-and-demo-scheduling.md)
