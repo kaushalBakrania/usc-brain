@@ -37,6 +37,13 @@
 - Keywords: a column in the master catalog (Deborah's 'go to the right') proposed for a generic name like instant noodles. [src: 2026-09-14-price-rule-keywords-pack-unit-review L57-63]
 - Master file / master catalog: the item list with prices that invoice lines feed. [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L67, L88]
 - Invoice uploader / invoice update: the screen where staff upload and correct vendor invoices. [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L67, L69]
+- Historical quotation: a price source taken from earlier quotes, shown with the date it was made. [src: 2026-09-22-quotation-picker-catalog-approval-returns L220, L232]
+- Vendor invoice (as a price source): a price taken from a bought and invoiced item, treated as accurate. [src: 2026-09-22-quotation-picker-catalog-approval-returns L220-223]
+- Cost unit switch: the case, pound, pack, kg selector on a quote line that changes the price shown. [src: 2026-09-22-quotation-picker-catalog-approval-returns L31-33, L92]
+- Pending review: the state of an item added from a quote while it waits for admin approval. [src: 2026-09-22-quotation-picker-catalog-approval-returns L180]
+- Priceless quote: a quote version without prices, where items are picked by category. [src: 2026-09-22-quotation-picker-catalog-approval-returns L279]
+- Money only return: a return for goods that were never received, so only money is credited. [src: 2026-09-22-quotation-picker-catalog-approval-returns L335]
+- QA: Agility's test copy of the app where changes are shown before release. [src: 2026-09-22-quotation-picker-catalog-approval-returns L316]
 
 ## USC terms
 - Assorted yoghurt, assorted cookies: items ordered without flavour; the supplier mixes flavours. [src: 2026-08-03-vendor-invoice-price-list-demo L151-153, L158, L164]
@@ -57,6 +64,8 @@
 - Monthly price list: standard price list USC loads each month and uses for quotes (named with 'Dylan' in the transcript, unclear who) [src: 2026-09-14-bug-review-bills-returns-pricing L215, L219]
 - DNM: supplier whose monthly price list covers vegetables (spelling as in transcript). [src: 2026-09-14-price-rule-keywords-pack-unit-review L13-15]
 - Case packaging: how many packs in a case and their size, for example 12 by 400 gram. [src: 2026-09-14-price-rule-keywords-pack-unit-review L82]
+- Hardware quotes: quotes with many items where the ship buys only a fraction. [src: 2026-09-22-quotation-picker-catalog-approval-returns L195]
+- Streaky bacon: example item used in the demo (the transcript also writes it as 'tricky bacon'). [src: 2026-09-22-quotation-picker-catalog-approval-returns L65]
 
 ## Suppliers
 - LJ Williams: supplies yoghurt (transcript also reads "LG" at L164). [src: 2026-08-03-vendor-invoice-price-list-demo L147, L153, L164]
@@ -76,6 +85,7 @@
 - Deal Foods Enterprises: vendor wrongly shown on an invoice instead of the correct seafood vendor. [src: 2026-09-14-price-rule-keywords-pack-unit-review L111-119]
 - Fun men chicken: a brand of instant noodles used as the example; ramen is another brand of the same product. [src: 2026-09-14-price-rule-keywords-pack-unit-review L17, L55-57]
 - Guy and Gordon (as transcribed): supplier named for the plain ripple cups sold by the pack. [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L169-173]
+- Price Smart: a supplier whose bills carry product codes and are the main bill type still to work on. [src: 2026-09-22-quotation-picker-catalog-approval-returns L365]
 
 ## Vessels and ports
 - Corn ship: vessel name read as a bill line, spelled 'count ship', 'can't ship' and 'conship' elsewhere in the transcript [src: 2026-09-14-bug-review-bills-returns-pricing L127, L131, L188, L192]

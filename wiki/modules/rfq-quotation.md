@@ -25,6 +25,18 @@
 - Today the app compares update dates and picks the cheaper price when the gap is small. Preet says it can be changed to always use the latest date. [src: 2026-09-14-price-rule-keywords-pack-unit-review L34]
 - Staff sometimes call suppliers to confirm stock and lose out when the cheapest one is out. [src: 2026-09-14-price-rule-keywords-pack-unit-review L76]
 - Kaushal says RFQs ask for cases or packs and are priced per case. Deborah says ships can also ask for pieces and KG. [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L194-195]
+- D-036 2026-09-22 The supplier column and the catalog icon dropdown on the quote line are merged into one dropdown. [src: 2026-09-22-quotation-picker-catalog-approval-returns L275-277]
+- D-037 2026-09-22 The ship's item name and the requested quantity from the RFQ stay as received. A catalog pick no longer overwrites the name. [src: 2026-09-22-quotation-picker-catalog-approval-returns L249]
+- D-040 2026-09-22 Category and subcategory are removed from the merged dropdown and the needed fields are added. Deborah said they are not needed there. [src: 2026-09-22-quotation-picker-catalog-approval-returns L279, L302]
+- D-041 2026-09-22 The number of price options stays next to the item so users can see how many options exist. [src: 2026-09-22-quotation-picker-catalog-approval-returns L282]
+- On a quote line the cost unit can be switched between case, kg, pound and pack, and the price changes with it. [src: 2026-09-22-quotation-picker-catalog-approval-returns L33]
+- Today picking a catalog item replaces the item description on the line. [src: 2026-09-22-quotation-picker-catalog-approval-returns L39]
+- The catalog icon dropdown on the line has no supplier. [src: 2026-09-22-quotation-picker-catalog-approval-returns L298]
+- The supplier dropdown has no case, pound and kg switch like the catalog icon dropdown has. [src: 2026-09-22-quotation-picker-catalog-approval-returns L88]
+- The item view shows the cost price with VAT and whether VAT applies. Deborah used a missing VAT mark to spot a data entry error. [src: 2026-09-22-quotation-picker-catalog-approval-returns L79]
+- A line with no catalog match currently shows 'no item found'. [src: 2026-09-22-quotation-picker-catalog-approval-returns L155]
+- A quote in review gets its status changed to finalized or rejected, and at that point the prices used are captured to history. [src: 2026-09-22-quotation-picker-catalog-approval-returns L118]
+- The chosen option on the quote is saved on the quote (Kaushal confirming Deborah's tick explanation). [src: 2026-09-22-quotation-picker-catalog-approval-returns L109]
 
 ## Requirements
 - R-008 The client sees description, unit of measure, quantity, unit price, extension and remarks. Staff also see source (which supplier's price) and last updated. (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L281-295]
@@ -35,6 +47,13 @@
 - R-055 USC loads an updated monthly price list into the system and quotes use it. (first raised 2026-09-14, last 2026-09-14, 1 meeting) [src: 2026-09-14-bug-review-bills-returns-pricing L222]
 - R-056 The most recent price should be treated as the most accurate price for quoting. (first raised 2026-09-14, last 2026-09-14, 1 meeting) [src: 2026-09-14-price-rule-keywords-pack-unit-review L52]
 - R-057 When a supplier price rises, USC wants to keep quoting on the higher price rather than drop and take a loss. (first raised 2026-09-14, last 2026-09-14, 1 meeting) [src: 2026-09-14-price-rule-keywords-pack-unit-review L10-12]
+- R-070 JP needs a column on the quote line showing the pack size and case size when the cost unit is kg, pound or pack. (first raised 2026-09-22, last 2026-09-22, 1 meeting) [src: 2026-09-22-quotation-picker-catalog-approval-returns L33]
+- R-071 Choosing a catalog item must replace only the price, not the vessel's item description. (first raised 2026-09-22, last 2026-09-22, 1 meeting) [src: 2026-09-22-quotation-picker-catalog-approval-returns L41]
+- R-072 The item dropdown must show packaging (for example 24 by 200 g versus 3 by 2 kg) and the supplier next to each price option, with the case, pound and kg switch. (first raised 2026-09-22, last 2026-09-22, 1 meeting) [src: 2026-09-22-quotation-picker-catalog-approval-returns L75, L266]
+- R-073 The chosen packaging, price and supplier are saved on the quote when it is sent and carry to the purchase order unchanged. (first raised 2026-09-22, last 2026-09-22, 1 meeting) [src: 2026-09-22-quotation-picker-catalog-approval-returns L106]
+- R-074 Staff can enter a price and size by hand on a quote line (for example a phone price). It is flagged as manual, saved for that quote, and does not update the master catalog until the item is bought. (first raised 2026-09-22, last 2026-09-22, 1 meeting) [src: 2026-09-22-quotation-picker-catalog-approval-returns L141-143]
+- R-076 A new item waiting for admin approval must not stop the quote from going out. (first raised 2026-09-22, last 2026-09-22, 1 meeting) [src: 2026-09-22-quotation-picker-catalog-approval-returns L185]
+- R-079 Category grouping must stay usable when building a priceless quote version (for example all cold cuts shown together to choose from). (first raised 2026-09-22, last 2026-09-22, 1 meeting) [src: 2026-09-22-quotation-picker-catalog-approval-returns L279]
 
 ## Open
 - Q-004 OPEN Client export versus internal view. Q-005 OPEN Missing remark. P-004, P-005 OPEN. See [open.md](../open.md).
@@ -42,8 +61,13 @@
 - P-035 Enter more vendor invoices and test a small RFQ between today and tomorrow. (status in open.md)
 - Q-023 Which price should be used for the same item from several suppliers: always the latest, or the cheaper one when update dates are close? Preet will try approaches and report back. (status in open.md)
 - P-048 Try two or three different approaches to the price selection rule and report back to Deborah. (status in open.md)
+- P-059 Add the pack and case size column to the quote item picker. (status in open.md)
+- P-060 Stop overwriting the ship's item name. Keep the RFQ name and requested quantity. (status in open.md)
+- P-061 Add packaging and the supplier to the merged item dropdown. (status in open.md)
+- P-063 Think about the single choice place in the item dropdown, update QA and show USC. (status in open.md)
 
 ## History
+- 2026-09-22 D-036 agreed: The supplier column and the catalog icon dropdown on the quote line are merged into one dropdown. [src: 2026-09-22-quotation-picker-catalog-approval-returns L275-277] D-037 agreed: The ship's item name and the requested quantity from the RFQ stay as received. A catalog pick no longer overwrites the ... [src: 2026-09-22-quotation-picker-catalog-approval-returns L249] D-040 agreed: Category and subcategory are removed from the merged dropdown and the needed fields are added. Deborah said they are no... [src: 2026-09-22-quotation-picker-catalog-approval-returns L279, L302] D-041 agreed: The number of price options stays next to the item so users can see how many options exist. [src: 2026-09-22-quotation-picker-catalog-approval-returns L282] R-070 raised: JP needs a column on the quote line showing the pack size and case size when the cost unit is kg, pound or pa... R-071 raised: Choosing a catalog item must replace only the price, not the vessel's item description. R-072 raised: The item dropdown must show packaging (for example 24 by 200 g versus 3 by 2 kg) and the supplier next to eac... R-073 raised: The chosen packaging, price and supplier are saved on the quote when it is sent and carry to the purchase ord... R-074 raised: Staff can enter a price and size by hand on a quote line (for example a phone price). It is flagged as manual... R-076 raised: A new item waiting for admin approval must not stop the quote from going out. R-079 raised: Category grouping must stay usable when building a priceless quote version (for example all cold cuts shown t...
 - 2026-09-14 D-028 agreed: Quotes for vegetables from DNM use the last updated price, not the cheaper one. A newly uploaded price list replaces th... [src: 2026-09-14-price-rule-keywords-pack-unit-review L19-20] D-029 agreed: When several brands share one keyword, the quote uses the last updated price rather than the cheapest. Deborah agreed w... [src: 2026-09-14-price-rule-keywords-pack-unit-review L68-71] R-056 raised: The most recent price should be treated as the most accurate price for quoting. R-057 raised: When a supplier price rises, USC wants to keep quoting on the higher price rather than drop and take a loss. Q-023 opened: Which price should be used for the same item from several suppliers: always the latest, or the cheaper one wh...
 - 2026-09-14 D-027 agreed: Quotes for produce use the monthly price list, not the latest bill price. Bill prices of produce are still kept in the ... [src: 2026-09-14-bug-review-bills-returns-pricing L213, L219] R-055 raised: USC loads an updated monthly price list into the system and quotes use it.
 - 2026-09-07 R-042 raised: When a client asks for whole cases, the quote uses the case price.

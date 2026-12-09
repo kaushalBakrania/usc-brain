@@ -20,14 +20,17 @@
 - R-029 The client PO number must appear on the client invoice. (first raised 2026-09-04, last 2026-09-04, 1 meeting) [src: 2026-09-04-case-counts-po-linking-shipserv L196]
 - R-030 Several client POs for the same vessel, client and delivery date each need their own separate invoice. (first raised 2026-09-04, last 2026-09-04, 1 meeting) [src: 2026-09-04-case-counts-po-linking-shipserv L184]
 - R-033 Additional items after an invoice is shipped should be billable as a separate invoice under the same PO. (first raised 2026-09-04, last 2026-09-04, 1 meeting) [src: 2026-09-04-case-counts-po-linking-shipserv L206]
+- R-081 JP wants the USC logo on the generated documents (inferred: quotations and client invoices). (first raised 2026-09-22, last 2026-09-22, 1 meeting) [src: 2026-09-22-quotation-picker-catalog-approval-returns L382]
 
 ## Open
 - Q-002 OPEN How vendor invoice assignment shows in client invoice quantities. See [open.md](../open.md).
 - P-002 OPEN Build the stock-or-purchase prompt (D-003). P-003 OPEN Ayushi to explain tomorrow.
 - Q-006 Can the client invoice change a line stored by case into kg? Kaushal was not sure, then said as he understands it charging per kg works when units per case and unit size exist. (status in open.md)
 - P-011 Check whether the client invoice can change a case line into kg. (status in open.md)
+- P-067 Show Agility USC's standard client invoice with items so the format can be built. (status in open.md)
 
 ## History
+- 2026-09-22 R-081 raised: JP wants the USC logo on the generated documents (inferred: quotations and client invoices).
 - 2026-09-04 R-029 raised: The client PO number must appear on the client invoice. R-030 raised: Several client POs for the same vessel, client and delivery date each need their own separate invoice. R-033 raised: Additional items after an invoice is shipped should be billable as a separate invoice under the same PO.
 - 2026-08-31 R-025 raised: The box count per line must reach the client invoice and packing list so stock staff can pull the boxes for e...
 - 2026-08-20 R-013 raised: Clients are billed in kg: pull part of a stock line (70 kg of 100 kg) into the client invoice and keep the ba... R-017 raised: Description notes such as 24 boxes should carry through to the client invoice to help packers and the vessel. Q-006 opened: Can the client invoice change a line stored by case into kg? Kaushal was not sure, then said as he understand...

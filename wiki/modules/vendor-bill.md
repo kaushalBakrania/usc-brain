@@ -49,6 +49,10 @@
 - A wrong units per case still passes the match check, because invoice totals match but the per-pack price is wrong. [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L97]
 - Kaushal says VAT of 12.5 is also added automatically (unit not stated). [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L106]
 - Deborah suspects an item went missing from the master file because she entered an earlier-dated invoice after a later one. [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L201-203]
+- The vendor invoice review screen with boxes to check before saving is in place and Deborah praised it. [src: 2026-09-22-quotation-picker-catalog-approval-returns L319]
+- Credit notes for vendors are added to the system. [src: 2026-09-22-quotation-picker-catalog-approval-returns L331]
+- Photos or PDFs can be ordered and made into one invoice PDF in the system, and all pages are calculated as one invoice. [src: 2026-09-22-quotation-picker-catalog-approval-returns L396]
+- Price Smart bills carry product codes and are the main vendor bill type left to work on. [src: 2026-09-22-quotation-picker-catalog-approval-returns L365]
 
 ## Requirements
 - R-003 USC wants vendor invoices linked to client invoice numbers (U0001 and up), shown both ways, so it can see where a purchase went. (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L65-70, L130-134]
@@ -82,8 +86,11 @@
 - P-052 Try the PriceSmart bill Deborah mentioned on Agility's side tomorrow. (status in open.md)
 - P-053 Upload a bill (words garbled in the transcript) and show it at tomorrow's meeting. (status in open.md)
 - P-054 Push the latest build to production on Friday morning, with the fixes discussed. (status in open.md)
+- Q-029 Deborah raised a concern about long multi-page invoices (a store named 'Massey stores' in the transcript). The sentence is garbled and cut off by the goodbyes, and no answer was given. (status in open.md)
+- P-066 Send Agility sample Price Smart invoices and the quotes. (status in open.md)
 
 ## History
+- 2026-09-22 Q-029 opened: Deborah raised a concern about long multi-page invoices (a store named 'Massey stores' in the transcript). Th...
 - 2026-09-17 D-031 agreed: After confirm and sync, staff can edit invoice fields that do not change prices (date, name, invoice number, email, add... [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L76-79] R-063 raised: Staff must be able to correct non-price details (name, invoice number, item description) from the invoice upd...
 - 2026-09-14 D-030 agreed: The vendor name on a vendor invoice will come from the registered Vendor list, not the extracted name. [src: 2026-09-14-price-rule-keywords-pack-unit-review L123-125] Q-024 opened: Why did the system say an invoice number already existed when the invoice dates were different? Is it a bug?
 - 2026-09-14 R-050 raised: Header totals at the top right of a vendor bill should be the figures printed on the bill. R-052 raised: PriceSmart bills need their item codes matched to descriptions and packaging, so these items and codes must b... Q-021 opened: Can Agility connect to the PriceSmart website so a code on a bill pulls its full description?

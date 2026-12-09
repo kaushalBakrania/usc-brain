@@ -36,6 +36,11 @@
 - USC gave Agility an Excel list of the items bought at PriceSmart in the last two months. Deborah expects 10 to 15 missing items to be entered manually. [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L235-237]
 - PriceSmart carries items such as whole chicken and beef that USC does not buy there. [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L244]
 - Preet says PriceSmart has a public API. [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L220]
+- D-038 2026-09-22 Items added from a quote line wait in pending review. Anything that affects a price or adds to the master catalog is reviewed by an admin first. [src: 2026-09-22-quotation-picker-catalog-approval-returns L180, L198]
+- D-039 2026-09-22 One master catalog, not a separate quotes section. Each price shows its source (historical quotation or vendor invoice) and its date. [src: 2026-09-22-quotation-picker-catalog-approval-returns L220]
+- Historical quote rows pulled from invoices often lack case packaging, price and supplier, per Kaushal. [src: 2026-09-22-quotation-picker-catalog-approval-returns L50]
+- Price rows show their source and a date, for example a historical quotation made on a given day. [src: 2026-09-22-quotation-picker-catalog-approval-returns L232]
+- A quote item with no catalog match always gets a fuzzy match suggestion. [src: 2026-09-22-quotation-picker-catalog-approval-returns L272]
 
 ## Requirements
 - R-001 Assorted items are one item in stock, on the client invoice and in the generator, even though supplier lines carry flavours (example: 10 vanilla, 10 chocolate, 5 other = 30 packs shown as one line). (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L149-153, L158-160]
@@ -51,6 +56,8 @@
 - R-064 Staff need a pack price reference so they notice when a pack price is wrong even though bill totals match. (first raised 2026-09-17, last 2026-09-17, 1 meeting) [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L97]
 - R-067 PriceSmart prices should come from the uploaded bills into the master catalog. (first raised 2026-09-17, last 2026-09-17, 1 meeting) [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L231]
 - R-068 Deborah wants the PriceSmart item code kept against the item for when it is bought again. The wording is garbled. (first raised 2026-09-17, last 2026-09-17, 1 meeting) [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L237]
+- R-077 The master catalog must be as accurate as possible. Deborah says this is the most important thing. (first raised 2026-09-22, last 2026-09-22, 1 meeting) [src: 2026-09-22-quotation-picker-catalog-approval-returns L237]
+- R-078 A catalog price that came from a quote should be replaced by the real price once the purchase invoice is uploaded (Deborah, with 'probably'). (first raised 2026-09-22, last 2026-09-22, 1 meeting) [src: 2026-09-22-quotation-picker-catalog-approval-returns L241]
 
 ## Open
 - Q-003 OPEN How to build assorted items. P-001 OPEN Agility plan due 2026-08-04. See [open.md](../open.md).
@@ -66,8 +73,11 @@
 - P-051 Add the case column Deborah asked for. (status in open.md)
 - P-056 Make item memory store the latest price per unit and per pack, to flag large price differences at sync. (status in open.md)
 - P-057 Build an API flow that fetches prices for certain items from PriceSmart and adds them to the catalog with the keyword price mark. (status in open.md)
+- Q-028 Kaushal asked whether to remove the historical quote data pulled from the invoices USC gave, because it is not clean enough. No answer was given in the meeting. (status in open.md)
+- P-062 Add a button on the quote line to add a new item to the master catalog, which goes to an admin for approval. (status in open.md)
 
 ## History
+- 2026-09-22 D-038 agreed: Items added from a quote line wait in pending review. Anything that affects a price or adds to the master catalog is re... [src: 2026-09-22-quotation-picker-catalog-approval-returns L180, L198] D-039 agreed: One master catalog, not a separate quotes section. Each price shows its source (historical quotation or vendor invoice)... [src: 2026-09-22-quotation-picker-catalog-approval-returns L220] R-077 raised: The master catalog must be as accurate as possible. Deborah says this is the most important thing. R-078 raised: A catalog price that came from a quote should be replaced by the real price once the purchase invoice is uplo... Q-028 opened: Kaushal asked whether to remove the historical quote data pulled from the invoices USC gave, because it is no...
 - 2026-09-17 D-032 agreed: No pack price column is added to the vendor screen. Item memory instead stores the latest price per unit size and per p... [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L126-130] D-035 agreed: PriceSmart prices come from vendor invoices, not fetched on each RFQ. Agility only maps the PriceSmart item code and de... [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L244-248] R-064 raised: Staff need a pack price reference so they notice when a pack price is wrong even though bill totals match. R-067 raised: PriceSmart prices should come from the uploaded bills into the master catalog. R-068 raised: Deborah wants the PriceSmart item code kept against the item for when it is bought again. The wording is garb...
 - 2026-09-14 R-058 raised: A generic keyword (for example instant noodles) should group different brands and packs of the same product. R-059 raised: If a vendor's monthly prices are unchanged, USC wants to keep the current price list for the next month witho...
 - 2026-09-14 R-053 raised: Show packaging in the master catalogue so users do not open each item. Q-022 opened: For a non produce item such as ketchup, does a bill or return slip update the item price? Preet asked for wat...

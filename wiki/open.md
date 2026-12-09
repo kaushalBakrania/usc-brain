@@ -28,6 +28,8 @@
 - Q-025 2026-09-14 OPEN Can the system alert Deborah to check the master file when a vendor invoice lacks proper case packaging? No answer was given. Asked by Deborah. [src: 2026-09-14-price-rule-keywords-pack-unit-review L162]
 - Q-026 2026-09-17 OPEN Whether a case of plain ripple cups is 20 packs of 25 is not confirmed. Deborah says she is not 100% sure, then later states it as 20 by 25. Asked by Deborah. [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L169]
 - Q-027 2026-09-17 OPEN How can a new finding be connected to the bug report it relates to? Kaushal's answer at L266 is garbled. Asked by Deborah. [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L265]
+- Q-028 2026-09-22 OPEN Kaushal asked whether to remove the historical quote data pulled from the invoices USC gave, because it is not clean enough. No answer was given in the meeting. Asked by Kaushal Bakrania. [src: 2026-09-22-quotation-picker-catalog-approval-returns L48-50]
+- Q-029 2026-09-22 OPEN Deborah raised a concern about long multi-page invoices (a store named 'Massey stores' in the transcript). The sentence is garbled and cut off by the goodbyes, and no answer was given. Asked by Deborah. [src: 2026-09-22-quotation-picker-catalog-approval-returns L401]
 
 ## Promises: Agility owes USC
 - P-001 2026-08-03 Agility to USC: plan for assorted items, tomorrow (2026-08-04). Kaushal. OPEN [src: 2026-08-03-vendor-invoice-price-list-demo L167-169]
@@ -63,7 +65,7 @@
 - P-039 2026-09-08 Agility to USC: Kaushal Bakrania: Keep building confirm order, vendor purchase order and client invoices (he also says 'four modules') while Deborah tests for about a week. OPEN [src: 2026-09-08-master-catalog-vegetables-pack-conversions L293]
 - P-045 2026-09-14 Agility to USC: Kaushal Bakrania: Upload the fixes for the reported bugs to the production system. OPEN [src: 2026-09-14-bug-review-bills-returns-pricing L175]
 - P-046 2026-09-14 Agility to USC: Preet Dave: Add comments on bug entries so USC can read replies on the bug page (stated as planned). OPEN [src: 2026-09-14-bug-review-bills-returns-pricing L18]
-- P-047 2026-09-14 Agility to USC: Kaushal Bakrania: A return receipt gives a credit in accounts payable (Kaushal said 'a credit note or something'). OPEN [src: 2026-09-14-bug-review-bills-returns-pricing L205]
+- P-047 2026-09-14 Agility to USC: Kaushal Bakrania: A return receipt gives a credit in accounts payable (Kaushal said 'a credit note or something'). DONE 2026-09-22 [src: 2026-09-14-bug-review-bills-returns-pricing L205; 2026-09-22-quotation-picker-catalog-approval-returns L331]
 - P-048 2026-09-14 Agility to USC: Preet Dave: Try two or three different approaches to the price selection rule and report back to Deborah. OPEN [src: 2026-09-14-price-rule-keywords-pack-unit-review L48]
 - P-049 2026-09-14 Agility to USC: Kaushal Bakrania: Fix the bugs Deborah listed, look into the duplicate invoice number case, and go through them one by one tomorrow. Due 2026-09-15. OPEN [src: 2026-09-14-price-rule-keywords-pack-unit-review L137, L219]
 - P-050 2026-09-14 Agility to USC: Kaushal Bakrania: Fix the bug so the vendor name comes from the registered Vendor list. OPEN [src: 2026-09-14-price-rule-keywords-pack-unit-review L123]
@@ -73,6 +75,13 @@
 - P-055 2026-09-17 Agility to USC: Kaushal Bakrania: Tell USC when the latest build is pushed so they can check over the weekend. OPEN [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L256]
 - P-056 2026-09-17 Agility to USC: Kaushal Bakrania: Make item memory store the latest price per unit and per pack, to flag large price differences at sync. OPEN [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L116]
 - P-057 2026-09-17 Agility to USC: Preet Dave: Build an API flow that fetches prices for certain items from PriceSmart and adds them to the catalog with the keyword price mark. OPEN [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L250]
+- P-059 2026-09-22 Agility to USC: Kaushal Bakrania: Add the pack and case size column to the quote item picker. OPEN [src: 2026-09-22-quotation-picker-catalog-approval-returns L36]
+- P-060 2026-09-22 Agility to USC: Kaushal Bakrania: Stop overwriting the ship's item name. Keep the RFQ name and requested quantity. OPEN [src: 2026-09-22-quotation-picker-catalog-approval-returns L249]
+- P-061 2026-09-22 Agility to USC: Kaushal Bakrania: Add packaging and the supplier to the merged item dropdown. OPEN [src: 2026-09-22-quotation-picker-catalog-approval-returns L287]
+- P-062 2026-09-22 Agility to USC: Kaushal Bakrania: Add a button on the quote line to add a new item to the master catalog, which goes to an admin for approval. OPEN [src: 2026-09-22-quotation-picker-catalog-approval-returns L172-174]
+- P-063 2026-09-22 Agility to USC: Kaushal Bakrania: Think about the single choice place in the item dropdown, update QA and show USC. OPEN [src: 2026-09-22-quotation-picker-catalog-approval-returns L316]
+- P-064 2026-09-22 Agility to USC: Kaushal Bakrania: Put the return reason on the exported credit note PDF. OPEN [src: 2026-09-22-quotation-picker-catalog-approval-returns L333]
+- P-065 2026-09-22 Agility to USC: Kaushal Bakrania: Give USC a demo and documents on using each module once the functions are done. OPEN [src: 2026-09-22-quotation-picker-catalog-approval-returns L339]
 
 ## Promises: USC owes Agility
 - P-008 2026-08-03 USC to Agility: Deborah to use the vendor invoice module for two or three days and send any additions. OPEN [src: 2026-08-03-vendor-invoice-price-list-demo L174-175]
@@ -90,3 +99,5 @@
 - P-044 2026-09-14 USC to Agility: Deborah: Send the file of PriceSmart item codes so Agility can upload it. Due 2026-09-14. OPEN [src: 2026-09-14-bug-review-bills-returns-pricing L152]
 - P-053 2026-09-14 USC to Agility: Deborah: Upload a bill (words garbled in the transcript) and show it at tomorrow's meeting. Due 2026-09-15. OPEN [src: 2026-09-14-price-rule-keywords-pack-unit-review L222]
 - P-058 2026-09-17 USC to Agility: Deborah: Upload invoices on the new build and try it out. OPEN [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L253]
+- P-066 2026-09-22 USC to Agility: Deborah: Send Agility sample Price Smart invoices and the quotes. OPEN [src: 2026-09-22-quotation-picker-catalog-approval-returns L399]
+- P-067 2026-09-22 USC to Agility: Deborah: Show Agility USC's standard client invoice with items so the format can be built. OPEN [src: 2026-09-22-quotation-picker-catalog-approval-returns L380]
