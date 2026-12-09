@@ -52,6 +52,7 @@
 - A per kg price entered first can later be turned into a pack quote by adding a conversion in the master catalog. [src: 2026-09-24-quotation-price-vat-bill-status L403-404]
 - For sugar, 100 pieces of 1 kg with a 25 kg case pack shows as 4 cases. [src: 2026-09-25-vendor-invoice-quotation-demo-review L142]
 - With a 2 kg pack, 100 pieces become 200 kg. [src: 2026-09-25-vendor-invoice-quotation-demo-review L169]
+- USC puts pack size in the invoice description so the crew can check goods, for example bags of 10 pounds. [src: 2026-10-13-client-invoice-feedback-confirm-test L314]
 
 ## Requirements
 - R-014 The system should calculate the per kg price itself when the line is entered in kg, instead of staff dividing by hand. (first raised 2026-08-20, last 2026-08-20, 1 meeting) [src: 2026-08-20-vendor-bill-units-per-case-review L183]

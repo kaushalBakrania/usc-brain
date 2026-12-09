@@ -34,6 +34,7 @@
 - P-111 Send the list of wanted changes for each screen, entered in the report-a-bug screen, as soon as possible. (status in open.md)
 - P-112 Take about one hour to list what he wants to see on each screen. (status in open.md)
 - P-114 Test with two or three items built from real vendor invoices, as JP asked. (status in open.md)
+- P-120 Finish the changes by Friday and tell Deborah on WhatsApp whether the full flow call is Friday or Monday. (status in open.md)
 
 ## History
 - 2026-10-12 D-064 agreed: Change requests beyond the list Kaushal noted today go in through the report-a-bug screen. [src: 2026-10-12-test-quote-po-client-invoice-review L589-590]

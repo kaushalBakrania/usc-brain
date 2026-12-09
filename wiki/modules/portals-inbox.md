@@ -7,6 +7,7 @@
 - ShipServ emails arrive but no RFQs from it are generated in the system. [src: 2026-09-04-case-counts-po-linking-shipserv L517]
 - JP says Trade Business is an efficiency tool, separate from ShipServ's post-delivery charge checks. [src: 2026-09-04-case-counts-po-linking-shipserv L532]
 - ShipServ notifications are currently seen only inside ShipServ; Agility is speaking with the ShipServ team about bringing them into the inbox. [src: 2026-09-07-master-catalogue-case-pricing-review L202]
+- An RFQ emailed to the sales mailbox appeared in the Tidal inbox with a notification within about two minutes. [src: 2026-10-13-client-invoice-feedback-confirm-test L161]
 
 ## Requirements
 

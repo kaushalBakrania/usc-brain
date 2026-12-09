@@ -1,12 +1,12 @@
-Next IDs: D-065 R-128 Q-045 P-115
+Next IDs: D-070 R-144 Q-048 P-122
 
 # Index
 
 ## Core pages
 - [overview.md](overview.md): current state of the project, one line per module and the top open issues.
 - [calendar.md](calendar.md): every meeting by month, newest first.
-- [decisions.md](decisions.md): every decision, grouped by module (D-001 to D-064).
-- [open.md](open.md): open questions and promises both ways (Q-001 to Q-044, P-001 to P-114).
+- [decisions.md](decisions.md): every decision, grouped by module (D-001 to D-069).
+- [open.md](open.md): open questions and promises both ways (Q-001 to Q-047, P-001 to P-121).
 - [people.md](people.md): everyone who speaks, side, role, speaker-label aliases.
 - [glossary.md](glossary.md): USC terms, product terms, supplier names.
 - [log.md](log.md): append-only list of operations.
@@ -28,6 +28,7 @@ Next IDs: D-065 R-128 Q-045 P-115
 - [meetings/2026-09-30-price-list-credit-notes-rfq-walkthrough.md](meetings/2026-09-30-price-list-credit-notes-rfq-walkthrough.md): Price list load, credit notes and RFQ check
 - [meetings/2026-10-05-live-rfq-ifs-pricing-plan.md](meetings/2026-10-05-live-rfq-ifs-pricing-plan.md): Live RFQ test, IFS pricing and Friday plan
 - [meetings/2026-10-12-test-quote-po-client-invoice-review.md](meetings/2026-10-12-test-quote-po-client-invoice-review.md): Test quote, PO and client invoice walkthrough
+- [meetings/2026-10-13-client-invoice-feedback-confirm-test.md](meetings/2026-10-13-client-invoice-feedback-confirm-test.md): Client invoice feedback and confirmed order test
 
 ## Modules
 - [modules/vendor-bill.md](modules/vendor-bill.md): vendor invoice upload, allocation to inventory or vessel, links to client invoices.
@@ -50,6 +51,8 @@ Next IDs: D-065 R-128 Q-045 P-115
 - [modules/reports.md](modules/reports.md): created 2026-09-14.
 - [modules/bug-reporting.md](modules/bug-reporting.md): created 2026-09-17.
 - [modules/accounts-payable.md](modules/accounts-payable.md): created 2026-09-30.
+- [modules/order-workspace.md](modules/order-workspace.md): created 2026-10-13.
+- [modules/delivery-slip.md](modules/delivery-slip.md): created 2026-10-13.
 
 ## Specs and prep
 - None yet.

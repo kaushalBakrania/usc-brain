@@ -74,6 +74,7 @@
 - A quote line shows the quantity asked and the quantity offered, for example 18 bottles asked and 18 pieces offered. [src: 2026-10-12-test-quote-po-client-invoice-review L307]
 - An item can be added to a quote with a unit, and a fetch price button gets the price. [src: 2026-10-12-test-quote-po-client-invoice-review L319]
 - The markup applies automatically on a quote, and a custom expense can be entered; Deborah set it at 175 in the test. [src: 2026-10-12-test-quote-po-client-invoice-review L324]
+- The email the system sends with a quote reads like a quote for a request, which confused Deborah when she tested as a client. [src: 2026-10-13-client-invoice-feedback-confirm-test L174]
 
 ## Requirements
 - R-008 The client sees description, unit of measure, quantity, unit price, extension and remarks. Staff also see source (which supplier's price) and last updated. (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L281-295]

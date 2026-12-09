@@ -57,6 +57,9 @@
 - Crawl: the step where the AI reads the whole RFQ email before the quote is made; about 6 to 7 minutes. [src: 2026-10-12-test-quote-po-client-invoice-review L32-36]
 - Confirm order: the client's order after a quote; created from the client email or by hand. [src: 2026-10-12-test-quote-po-client-invoice-review L333-337]
 - Vendor 1, 2, 3: vendor price columns on the client invoice, one per PO vendor. [src: 2026-10-12-test-quote-po-client-invoice-review L482-485]
+- Client remarks: the remarks on the quote that the client sees. Deborah first read the field as internal. [src: 2026-10-13-client-invoice-feedback-confirm-test L52, L212]
+- Inbox: the Tidal screen where RFQ emails arrive. [src: 2026-10-13-client-invoice-feedback-confirm-test L148]
+- Confirmed orders: the Tidal list where an order should appear once the client confirms a quote. [src: 2026-10-13-client-invoice-feedback-confirm-test L159]
 
 ## USC terms
 - Assorted yoghurt, assorted cookies: items ordered without flavour; the supplier mixes flavours. [src: 2026-08-03-vendor-invoice-price-list-demo L151-153, L158, L164]
@@ -93,6 +96,10 @@
 - Fixed prices: the prices USC gave IFS on its price list (L202-204) [src: 2026-10-05-live-rfq-ifs-pricing-plan L202-204]
 - FZ and DF: shorthand for frozen used on ships' lists. [src: 2026-10-12-test-quote-po-client-invoice-review L185]
 - Packing list remarks: where Deborah tells a vendor mixed pack sizes for one line. [src: 2026-10-12-test-quote-po-client-invoice-review L214]
+- Disbursement: money the local agent collects from the foreign owner and passes to USC. [src: 2026-10-13-client-invoice-feedback-confirm-test L272]
+- Balance carried forward and brought forward: running totals at the end and start of invoice pages, checked back in the ship owner's office. [src: 2026-10-13-client-invoice-feedback-confirm-test L302]
+- Owner and local agent: the foreign owner company may pay, or the Trinidad local agent may pay, so the bill-to differs. [src: 2026-10-13-client-invoice-feedback-confirm-test L258-264]
+- Navarro (also heard as Novaro): local agent in Trinidad who forwards the foreign owner's RFQ to USC. Spelling garbled. [src: 2026-10-13-client-invoice-feedback-confirm-test L275-281]
 
 ## Suppliers
 - LJ Williams: supplies yoghurt (transcript also reads "LG" at L164). [src: 2026-08-03-vendor-invoice-price-list-demo L147, L153, L164]
@@ -126,3 +133,4 @@
 - Corn ship: vessel name read as a bill line, spelled 'count ship', 'can't ship' and 'conship' elsewhere in the transcript [src: 2026-09-14-bug-review-bills-returns-pricing L127, L131, L188, L192]
 - Hulk: vessel name as transcribed; JP's RFQs for it went to the error section. [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L155]
 - ABC vessel: placeholder vessel name Deborah used as an example. [src: 2026-10-12-test-quote-po-client-invoice-review L434]
+- Pacific Star: vessel in the demo order, heard as MV Pacific store and FV Pacific Star. [src: 2026-10-13-client-invoice-feedback-confirm-test L106, L112]

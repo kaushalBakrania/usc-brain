@@ -9,6 +9,7 @@
 - The PO line kept the client's 45 kg wording from the RFQ. [src: 2026-10-12-test-quote-po-client-invoice-review L255]
 - The vendor Camacho sells flour in several sizes, so a PO line must say how many bags of which size. [src: 2026-10-12-test-quote-po-client-invoice-review L230]
 - PO remarks exist per line only, not for the whole PO. [src: 2026-10-12-test-quote-po-client-invoice-review L446]
+- Kaushal says a PO was generated from yesterday's test quotation. [src: 2026-10-13-client-invoice-feedback-confirm-test L137]
 
 ## Requirements
 - R-026 On a PO, pre-packed goods such as macaroni need the pack size so the vendor sends the right size. (first raised 2026-08-31, last 2026-08-31, 1 meeting) [src: 2026-08-31-vendor-invoice-units-meat-boxes L445]

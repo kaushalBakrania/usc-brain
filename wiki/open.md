@@ -45,6 +45,9 @@
 - Q-042 2026-10-12 OPEN How should purchases from small suppliers that give no bill be recorded? Deborah floated creating bills by hand on USC's side and did not settle it. Asked by Deborah. [src: 2026-10-12-test-quote-po-client-invoice-review L420]
 - Q-043 2026-10-12 OPEN Should the price-change alert threshold differ by category, since some items such as meat change price often? Asked by Kaushal Bakrania. [src: 2026-10-12-test-quote-po-client-invoice-review L169]
 - Q-044 2026-10-12 OPEN Does the client invoice cost price come from the master catalog or from the vendor invoices Deborah uploads? Kaushal did not answer directly. Asked by Deborah. [src: 2026-10-12-test-quote-po-client-invoice-review L534-537]
+- Q-045 2026-10-13 OPEN Why did the confirmation email in the test not create a confirmed order, when internal tests did? Asked by Kaushal Bakrania. [src: 2026-10-13-client-invoice-feedback-confirm-test L197]
+- Q-046 2026-10-13 OPEN Should the order page refuse to generate the client invoice until POs are uploaded? Asked by Kaushal Bakrania. [src: 2026-10-13-client-invoice-feedback-confirm-test L111]
+- Q-047 2026-10-13 OPEN How to fit the logo, page header and a three line description while keeping 25 lines per page? Asked by Deborah Abraham. [src: 2026-10-13-client-invoice-feedback-confirm-test L334-338]
 
 ## Promises: Agility owes USC
 - P-001 2026-08-03 Agility to USC: plan for assorted items, tomorrow (2026-08-04). Kaushal. OPEN [src: 2026-08-03-vendor-invoice-price-list-demo L167-169]
@@ -123,6 +126,12 @@
 - P-108 2026-10-12 Agility to USC: Kaushal Bakrania: Add undo and redo to the client invoice. OPEN [src: 2026-10-12-test-quote-po-client-invoice-review L561]
 - P-109 2026-10-12 Agility to USC: Kaushal Bakrania: Send Deborah dummy vendor invoices for the five POs of today's test order on WhatsApp and upload them. OPEN [src: 2026-10-12-test-quote-po-client-invoice-review L597, L636]
 - P-110 2026-10-12 Agility to USC: Kaushal Bakrania: Make the requested changes by Friday once USC sends the list; date is the Friday after this Monday meeting. Due 2026-10-16. OPEN [src: 2026-10-12-test-quote-po-client-invoice-review L629]
+- P-115 2026-10-13 Agility to USC: Kaushal Bakrania: Check why the test confirmation email did not create a confirmed order. OPEN [src: 2026-10-13-client-invoice-feedback-confirm-test L199]
+- P-116 2026-10-13 Agility to USC: Kaushal Bakrania: Configure the client invoice PDF from the sample invoices Deborah sent. OPEN [src: 2026-10-13-client-invoice-feedback-confirm-test L257]
+- P-117 2026-10-13 Agility to USC: Kaushal Bakrania: Work out how header, logo and long descriptions fit on a page, and ask if questions come up. OPEN [src: 2026-10-13-client-invoice-feedback-confirm-test L341-343]
+- P-119 2026-10-13 Agility to USC: Kaushal Bakrania: Configure the delivery slip and packing list once the samples arrive. OPEN [src: 2026-10-13-client-invoice-feedback-confirm-test L355]
+- P-120 2026-10-13 Agility to USC: Kaushal Bakrania: Finish the changes by Friday and tell Deborah on WhatsApp whether the full flow call is Friday or Monday. Due 2026-10-16. OPEN [src: 2026-10-13-client-invoice-feedback-confirm-test L383]
+- P-121 2026-10-13 Agility to USC: Kaushal Bakrania: Build the one-page order view, which he said will take some time. OPEN [src: 2026-10-13-client-invoice-feedback-confirm-test L81]
 
 ## Promises: USC owes Agility
 - P-008 2026-08-03 USC to Agility: Deborah to use the vendor invoice module for two or three days and send any additions. OPEN [src: 2026-08-03-vendor-invoice-price-list-demo L174-175]
@@ -141,7 +150,7 @@
 - P-053 2026-09-14 USC to Agility: Deborah: Upload a bill (words garbled in the transcript) and show it at tomorrow's meeting. Due 2026-09-15. OPEN [src: 2026-09-14-price-rule-keywords-pack-unit-review L222]
 - P-058 2026-09-17 USC to Agility: Deborah: Upload invoices on the new build and try it out. OPEN [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L253]
 - P-066 2026-09-22 USC to Agility: Deborah: Send Agility sample Price Smart invoices and the quotes. OPEN [src: 2026-09-22-quotation-picker-catalog-approval-returns L399]
-- P-067 2026-09-22 USC to Agility: Deborah: Show Agility USC's standard client invoice with items so the format can be built. OPEN [src: 2026-09-22-quotation-picker-catalog-approval-returns L380]
+- P-067 2026-09-22 USC to Agility: Deborah: Show Agility USC's standard client invoice with items so the format can be built. DONE 2026-10-13 [src: 2026-09-22-quotation-picker-catalog-approval-returns L380; 2026-10-13-client-invoice-feedback-confirm-test L257]
 - P-072 2026-09-24 USC to Agility: JP: Send the quotation format (PDF and Excel) and logos for configuration. Deborah assigned this to JP. OPEN [src: 2026-09-24-quotation-price-vat-bill-status L550-551]
 - P-073 2026-09-24 USC to Agility: JP: Send the PriceSmart item list with codes once he has added the remaining items. OPEN [src: 2026-09-24-quotation-price-vat-bill-status L584-586]
 - P-074 2026-09-24 USC to Agility: JP: Send a copy of a PriceSmart bill (the long narrow one) so Agility can see its layout. DONE 2026-10-05 [src: 2026-09-24-quotation-price-vat-bill-status L590-591; 2026-10-05-live-rfq-ifs-pricing-plan L11-13]
@@ -163,3 +172,4 @@
 - P-112 2026-10-12 USC to Agility: JP: Take about one hour to list what he wants to see on each screen. OPEN [src: 2026-10-12-test-quote-po-client-invoice-review L627-631]
 - P-113 2026-10-12 USC to Agility: Deborah: After the dummy invoices arrive, upload them, assign them to ships, and check inventory and the client invoice. OPEN [src: 2026-10-12-test-quote-po-client-invoice-review L598-604]
 - P-114 2026-10-12 USC to Agility: Deborah: Test with two or three items built from real vendor invoices, as JP asked. OPEN [src: 2026-10-12-test-quote-po-client-invoice-review L658-663]
+- P-118 2026-10-13 USC to Agility: Deborah Abraham: Send sample delivery slips and packing lists. OPEN [src: 2026-10-13-client-invoice-feedback-confirm-test L366]

@@ -16,6 +16,17 @@
 - The client invoice has a switch between TT dollars and USD. [src: 2026-10-12-test-quote-po-client-invoice-review L491]
 - The client invoice is created automatically only after the order, the POs and the packaging are confirmed. [src: 2026-10-12-test-quote-po-client-invoice-review L531]
 - A vendor cost increase after the quote does not change the selling price, which is already quoted. [src: 2026-10-12-test-quote-po-client-invoice-review L537]
+- D-066 2026-10-13 The bill-to on the client invoice follows the sender of the order email (agent if the agent sent it, otherwise the owner). [src: 2026-10-13-client-invoice-feedback-confirm-test L281-282]
+- D-067 2026-10-13 The client invoice PDF follows USC's current invoice format exactly. [src: 2026-10-13-client-invoice-feedback-confirm-test L319]
+- D-068 2026-10-13 Invoice font is the normal size and is reduced only when a description is long. [src: 2026-10-13-client-invoice-feedback-confirm-test L323]
+- The Tidal invoice PDF fits 14 lines on page one, against 25 on USC's own invoice. [src: 2026-10-13-client-invoice-feedback-confirm-test L316]
+- USC invoices average about 200 lines. [src: 2026-10-13-client-invoice-feedback-confirm-test L298]
+- In Tidal the More menu on the invoice has the PDF download (the invoice), the delivery slip and the packing list. [src: 2026-10-13-client-invoice-feedback-confirm-test L344]
+- Page two of the Tidal invoice does not repeat the company name. [src: 2026-10-13-client-invoice-feedback-confirm-test L332]
+- USC's invoice carries a terms line. Deborah says customers can take three months to pay. [src: 2026-10-13-client-invoice-feedback-confirm-test L306]
+- Orders reach USC through a catering company or through a local agent in Trinidad. [src: 2026-10-13-client-invoice-feedback-confirm-test L258]
+- The foreign owner pays the local agent in US dollars and the agent pays USC in US dollars. [src: 2026-10-13-client-invoice-feedback-confirm-test L272]
+- Some clients have no PO, though anyone given credit should have one. [src: 2026-10-13-client-invoice-feedback-confirm-test L292]
 
 ## Requirements
 - R-002 The client invoice worksheet shows, per line, whether it came from stock or which vendor (short supplier code), so USC can trace quality problems back to a supplier. (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L120-124]
@@ -32,6 +43,18 @@
 - R-125 Allow changing unit of measure, unit size, cost and selling price on a line when a substitute item is bought. (first raised 2026-10-12, last 2026-10-12, 1 meeting) [src: 2026-10-12-test-quote-po-client-invoice-review L514-520]
 - R-126 The client invoice should use the actual cost from the vendor invoices uploaded for that purchase, not the master catalog cost, so the final profit margin per vessel and delivery is correct. (first raised 2026-10-12, last 2026-10-12, 1 meeting) [src: 2026-10-12-test-quote-po-client-invoice-review L614, L617, L622]
 - R-127 Undo and redo for changes on the right-hand side of the client invoice. (first raised 2026-10-12, last 2026-10-12, 1 meeting) [src: 2026-10-12-test-quote-po-client-invoice-review L560]
+- R-128 Show the quoted unit of measure, quoted selling price and client remarks as read-only information below the price calculation. (first raised 2026-10-13, last 2026-10-13, 1 meeting) [src: 2026-10-13-client-invoice-feedback-confirm-test L46-48]
+- R-129 The quoted selling price is not editable by staff by default. It must be editable when the item bought differs from the item quoted. (first raised 2026-10-13, last 2026-10-13, 1 meeting) [src: 2026-10-13-client-invoice-feedback-confirm-test L18, L26]
+- R-130 Staff enter the cost price in TT dollars and the US cost price is calculated at the exchange rate, not typed. (first raised 2026-10-13, last 2026-10-13, 1 meeting) [src: 2026-10-13-client-invoice-feedback-confirm-test L22]
+- R-131 Show a percent sign on the markup box and label the US dollar price 'selling price', so staff do not mix up cost, markup and price. (first raised 2026-10-13, last 2026-10-13, 1 meeting) [src: 2026-10-13-client-invoice-feedback-confirm-test L42]
+- R-132 Show description and packing next to each line in the invoice review list. (first raised 2026-10-13, last 2026-10-13, 1 meeting) [src: 2026-10-13-client-invoice-feedback-confirm-test L222]
+- R-134 Print the owner's name and the owner's address together on the invoice. (first raised 2026-10-13, last 2026-10-13, 1 meeting) [src: 2026-10-13-client-invoice-feedback-confirm-test L256]
+- R-135 Staff must know who is paying, and the invoice should show the payer. (first raised 2026-10-13, last 2026-10-13, 1 meeting) [src: 2026-10-13-client-invoice-feedback-confirm-test L274, L286]
+- R-136 Show the purchase order number on the invoice. (first raised 2026-10-13, last 2026-10-13, 1 meeting) [src: 2026-10-13-client-invoice-feedback-confirm-test L290]
+- R-137 Repeat invoice number, PO number and company header on every page. (first raised 2026-10-13, last 2026-10-13, 1 meeting) [src: 2026-10-13-client-invoice-feedback-confirm-test L304, L332]
+- R-138 Show balance carried forward at the end of a page and brought forward at the start of the next. The master signs every page. (first raised 2026-10-13, last 2026-10-13, 1 meeting) [src: 2026-10-13-client-invoice-feedback-confirm-test L300-302]
+- R-139 Put the USC logo on the invoice. (first raised 2026-10-13, last 2026-10-13, 1 meeting) [src: 2026-10-13-client-invoice-feedback-confirm-test L258]
+- R-140 Allow narrower unit and quantity columns to give description more room, aiming for 25 lines per page. (first raised 2026-10-13, last 2026-10-13, 1 meeting) [src: 2026-10-13-client-invoice-feedback-confirm-test L326]
 
 ## Open
 - Q-002 OPEN How vendor invoice assignment shows in client invoice quantities. See [open.md](../open.md).
@@ -43,8 +66,12 @@
 - Q-044 Does the client invoice cost price come from the master catalog or from the vendor invoices Deborah uploads? Kaushal did not answer directly. (status in open.md)
 - P-107 Show the actual cost and the actual margin per vessel on the client invoice. (status in open.md)
 - P-108 Add undo and redo to the client invoice. (status in open.md)
+- Q-047 How to fit the logo, page header and a three line description while keeping 25 lines per page? (status in open.md)
+- P-116 Configure the client invoice PDF from the sample invoices Deborah sent. (status in open.md)
+- P-117 Work out how header, logo and long descriptions fit on a page, and ask if questions come up. (status in open.md)
 
 ## History
+- 2026-10-13 D-066 agreed: The bill-to on the client invoice follows the sender of the order email (agent if the agent sent it, otherwise the owne... [src: 2026-10-13-client-invoice-feedback-confirm-test L281-282] D-067 agreed: The client invoice PDF follows USC's current invoice format exactly. [src: 2026-10-13-client-invoice-feedback-confirm-test L319] D-068 agreed: Invoice font is the normal size and is reduced only when a description is long. [src: 2026-10-13-client-invoice-feedback-confirm-test L323] R-128 raised: Show the quoted unit of measure, quoted selling price and client remarks as read-only information below the p... R-129 raised: The quoted selling price is not editable by staff by default. It must be editable when the item bought differ... R-130 raised: Staff enter the cost price in TT dollars and the US cost price is calculated at the exchange rate, not typed. R-131 raised: Show a percent sign on the markup box and label the US dollar price 'selling price', so staff do not mix up c... R-132 raised: Show description and packing next to each line in the invoice review list. R-134 raised: Print the owner's name and the owner's address together on the invoice. R-135 raised: Staff must know who is paying, and the invoice should show the payer. R-136 raised: Show the purchase order number on the invoice. R-137 raised: Repeat invoice number, PO number and company header on every page. R-138 raised: Show balance carried forward at the end of a page and brought forward at the start of the next. The master si... R-139 raised: Put the USC logo on the invoice. R-140 raised: Allow narrower unit and quantity columns to give description more room, aiming for 25 lines per page. Q-047 opened: How to fit the logo, page header and a three line description while keeping 25 lines per page?
 - 2026-10-12 R-123 raised: Show the TT dollar cost price per unit, and let the user enter a TT dollar price that converts to USD and rec... R-124 raised: Show on each client invoice line which size or pack the cost price refers to. R-125 raised: Allow changing unit of measure, unit size, cost and selling price on a line when a substitute item is bought. R-126 raised: The client invoice should use the actual cost from the vendor invoices uploaded for that purchase, not the ma... R-127 raised: Undo and redo for changes on the right-hand side of the client invoice. Q-044 opened: Does the client invoice cost price come from the master catalog or from the vendor invoices Deborah uploads? ...
 - 2026-09-30 R-107 raised: Client credit notes must flow to accounts receivable.
 - 2026-09-22 R-081 raised: JP wants the USC logo on the generated documents (inferred: quotations and client invoices).
