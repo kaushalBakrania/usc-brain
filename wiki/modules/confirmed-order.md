@@ -24,6 +24,9 @@
 - After a reply is finalized in review, the order moves into confirmed orders. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L467]
 - Per Deb, clients normally change the quantities on the quote and send it back as the order (wording garbled). [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L392]
 - A ship can have about five separate orders, worked by different staff. [src: 2026-11-06-vendor-invoice-auto-matching-review L188]
+- When the client's confirmed quantities differ from the quotation, the app asks a human to Apply. [src: 2026-11-12-ocean-victory-order-stock-po-test L44]
+- After Apply the quoted and ship quantities both show and can still be edited if the AI got a line wrong. [src: 2026-11-12-ocean-victory-order-stock-po-test L62]
+- The quantity taken from stock can be edited, for example 3 kg from stock and 2 kg bought. [src: 2026-11-12-ocean-victory-order-stock-po-test L171-173]
 
 ## Requirements
 - None recorded yet.
@@ -37,6 +40,9 @@
 - R-183 Two food orders from the same ship with overlapping items (for example crew and guests) must stay separate. (first raised 2026-10-23, last 2026-10-23, 1 meeting) [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L181-183]
 - R-196 Show the USD (and TT) selling price on the confirmed order. (first raised 2026-10-29, last 2026-10-29, 1 meeting) [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L224]
 - R-197 Show the RFQ internal remarks on the confirmed order, for USC only, never sent by email to the supplier or client. (first raised 2026-10-29, last 2026-10-29, 1 meeting) [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L248, L252]
+- R-226 After changed PO quantities are applied, compare the new total (quantities times agreed unit prices) with the total on the client's PO, as a check on large orders. (first raised 2026-11-12, last 2026-11-12, 1 meeting) [src: 2026-11-12-ocean-victory-order-stock-po-test L75-79]
+- R-227 Show the price of each stock option next to the quoted price in the stock step, so staff do not pick a costlier item such as colored cheddar or skin-off fish. Deborah mentions a 2 to 5 percent difference as acceptable. (first raised 2026-11-12, last 2026-11-12, 1 meeting) [src: 2026-11-12-ocean-victory-order-stock-po-test L115-117]
+- R-228 Add an option to use stock alone and skip the vendor PO when stock nearly covers the order and the balance is too small to buy (4.5 kg of 5 kg). (first raised 2026-11-12, last 2026-11-12, 1 meeting) [src: 2026-11-12-ocean-victory-order-stock-po-test L176-179]
 
 ## Open
 - None recorded yet.
@@ -48,8 +54,12 @@
 - P-122 Look into linking per-category invoices for one vessel and the same-vendor PO question, check with Kaushal, and report back on the next call. (status in open.md)
 - P-159 Add the selling price in USD and TT to the confirmed order. (status in open.md)
 - P-160 Carry the RFQ internal remarks forward to the confirmed order. (status in open.md)
+- P-181 Add the check that compares the recomputed PO total with the client's PO total. (status in open.md)
+- P-182 Add a button to use stock alone and skip the vendor PO. (status in open.md)
+- P-183 Include prices in the stock step so staff can compare stock cost with the quoted price. (status in open.md)
 
 ## History
+- 2026-11-12 R-226 raised: After changed PO quantities are applied, compare the new total (quantities times agreed unit prices) with the... R-227 raised: Show the price of each stock option next to the quoted price in the stock step, so staff do not pick a costli... R-228 raised: Add an option to use stock alone and skip the vendor PO when stock nearly covers the order and the balance is...
 - 2026-10-29 R-196 raised: Show the USD (and TT) selling price on the confirmed order. R-197 raised: Show the RFQ internal remarks on the confirmed order, for USC only, never sent by email to the supplier or cl...
 - 2026-10-23 R-183 raised: Two food orders from the same ship with overlapping items (for example crew and guests) must stay separate.
 - 2026-10-16 R-144 raised: Link or show side by side the separate invoices per goods category for one vessel delivery, so staff see ever... R-145 raised: Show a status per ship at a glance: POs issued and invoices received. R-152 raised: Show the vessel colour tag on confirmed orders so goods can be found in the warehouse by colour. Q-049 opened: Is it feasible to link separate per-category invoices for one vessel delivery?

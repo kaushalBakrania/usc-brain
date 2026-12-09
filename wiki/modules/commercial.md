@@ -15,6 +15,7 @@
 - Agility told Matthew go-live is possible within two weeks. [src: 2026-10-12-test-quote-po-client-invoice-review L463]
 - D-081 2026-10-21 Agility will push the pending changes, including the cost price fix, on Friday 2026-10-23. [src: 2026-10-21-cost-price-order-flow-walkthrough L30]
 - D-083 2026-10-21 USC and Agility will talk again on Friday after testing; Preet agreed. [src: 2026-10-21-cost-price-order-flow-walkthrough L225-226]
+- Skin-off fish costs more than skin-on. When Deborah must supply skin-off she takes a much lower markup, 0 to 2 percent against about 30. [src: 2026-11-12-ocean-victory-order-stock-po-test L99]
 
 ## Requirements
 - R-010 VAT must remain possible for local Trinidad-registered vessels, though it is never shown to international clients. (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L223-229]

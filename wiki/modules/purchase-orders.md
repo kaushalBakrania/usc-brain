@@ -38,6 +38,14 @@
 - A beef line already in stock had no vendor and no PO. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L298]
 - Five POs were created from the demo order. The send-to-vendor button is disabled until the case choice is made. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L488-494]
 - The vendor PO records what USC asked the supplier for. [src: 2026-11-06-vendor-invoice-auto-matching-review L56]
+- D-105 2026-11-12 For a new item, pack details are typed into the vendor PO line description at purchase time, and the catalogue is filled later by Excel upload or vendor bills. [src: 2026-11-12-ocean-victory-order-stock-po-test L450-453]
+- PO line prices come from the catalogue cost price, and the quotation price carries 30 percent markup on top. [src: 2026-11-12-ocean-victory-order-stock-po-test L217-219]
+- Buying the largest Bangamary case sends the leftover quantity (about 20 kg) to stock. [src: 2026-11-12-ocean-victory-order-stock-po-test L233]
+- The case option list already shows the quoted price on a line, which Deborah liked. [src: 2026-11-12-ocean-victory-order-stock-po-test L261]
+- Changing a PO line unit to case or LBS does not convert the unit price. The price stays per kg and must be edited by hand. [src: 2026-11-12-ocean-victory-order-stock-po-test L428]
+- A PO remembers edits by vendor name and item description, as vendor bills do. [src: 2026-11-12-ocean-victory-order-stock-po-test L446-448]
+- From the PO screen the user can export or mail it directly. [src: 2026-11-12-ocean-victory-order-stock-po-test L456-458]
+- There is no PO preview. The PO must be downloaded to be seen, and it matches the screen including vessel name and PO number. [src: 2026-11-12-ocean-victory-order-stock-po-test L460-466]
 
 ## Requirements
 - R-026 On a PO, pre-packed goods such as macaroni need the pack size so the vendor sends the right size. (first raised 2026-08-31, last 2026-08-31, 1 meeting) [src: 2026-08-31-vendor-invoice-units-meat-boxes L445]
@@ -54,6 +62,9 @@
 - R-184 Sending POs to real suppliers must be switchable off while USC tests. (first raised 2026-10-23, last 2026-10-23, 1 meeting) [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L304]
 - R-188 USC wants to change the unit on the vendor PO, for example to cases, even after the PO has been sent, because a vendor may only accept cases. Inferred from garbled lines. (first raised 2026-10-26, last 2026-10-26, 1 meeting) [src: 2026-10-26-vendor-po-unit-change-rules L53-56]
 - R-203 The AI should exclude pack options whose cost is too high for the quoted price, and staff pick the closest of the rest. (first raised 2026-11-03, last 2026-11-03, 1 meeting) [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L69]
+- R-231 On vendor PO lines show the unit right after the quantity (5 kg), so staff do not misread the quantity. (first raised 2026-11-12, last 2026-11-12, 1 meeting) [src: 2026-11-12-ocean-victory-order-stock-po-test L206-208]
+- R-232 Show the pack layout of each case in brackets beside the case count (for example 6 by 5 lb), so the vendor knows which case to supply. (first raised 2026-11-12, last 2026-11-12, 1 meeting) [src: 2026-11-12-ocean-victory-order-stock-po-test L290-292]
+- R-233 Show the quoted price per kg beside each case option so the markup of each option can be compared. (first raised 2026-11-12, last 2026-11-12, 1 meeting) [src: 2026-11-12-ocean-victory-order-stock-po-test L250-252]
 
 ## Open
 - Q-012 How to keep box notes in item text out of later POs while still sending needed pack size: strip text in brackets, or add a packing note column. (status in open.md)
@@ -66,8 +77,10 @@
 - P-142 Show the case pack size on vendor PO lines. (status in open.md)
 - P-145 Turn off PO sending to real vendors while USC tests. (status in open.md)
 - P-146 Look into the BBQ sauce case conversion and let USC know (transcribed as 'take that'). (status in open.md)
+- P-185 Show the pack description in pounds next to the cases on the vendor PO. (status in open.md)
 
 ## History
+- 2026-11-12 D-105 agreed: For a new item, pack details are typed into the vendor PO line description at purchase time, and the catalogue is fille... [src: 2026-11-12-ocean-victory-order-stock-po-test L450-453] R-231 raised: On vendor PO lines show the unit right after the quantity (5 kg), so staff do not misread the quantity. R-232 raised: Show the pack layout of each case in brackets beside the case count (for example 6 by 5 lb), so the vendor kn... R-233 raised: Show the quoted price per kg beside each case option so the markup of each option can be compared.
 - 2026-11-03 D-094 agreed: Order lines filled from stock will be labelled inventory instead of showing no supplier. Deb agreed. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L302-304] R-203 raised: The AI should exclude pack options whose cost is too high for the quoted price, and staff pick the closest of...
 - 2026-10-26 D-087 agreed: Unit changes such as pack, case or kg apply only to the vendor PO. The confirmed order goes back to the client's units. [src: 2026-10-26-vendor-po-unit-change-rules L40, L44] R-188 raised: USC wants to change the unit on the vendor PO, for example to cases, even after the PO has been sent, because...
 - 2026-10-23 R-174 raised: A vendor PO line ordered by case must show the case count and the case pack (for example 24 by size), not the... R-175 raised: Show the full case pack size (for example 40 by 227 g) on the vendor PO so suppliers send the right item and ... R-184 raised: Sending POs to real suppliers must be switchable off while USC tests. Q-054 opened: Why did the BBQ sauce line not convert to cases after the pack was set to one piece? Preet suspects a backgro...

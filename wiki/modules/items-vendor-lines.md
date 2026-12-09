@@ -75,6 +75,10 @@
 - One vegetable has two names in Trinidad (Christophine and coyote, spelling as heard); suppliers bill it as Christophine. [src: 2026-11-06-vendor-invoice-auto-matching-review L76]
 - The app remembers a supplier's name for our item, per supplier. [src: 2026-11-09-supplier-bill-matching-test-plan L140]
 - The seafood price list Deborah sent is done on Agility's side but not on the live app. [src: 2026-11-09-supplier-bill-matching-test-plan L189]
+- Choosing a pack option makes the app remember that match for the same supplier, name, description and quantity. Dissimilar lines are not matched. [src: 2026-11-12-ocean-victory-order-stock-po-test L362-364]
+- A change pack control sits under each item and applies the chosen option with a use button. [src: 2026-11-12-ocean-victory-order-stock-po-test L333-336]
+- New items reach the master catalogue by an Excel upload or automatically from vendor bills as they come in. [src: 2026-11-12-ocean-victory-order-stock-po-test L402-404]
+- The catalogue does not yet hold cost prices for every item, so a real quotation will have unpriced lines. [src: 2026-11-12-ocean-victory-order-stock-po-test L484]
 
 ## Requirements
 - R-001 Assorted items are one item in stock, on the client invoice and in the generator, even though supplier lines carry flavours (example: 10 vanilla, 10 chocolate, 5 other = 30 packs shown as one line). (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L149-153, L158-160]
@@ -99,6 +103,8 @@
 - R-202 Keep every vendor pack option and its cost in the master file. (first raised 2026-11-03, last 2026-11-03, 1 meeting) [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L83]
 - R-214 Staff need a manual way to say that two differently named items are the same item. (first raised 2026-11-06, last 2026-11-09, 2 meetings) [src: 2026-11-06-vendor-invoice-auto-matching-review L68; 2026-11-09-supplier-bill-matching-test-plan L86]
 - R-215 The system should learn from manual matches over time. (first raised 2026-11-06, last 2026-11-06, 1 meeting) [src: 2026-11-06-vendor-invoice-auto-matching-review L80]
+- R-229 Keep a coriander keyword and a fresh vegetables category on the item so fresh coriander does not match sauerkraut flavoured with coriander. (first raised 2026-11-12, last 2026-11-12, 1 meeting) [src: 2026-11-12-ocean-victory-order-stock-po-test L138-140]
+- R-230 Add a sub-category drop-down on items, for example cheeses under dairy and fresh vegetables and fruits. (first raised 2026-11-12, last 2026-11-12, 1 meeting) [src: 2026-11-12-ocean-victory-order-stock-po-test L147-149]
 
 ## Open
 - Q-003 OPEN How to build assorted items. P-001 OPEN Agility plan due 2026-08-04. See [open.md](../open.md).
@@ -129,8 +135,11 @@
 - P-155 Push all the changes (including the name match change) on Friday. (status in open.md)
 - Q-063 Why was an item matched to the wrong catalogue entry, giving a wrong PO pack quantity, even after the check step? Cause not found in the call. (status in open.md)
 - P-177 Put the seafood price list together on the live app tomorrow morning. (status in open.md)
+- P-184 Add a sub-category setting beside item categories. (status in open.md)
+- P-186 Fix the shrimp easy-peel name mismatch so its pack options appear. (status in open.md)
 
 ## History
+- 2026-11-12 R-229 raised: Keep a coriander keyword and a fresh vegetables category on the item so fresh coriander does not match sauerk... R-230 raised: Add a sub-category drop-down on items, for example cheeses under dairy and fresh vegetables and fruits.
 - 2026-11-06 D-097 agreed: A manual option to match items whose names differ will be provided. [src: 2026-11-06-vendor-invoice-auto-matching-review L67] R-214 raised: Staff need a manual way to say that two differently named items are the same item. R-215 raised: The system should learn from manual matches over time.
 - 2026-11-03 D-093 agreed: After Deb explained which specs matter (shrimp count, lobster and clam sizes) and which do not (thickness, general spec... [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L109-112] R-202 raised: Keep every vendor pack option and its cost in the master file. Q-063 opened: Why was an item matched to the wrong catalogue entry, giving a wrong PO pack quantity, even after the check s...
 - 2026-10-29 D-088 agreed: Agility will drop the exact word-for-word item name match as the way vendor invoice cost reaches the client invoice, sh... [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L44, L46]

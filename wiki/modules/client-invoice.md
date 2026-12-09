@@ -71,6 +71,9 @@
 - Supplier bill lines are sorted into client invoices automatically and problem lines are highlighted. [src: 2026-11-09-supplier-bill-matching-test-plan L170-171]
 - Jp's reported bugs are in vendor POs and client invoices. [src: 2026-11-09-supplier-bill-matching-test-plan L159]
 - Order quantity and billed quantity are both shown, and the billed cell fills only once the bill is uploaded; Kaushal said this is done. [src: 2026-11-09-supplier-bill-matching-test-plan L275-277]
+- D-103 2026-11-12 Deborah will decide at client invoice stage whether extra goods from a full case go to the client or to stock. [src: 2026-11-12-ocean-victory-order-stock-po-test L281-286]
+- The client invoice has a progress bar for how much of the order is billed. [src: 2026-11-12-ocean-victory-order-stock-po-test L511]
+- Profitability waits for real vendor bill costs and shows only the lines entered so far. [src: 2026-11-12-ocean-victory-order-stock-po-test L515]
 
 ## Requirements
 - R-002 The client invoice worksheet shows, per line, whether it came from stock or which vendor (short supplier code), so USC can trace quality problems back to a supplier. (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L120-124]
@@ -130,6 +133,7 @@
 - R-221 A summary of all order sections of a vessel (food, cabin, bonded) so nothing is left unsent. (first raised 2026-11-06, last 2026-11-06, 1 meeting) [src: 2026-11-06-vendor-invoice-auto-matching-review L190]
 - R-222 Track which invoice sections went to the vessel and which came back stamped and signed. (first raised 2026-11-06, last 2026-11-09, 2 meetings) [src: 2026-11-06-vendor-invoice-auto-matching-review L196; 2026-11-09-supplier-bill-matching-test-plan L140]
 - R-223 A receivables summary that USC can send to the client to ask for payment, with nothing left out. (first raised 2026-11-06, last 2026-11-06, 1 meeting) [src: 2026-11-06-vendor-invoice-auto-matching-review L198]
+- R-234 At client invoice stage let her send any extra quantity straight to the client or to stock. (first raised 2026-11-12, last 2026-11-12, 1 meeting) [src: 2026-11-12-ocean-victory-order-stock-po-test L283-286]
 
 ## Open
 - Q-002 OPEN How vendor invoice assignment shows in client invoice quantities. See [open.md](../open.md).
@@ -163,6 +167,7 @@
 - P-176 Expects most of Jp's client invoice issues to be fixed in tomorrow morning's update. (status in open.md)
 
 ## History
+- 2026-11-12 D-103 agreed: Deborah will decide at client invoice stage whether extra goods from a full case go to the client or to stock. [src: 2026-11-12-ocean-victory-order-stock-po-test L281-286] R-234 raised: At client invoice stage let her send any extra quantity straight to the client or to stock.
 - 2026-11-09 Q-067 opened: Does uploading the captain signed invoice mean scanning a file, or only marking it as received? The answer wa... Q-068 opened: Has the automatic sorting of bills into client invoices been tested or QA checked? Kaushal answered about tea...
 - 2026-11-06 D-096 agreed: Agility confirms it works from vendor invoices, which Deborah asked for, rather than from the PO. [src: 2026-11-06-vendor-invoice-auto-matching-review L61] R-213 raised: Client billing must be matched from the vendor invoice (actual billed quantity), not the vendor PO. R-217 raised: The system should alert staff when a billed quantity is too high or too low. R-218 raised: The screen must show staff what to check so 150 to 200 lines can be reviewed quickly. R-221 raised: A summary of all order sections of a vessel (food, cabin, bonded) so nothing is left unsent. R-222 raised: Track which invoice sections went to the vessel and which came back stamped and signed. R-223 raised: A receivables summary that USC can send to the client to ask for payment, with nothing left out.
 - 2026-11-03 D-092 agreed: Edits will save automatically and the save button is replaced by an undo button. Deb agreed. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L240-241] D-095 agreed: The case count (17 cases of milk) will show on the client invoice through remarks carried forward from the quotation. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L583-584] R-206 raised: Bill quantity should be blank until the actual vendor bill is entered. R-209 raised: The invoice quantity must be editable to the weight actually picked from stock. R-210 raised: Show the case count (17 cases) beside the liters on the client invoice.

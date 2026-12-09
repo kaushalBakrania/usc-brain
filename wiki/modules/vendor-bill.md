@@ -106,6 +106,8 @@
 - The bill check screen shows only problem lines. [src: 2026-11-09-supplier-bill-matching-test-plan L94]
 - One bill covering several POs counts each line once and is split across the POs. [src: 2026-11-09-supplier-bill-matching-test-plan L96-100]
 - The vessel call view groups all supplier invoices for one ship visit. [src: 2026-11-09-supplier-bill-matching-test-plan L132-133]
+- Several vendor bills can be uploaded at once, and the app asks whether to separate them once it identifies them. [src: 2026-11-12-ocean-victory-order-stock-po-test L529]
+- In the demo every uploaded vendor bill failed. [src: 2026-11-12-ocean-victory-order-stock-po-test L543]
 
 ## Requirements
 - R-003 USC wants vendor invoices linked to client invoice numbers (U0001 and up), shown both ways, so it can see where a purchase went. (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L65-70, L130-134]
@@ -172,8 +174,13 @@
 - Q-060 Can the price mod bill shown today be uploaded? Preet said it should work and to try it with a quotation or two. (status in open.md)
 - P-150 Check whether the code-only vendor bill uploads are deployed. (status in open.md)
 - P-170 Finish matching for one PO with several invoices and show it to Deborah on Monday. (status in open.md)
+- Q-069 Why did every test vendor bill upload fail? Kaushal ruled out a duplicate of an existing bill and suspects the AI extraction. (status in open.md)
+- P-187 Look into why all test vendor bill uploads failed. (status in open.md)
+- P-188 Continue the client invoice test the next day and upload a PriceSmart bill there. (status in open.md)
+- P-190 Get a PriceSmart bill for the next day's test. (status in open.md)
 
 ## History
+- 2026-11-12 Q-069 opened: Why did every test vendor bill upload fail? Kaushal ruled out a duplicate of an existing bill and suspects th...
 - 2026-11-06 D-098 agreed: Automation first: Agility automates what it can and a human intervenes only when the match fails; Deborah agrees. [src: 2026-11-06-vendor-invoice-auto-matching-review L105-108] R-216 raised: Several vendor invoices for one PO should be matched automatically.
 - 2026-10-29 R-198 raised: Tell vendor invoices for a ship apart from vendor invoices for company expenses, which go to payables.
 - 2026-10-26 R-190 raised: Jp wants the price mod bill shown on the call to be uploadable as well. Q-058 opened: Were the code-only vendor bills uploaded? Preet first said he had to check, then said he was pretty sure they... Q-060 opened: Can the price mod bill shown today be uploaded? Preet said it should work and to try it with a quotation or t...

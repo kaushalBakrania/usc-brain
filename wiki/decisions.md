@@ -44,6 +44,7 @@
 - D-092 2026-11-03 Edits will save automatically and the save button is replaced by an undo button. Deb agreed. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L240-241]
 - D-095 2026-11-03 The case count (17 cases of milk) will show on the client invoice through remarks carried forward from the quotation. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L583-584]
 - D-096 2026-11-06 Agility confirms it works from vendor invoices, which Deborah asked for, rather than from the PO. [src: 2026-11-06-vendor-invoice-auto-matching-review L61]
+- D-103 2026-11-12 Deborah will decide at client invoice stage whether extra goods from a full case go to the client or to stock. [src: 2026-11-12-ocean-victory-order-stock-po-test L281-286]
 
 ## units
 - D-004 2026-08-20 Units per case is left empty, not 1, for items counted individually. It is filled only when the pack unit is case. [src: 2026-08-20-vendor-bill-units-per-case-review L21]
@@ -114,6 +115,7 @@
 - D-099 2026-11-06 Deborah does not test over the weekend; she waits for Kaushal to finish on Monday and show everything. [src: 2026-11-06-vendor-invoice-auto-matching-review L182-184]
 - D-100 2026-11-09 Agility uploads the new build on 2026-11-10 and USC tests it on Tuesday 2026-11-10 and Wednesday 2026-11-11. [src: 2026-11-09-supplier-bill-matching-test-plan L179-180]
 - D-101 2026-11-09 The next meeting is Thursday morning, 2026-11-12. [src: 2026-11-09-supplier-bill-matching-test-plan L192-193]
+- D-104 2026-11-12 Go-live follows a successful test with one real quotation. [src: 2026-11-12-ocean-victory-order-stock-po-test L482-483]
 
 ## order-workspace
 - D-065 2026-10-13 Build a one-page order view (RFQ email, quotation, confirmed order, POs, vendor invoices, client invoice at high level, detail pages separate). Deborah agreed in reply, though her lines are garbled. [src: 2026-10-13-client-invoice-feedback-confirm-test L81-82, L118-120]
@@ -129,6 +131,7 @@
 - D-073 2026-10-16 Vendor PO gets an optional convert-to-cases action. It uses the vendor invoice unit where known and the master catalogue case conversion otherwise. Users choose per PO, so case-breaking vendors can be left as is. [src: 2026-10-16-quote-to-invoice-test-walkthrough L286-296]
 - D-087 2026-10-26 Unit changes such as pack, case or kg apply only to the vendor PO. The confirmed order goes back to the client's units. [src: 2026-10-26-vendor-po-unit-change-rules L40, L44]
 - D-094 2026-11-03 Order lines filled from stock will be labelled inventory instead of showing no supplier. Deb agreed. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L302-304]
+- D-105 2026-11-12 For a new item, pack details are typed into the vendor PO line description at purchase time, and the catalogue is filled later by Excel upload or vendor bills. [src: 2026-11-12-ocean-victory-order-stock-po-test L450-453]
 
 ## commercial
 - D-081 2026-10-21 Agility will push the pending changes, including the cost price fix, on Friday 2026-10-23. [src: 2026-10-21-cost-price-order-flow-walkthrough L30]

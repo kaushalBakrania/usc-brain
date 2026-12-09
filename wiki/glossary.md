@@ -88,6 +88,9 @@
 - Vessel call view: one view that lists all supplier invoices for one ship visit together. [src: 2026-11-09-supplier-bill-matching-test-plan L132-133]
 - Captain signed invoice copy: the invoice signed by the ship's captain on delivery, uploaded as acknowledgement. [src: 2026-11-09-supplier-bill-matching-test-plan L135-139]
 - Master file or master catalogue: the item catalogue that holds correct prices and suppliers. [src: 2026-11-09-supplier-bill-matching-test-plan L204-207]
+- Apply: button on the confirmed order screen that takes the client's changed quantities into the order. (L38-44) [src: 2026-11-12-ocean-victory-order-stock-po-test]
+- Change pack: control under an item that lists pack options for the vendor line. (L333-336) [src: 2026-11-12-ocean-victory-order-stock-po-test]
+- Amber line: low-confidence match (48 percent in the demo) that takes nothing from stock until a quantity is typed. (L191) [src: 2026-11-12-ocean-victory-order-stock-po-test]
 
 ## USC terms
 - Assorted yoghurt, assorted cookies: items ordered without flavour; the supplier mixes flavours. [src: 2026-08-03-vendor-invoice-price-list-demo L151-153, L158, L164]
@@ -149,6 +152,9 @@
 - Stamp and sign: the vessel captain stamps and signs the client invoice; the signed copy comes back to the office [src: 2026-11-06-vendor-invoice-auto-matching-review L192-194]
 - Trinidad rule: a public holiday that falls on a Sunday moves to the Monday [src: 2026-11-06-vendor-invoice-auto-matching-review L152-154]
 - Bonded items: goods that can come on their own PO within one vessel call, next to category orders. [src: 2026-11-09-supplier-bill-matching-test-plan L133]
+- Easy Peel (EZP): shrimp type Deborah describes as skin on and cheaper than the peeled kind. (L320) [src: 2026-11-12-ocean-victory-order-stock-po-test]
+- Bangamary (spelled Bangor Mary and Banga Mary in the transcript): fish item on the test order, bought by the case in three case sizes. (L231, L238) [src: 2026-11-12-ocean-victory-order-stock-po-test]
+- Shadow Benny (as transcribed): item in the USC price list that coriander should be a keyword for. (L136) [src: 2026-11-12-ocean-victory-order-stock-po-test]
 
 ## Suppliers
 - LJ Williams: supplies yoghurt (transcript also reads "LG" at L164). [src: 2026-08-03-vendor-invoice-price-list-demo L147, L153, L164]
@@ -186,6 +192,8 @@
 - Hako: tomato juice supplier; stored name unclear (Headco Private Limited on the invoice) [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L396-399]
 - DNM vegetables: vendor for the demo vendor PO (garbled) [src: 2026-10-23-case-conversion-vendor-invoice-price-demo L144]
 - Trinidad Seafood: supplier whose price list with packaging Deb emailed. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L25]
+- Trinidad Seafood (spelling varies): vendor on the test shrimp and Bangamary PO, which wants pack layouts in pounds. (L212, L247) [src: 2026-11-12-ocean-victory-order-stock-po-test]
+- PriceSmart (Price Mart): retailer used as a supplier, whose bills carry item codes. (L561) [src: 2026-11-12-ocean-victory-order-stock-po-test]
 
 ## Vessels and ports
 - Corn ship: vessel name read as a bill line, spelled 'count ship', 'can't ship' and 'conship' elsewhere in the transcript [src: 2026-09-14-bug-review-bills-returns-pricing L127, L131, L188, L192]
@@ -201,3 +209,4 @@
 - Singapore: market Agility is targeting next. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L594-595]
 - Wisdom (as heard): the vessel whose order Deborah was working on [src: 2026-11-06-vendor-invoice-auto-matching-review L24, L28]
 - Moonshine (as heard): name used in Kaushal's example, unclear if vessel or order [src: 2026-11-06-vendor-invoice-auto-matching-review L41]
+- Ocean Victory: vessel on the test quotation and PO. (L26, L464) [src: 2026-11-12-ocean-victory-order-stock-po-test]

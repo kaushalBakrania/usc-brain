@@ -11,6 +11,7 @@
 - The inbox has a separate section for confirm orders, and the system tries to match each to a generated quotation. [src: 2026-10-21-cost-price-order-flow-walkthrough L110]
 - The order and the confirmation can come from different emails; the system matches them by items and ship name. [src: 2026-10-21-cost-price-order-flow-walkthrough L131]
 - A manual confirm button exists for an order whose confirmation email was not matched. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L436]
+- A test PO sent from a USC-domain email was not accepted, because the system treats that domain as USC's own. JP's send from another address went through. [src: 2026-11-12-ocean-victory-order-stock-po-test L52]
 
 ## Requirements
 - R-211 A way to confirm an order manually when the confirmation email is not recognized. (first raised 2026-11-03, last 2026-11-03, 1 meeting) [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L435]

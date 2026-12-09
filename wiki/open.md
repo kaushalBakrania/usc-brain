@@ -69,6 +69,7 @@
 - Q-066 2026-11-09 OPEN What does 'stock in and stock out by hand' mean? Kaushal said it needs the inventory demo first. Asked by Deborah Abraham. [src: 2026-11-09-supplier-bill-matching-test-plan L144-145]
 - Q-067 2026-11-09 OPEN Does uploading the captain signed invoice mean scanning a file, or only marking it as received? The answer was about acknowledgement and stayed unclear. Asked by Deborah Abraham. [src: 2026-11-09-supplier-bill-matching-test-plan L138-139]
 - Q-068 2026-11-09 OPEN Has the automatic sorting of bills into client invoices been tested or QA checked? Kaushal answered about team leave, not about testing. Asked by Deborah Abraham. [src: 2026-11-09-supplier-bill-matching-test-plan L172-173]
+- Q-069 2026-11-12 OPEN Why did every test vendor bill upload fail? Kaushal ruled out a duplicate of an existing bill and suspects the AI extraction. Asked by Kaushal. [src: 2026-11-12-ocean-victory-order-stock-po-test L545-547]
 
 ## Promises: Agility owes USC
 - P-001 2026-08-03 Agility to USC: plan for assorted items, tomorrow (2026-08-04). Kaushal. OPEN [src: 2026-08-03-vendor-invoice-price-list-demo L167-169]
@@ -198,6 +199,15 @@
 - P-176 2026-11-09 Agility to USC: Kaushal Bakrania: Expects most of Jp's client invoice issues to be fixed in tomorrow morning's update. Due 2026-11-10. OPEN [src: 2026-11-09-supplier-bill-matching-test-plan L226-228]
 - P-177 2026-11-09 Agility to USC: Kaushal Bakrania: Put the seafood price list together on the live app tomorrow morning. Due 2026-11-10. OPEN [src: 2026-11-09-supplier-bill-matching-test-plan L189]
 - P-178 2026-11-09 Agility to USC: Kaushal Bakrania: Give USC a demo of the inventory. OPEN [src: 2026-11-09-supplier-bill-matching-test-plan L145]
+- P-181 2026-11-12 Agility to USC: Kaushal: Add the check that compares the recomputed PO total with the client's PO total. OPEN [src: 2026-11-12-ocean-victory-order-stock-po-test L88]
+- P-182 2026-11-12 Agility to USC: Kaushal: Add a button to use stock alone and skip the vendor PO. OPEN [src: 2026-11-12-ocean-victory-order-stock-po-test L179]
+- P-183 2026-11-12 Agility to USC: Kaushal: Include prices in the stock step so staff can compare stock cost with the quoted price. OPEN [src: 2026-11-12-ocean-victory-order-stock-po-test L120]
+- P-184 2026-11-12 Agility to USC: Kaushal: Add a sub-category setting beside item categories. OPEN [src: 2026-11-12-ocean-victory-order-stock-po-test L153]
+- P-185 2026-11-12 Agility to USC: Kaushal: Show the pack description in pounds next to the cases on the vendor PO. OPEN [src: 2026-11-12-ocean-victory-order-stock-po-test L374]
+- P-186 2026-11-12 Agility to USC: Kaushal: Fix the shrimp easy-peel name mismatch so its pack options appear. OPEN [src: 2026-11-12-ocean-victory-order-stock-po-test L332]
+- P-187 2026-11-12 Agility to USC: Kaushal: Look into why all test vendor bill uploads failed. OPEN [src: 2026-11-12-ocean-victory-order-stock-po-test L553]
+- P-188 2026-11-12 Agility to USC: Kaushal: Continue the client invoice test the next day and upload a PriceSmart bill there. Due 2026-11-13. OPEN [src: 2026-11-12-ocean-victory-order-stock-po-test L556-557, L565]
+- P-189 2026-11-12 Agility to USC: Kaushal: Make the changes discussed in the call during the week. Deborah said it and Kaushal agreed. OPEN [src: 2026-11-12-ocean-victory-order-stock-po-test L568-569]
 
 ## Promises: USC owes Agility
 - P-008 2026-08-03 USC to Agility: Deborah to use the vendor invoice module for two or three days and send any additions. OPEN [src: 2026-08-03-vendor-invoice-price-list-demo L174-175]
@@ -253,3 +263,6 @@
 - P-173 2026-11-06 USC to Agility: Deborah Abraham: Test the new matching on Tuesday and Wednesday after Monday's walkthrough. Due 2026-11-11. OPEN [src: 2026-11-06-vendor-invoice-auto-matching-review L184]
 - P-179 2026-11-09 USC to Agility: Deborah Abraham: USC tests the uploaded features on Tuesday and Wednesday. Due 2026-11-11. OPEN [src: 2026-11-09-supplier-bill-matching-test-plan L242]
 - P-180 2026-11-09 USC to Agility: Jp: Record the testimonial video, possibly today. OPEN [src: 2026-11-09-supplier-bill-matching-test-plan L250-254]
+- P-190 2026-11-12 USC to Agility: JP: Get a PriceSmart bill for the next day's test. Due 2026-11-13. OPEN [src: 2026-11-12-ocean-victory-order-stock-po-test L570]
+- P-191 2026-11-12 USC to Agility: Deborah: Find a real quotation of about 30 to 40 lines for the live test, within the next week or two. OPEN [src: 2026-11-12-ocean-victory-order-stock-po-test L484, L487]
+- P-192 2026-11-12 USC to Agility: Deborah: Send a video she is working on for the team, probably on Saturday or Sunday (2026-11-14 or 2026-11-15). The line is garbled. OPEN [src: 2026-11-12-ocean-victory-order-stock-po-test L502]

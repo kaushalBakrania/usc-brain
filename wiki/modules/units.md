@@ -70,6 +70,8 @@
 - The solid-item conversion is being tested in QA to see if it works. [src: 2026-10-26-vendor-po-unit-change-rules L33]
 - Shrimp size is a count per pound. A smaller count means bigger shrimp. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L97]
 - Vendors bill vegetables in pounds and vessels order in kg. The system converts internally. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L249, L254]
+- Shrimp easy peel comes as 2 by 5 lb or 6 by 5 lb, and the staff must pick which case to buy. [src: 2026-11-12-ocean-victory-order-stock-po-test L322]
+- Kaushal said Trinidad Seafood is better given quantities in pounds than in kg. [src: 2026-11-12-ocean-victory-order-stock-po-test L247]
 
 ## Requirements
 - R-014 The system should calculate the per kg price itself when the line is entered in kg, instead of staff dividing by hand. (first raised 2026-08-20, last 2026-08-20, 1 meeting) [src: 2026-08-20-vendor-bill-units-per-case-review L183]
