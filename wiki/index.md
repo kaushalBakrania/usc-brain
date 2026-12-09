@@ -1,12 +1,12 @@
-Next IDs: D-106 R-235 Q-070 P-193
+Next IDs: D-109 R-246 Q-073 P-199
 
 # Index
 
 ## Core pages
 - [overview.md](overview.md): current state of the project, one line per module and the top open issues.
 - [calendar.md](calendar.md): every meeting by month, newest first.
-- [decisions.md](decisions.md): every decision, grouped by module (D-001 to D-105).
-- [open.md](open.md): open questions and promises both ways (Q-001 to Q-069, P-001 to P-192).
+- [decisions.md](decisions.md): every decision, grouped by module (D-001 to D-108).
+- [open.md](open.md): open questions and promises both ways (Q-001 to Q-072, P-001 to P-198).
 - [people.md](people.md): everyone who speaks, side, role, speaker-label aliases.
 - [glossary.md](glossary.md): USC terms, product terms, supplier names.
 - [log.md](log.md): append-only list of operations.
@@ -40,6 +40,7 @@ Next IDs: D-106 R-235 Q-070 P-193
 - [meetings/2026-11-06-vendor-invoice-auto-matching-review.md](meetings/2026-11-06-vendor-invoice-auto-matching-review.md): Vendor invoice matching and client billing flow
 - [meetings/2026-11-09-supplier-bill-matching-test-plan.md](meetings/2026-11-09-supplier-bill-matching-test-plan.md): USC and Tidal progress check before testing
 - [meetings/2026-11-12-ocean-victory-order-stock-po-test.md](meetings/2026-11-12-ocean-victory-order-stock-po-test.md): Ocean Victory order, stock check and vendor PO test
+- [meetings/2026-11-18-client-invoice-pack-descriptions-walkthrough.md](meetings/2026-11-18-client-invoice-pack-descriptions-walkthrough.md): Client invoice walkthrough: whole cases and descriptions
 
 ## Modules
 - [modules/vendor-bill.md](modules/vendor-bill.md): vendor invoice upload, allocation to inventory or vessel, links to client invoices.

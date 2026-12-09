@@ -30,6 +30,7 @@
 - The full inventory demo has not been given yet. [src: 2026-11-09-supplier-bill-matching-test-plan L145]
 - The purchase cost is remembered for stock because each purchase has its supplier invoice. [src: 2026-11-09-supplier-bill-matching-test-plan L155]
 - The stock check covers only USC inventory today. The pantry inventory will be checked once it is live. [src: 2026-11-12-ocean-victory-order-stock-po-test L163]
+- When a case is broken to fill a smaller order, the remaining fish goes into USC stock. [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L244]
 
 ## Requirements
 - R-004 Weight lines: cases differ in weight (9.5 to 10.1 kg), so allocate to a vessel by the actual weighed quantity; the balance stays for the next vessel (100 kg: 50.1 to one ship, 49.9 to the next). (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L72-83]

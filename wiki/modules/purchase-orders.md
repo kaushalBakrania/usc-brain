@@ -46,6 +46,7 @@
 - A PO remembers edits by vendor name and item description, as vendor bills do. [src: 2026-11-12-ocean-victory-order-stock-po-test L446-448]
 - From the PO screen the user can export or mail it directly. [src: 2026-11-12-ocean-victory-order-stock-po-test L456-458]
 - There is no PO preview. The PO must be downloaded to be seen, and it matches the screen including vessel name and PO number. [src: 2026-11-12-ocean-victory-order-stock-po-test L460-466]
+- The PO screen offers suggestions such as buying one case or two cases to cover extra quantity. [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L202]
 
 ## Requirements
 - R-026 On a PO, pre-packed goods such as macaroni need the pack size so the vendor sends the right size. (first raised 2026-08-31, last 2026-08-31, 1 meeting) [src: 2026-08-31-vendor-invoice-units-meat-boxes L445]

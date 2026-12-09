@@ -91,6 +91,9 @@
 - Apply: button on the confirmed order screen that takes the client's changed quantities into the order. (L38-44) [src: 2026-11-12-ocean-victory-order-stock-po-test]
 - Change pack: control under an item that lists pack options for the vendor line. (L333-336) [src: 2026-11-12-ocean-victory-order-stock-po-test]
 - Amber line: low-confidence match (48 percent in the demo) that takes nothing from stock until a quantity is typed. (L191) [src: 2026-11-12-ocean-victory-order-stock-po-test]
+- Assign to vessel: step that ties a vendor invoice to an order and its PO [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L82-90]
+- Description: free text on an invoice line that states the pack, read by the stock man and vessel crew [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L221]
+- Invoice quantity: the quantity billed, in the unit the client ordered [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L250]
 
 ## USC terms
 - Assorted yoghurt, assorted cookies: items ordered without flavour; the supplier mixes flavours. [src: 2026-08-03-vendor-invoice-price-list-demo L151-153, L158, L164]
@@ -155,6 +158,8 @@
 - Easy Peel (EZP): shrimp type Deborah describes as skin on and cheaper than the peeled kind. (L320) [src: 2026-11-12-ocean-victory-order-stock-po-test]
 - Bangamary (spelled Bangor Mary and Banga Mary in the transcript): fish item on the test order, bought by the case in three case sizes. (L231, L238) [src: 2026-11-12-ocean-victory-order-stock-po-test]
 - Shadow Benny (as transcribed): item in the USC price list that coriander should be a keyword for. (L136) [src: 2026-11-12-ocean-victory-order-stock-po-test]
+- Bulk fish: whole fish of mixed sizes in one case, weighed out by hand [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L260]
+- Pre-pack: goods in fixed packs, for example shrimp 6 packs of 5 lb per case [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L252]
 
 ## Suppliers
 - LJ Williams: supplies yoghurt (transcript also reads "LG" at L164). [src: 2026-08-03-vendor-invoice-price-list-demo L147, L153, L164]

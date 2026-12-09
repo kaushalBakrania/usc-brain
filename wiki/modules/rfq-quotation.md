@@ -87,6 +87,7 @@
 - An RFQ can run to 150 to 200 items. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L125]
 - Deb entered a customs charge in the quote. It goes in as an added item below the lines. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L380]
 - Deborah recalls from Jp that RFQ, quotation and vendor invoice testing went fine; this is second hand. [src: 2026-11-09-supplier-bill-matching-test-plan L158]
+- Quotations carry the offered packing size, such as 8 oz sour cream quoted against a 16 oz request. [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L353]
 
 ## Requirements
 - R-008 The client sees description, unit of measure, quantity, unit price, extension and remarks. Staff also see source (which supplier's price) and last updated. (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L281-295]
@@ -119,6 +120,7 @@
 - R-161 Quotes should take prices from the most current vendor invoice, which lives in the master file. (first raised 2026-10-20, last 2026-10-20, 1 meeting) [src: 2026-10-20-client-invoice-cost-and-customs-review L213]
 - R-187 On a client quotation the client's own units must stay. USC cannot switch them to packs when the client asks for cans or tins. (first raised 2026-10-26, last 2026-10-26, 1 meeting) [src: 2026-10-26-vendor-po-unit-change-rules L44]
 - R-201 Freeze the top information block of the review screen while scrolling a long RFQ. (first raised 2026-11-03, last 2026-11-03, 1 meeting) [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L23]
+- R-245 The offered pack size must go into the quotation remarks so the vessel sees it, otherwise they think the price is for the requested size. (first raised 2026-11-18, last 2026-11-18, 1 meeting) [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L360]
 
 ## Open
 - Q-004 OPEN Client export versus internal view. Q-005 OPEN Missing remark. P-004, P-005 OPEN. See [open.md](../open.md).
@@ -154,6 +156,7 @@
 - P-165 Freeze the top information block on the review screen. (status in open.md)
 
 ## History
+- 2026-11-18 R-245 raised: The offered pack size must go into the quotation remarks so the vessel sees it, otherwise they think the pric...
 - 2026-11-03 R-201 raised: Freeze the top information block of the review screen while scrolling a long RFQ.
 - 2026-10-26 R-187 raised: On a client quotation the client's own units must stay. USC cannot switch them to packs when the client asks ...
 - 2026-10-20 R-161 raised: Quotes should take prices from the most current vendor invoice, which lives in the master file.

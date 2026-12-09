@@ -44,7 +44,10 @@
 - D-092 2026-11-03 Edits will save automatically and the save button is replaced by an undo button. Deb agreed. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L240-241]
 - D-095 2026-11-03 The case count (17 cases of milk) will show on the client invoice through remarks carried forward from the quotation. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L583-584]
 - D-096 2026-11-06 Agility confirms it works from vendor invoices, which Deborah asked for, rather than from the PO. [src: 2026-11-06-vendor-invoice-auto-matching-review L61]
-- D-103 2026-11-12 Deborah will decide at client invoice stage whether extra goods from a full case go to the client or to stock. [src: 2026-11-12-ocean-victory-order-stock-po-test L281-286]
+- ~~D-103 2026-11-12 Deborah will decide at client invoice stage whether extra goods from a full case go to the client or to stock.~~ REPLACED by D-106 on 2026-11-18 [src: 2026-11-12-ocean-victory-order-stock-po-test L281-286]
+- D-106 2026-11-18 When a whole case exceeds the ordered quantity, the extra is not sent to USC stock. The whole case is sent to the client and the invoice quantity is edited up. [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L197]
+- D-107 2026-11-18 The notice about extra quantity is replaced by a suggestion on the line that staff accept or reject, with the description added, as on the PO screen. [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L200-205]
+- D-108 2026-11-18 No automatic pack math for whole-fish cases. Staff enter the weighed quantity and pieces by hand, and Kaushal adds an entry button on the line. [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L299-303]
 
 ## units
 - D-004 2026-08-20 Units per case is left empty, not 1, for items counted individually. It is filled only when the pack unit is case. [src: 2026-08-20-vendor-bill-units-per-case-review L21]

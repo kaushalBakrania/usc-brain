@@ -108,6 +108,10 @@
 - The vessel call view groups all supplier invoices for one ship visit. [src: 2026-11-09-supplier-bill-matching-test-plan L132-133]
 - Several vendor bills can be uploaded at once, and the app asks whether to separate them once it identifies them. [src: 2026-11-12-ocean-victory-order-stock-po-test L529]
 - In the demo every uploaded vendor bill failed. [src: 2026-11-12-ocean-victory-order-stock-po-test L543]
+- Confirm and sync on a vendor invoice also works as the goods receipt. [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L33]
+- On upload the system does not know which vessel or order the invoice is for. [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L82]
+- The invoice can be attached to an order from the list and from inside the invoice. [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L96]
+- An invoice can now be attached even when the vendor's PO reference differs from USC's PO number. Yesterday it was refused. [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L98-100]
 
 ## Requirements
 - R-003 USC wants vendor invoices linked to client invoice numbers (U0001 and up), shown both ways, so it can see where a purchase went. (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L65-70, L130-134]

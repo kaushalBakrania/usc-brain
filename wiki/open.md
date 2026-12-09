@@ -70,6 +70,9 @@
 - Q-067 2026-11-09 OPEN Does uploading the captain signed invoice mean scanning a file, or only marking it as received? The answer was about acknowledgement and stayed unclear. Asked by Deborah Abraham. [src: 2026-11-09-supplier-bill-matching-test-plan L138-139]
 - Q-068 2026-11-09 OPEN Has the automatic sorting of bills into client invoices been tested or QA checked? Kaushal answered about team leave, not about testing. Asked by Deborah Abraham. [src: 2026-11-09-supplier-bill-matching-test-plan L172-173]
 - Q-069 2026-11-12 OPEN Why did every test vendor bill upload fail? Kaushal ruled out a duplicate of an existing bill and suspects the AI extraction. Asked by Kaushal. [src: 2026-11-12-ocean-victory-order-stock-po-test L545-547]
+- Q-070 2026-11-18 OPEN Will the system add or subtract a pack from the requested quantity when cases are pre-packed, for example 10 packs of 5 lb? Asked by Deborah Abraham. [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L166-168]
+- Q-071 2026-11-18 OPEN Can the pack description (1 case, 60 lb) be filled in automatically on the client invoice line instead of typed? Asked by Deborah Abraham. [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L221]
+- Q-072 2026-11-18 OPEN Why does the extra-quantity suggestion not appear on the kingfish line? Asked by Kaushal Bakrania. [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L337]
 
 ## Promises: Agility owes USC
 - P-001 2026-08-03 Agility to USC: plan for assorted items, tomorrow (2026-08-04). Kaushal. OPEN [src: 2026-08-03-vendor-invoice-price-list-demo L167-169]
@@ -208,6 +211,11 @@
 - P-187 2026-11-12 Agility to USC: Kaushal: Look into why all test vendor bill uploads failed. OPEN [src: 2026-11-12-ocean-victory-order-stock-po-test L553]
 - P-188 2026-11-12 Agility to USC: Kaushal: Continue the client invoice test the next day and upload a PriceSmart bill there. Due 2026-11-13. OPEN [src: 2026-11-12-ocean-victory-order-stock-po-test L556-557, L565]
 - P-189 2026-11-12 Agility to USC: Kaushal: Make the changes discussed in the call during the week. Deborah said it and Kaushal agreed. OPEN [src: 2026-11-12-ocean-victory-order-stock-po-test L568-569]
+- P-193 2026-11-18 Agility to USC: Kaushal Bakrania: Find a way to handle the Trinidad Seafood kingfish case on the client invoice. Due 2026-11-19. OPEN [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L339]
+- P-194 2026-11-18 Agility to USC: Kaushal Bakrania: Add a button on the invoice line to enter how many fish or how many pounds to bill. OPEN [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L301]
+- P-195 2026-11-18 Agility to USC: Kaushal Bakrania: Share the internal remarks from the confirmed order on the client invoice. OPEN [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L324]
+- P-196 2026-11-18 Agility to USC: Kaushal Bakrania: Show the quoted size and the supplied-size description on the client invoice line, as with the sour cream. Due 2026-11-19. OPEN [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L335]
+- P-197 2026-11-18 Agility to USC: Kaushal Bakrania: Show a solution at the next meeting to settle this quickly. Due 2026-11-19. OPEN [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L364]
 
 ## Promises: USC owes Agility
 - P-008 2026-08-03 USC to Agility: Deborah to use the vendor invoice module for two or three days and send any additions. OPEN [src: 2026-08-03-vendor-invoice-price-list-demo L174-175]
@@ -266,3 +274,4 @@
 - P-190 2026-11-12 USC to Agility: JP: Get a PriceSmart bill for the next day's test. Due 2026-11-13. OPEN [src: 2026-11-12-ocean-victory-order-stock-po-test L570]
 - P-191 2026-11-12 USC to Agility: Deborah: Find a real quotation of about 30 to 40 lines for the live test, within the next week or two. OPEN [src: 2026-11-12-ocean-victory-order-stock-po-test L484, L487]
 - P-192 2026-11-12 USC to Agility: Deborah: Send a video she is working on for the team, probably on Saturday or Sunday (2026-11-14 or 2026-11-15). The line is garbled. OPEN [src: 2026-11-12-ocean-victory-order-stock-po-test L502]
+- P-198 2026-11-18 USC to Agility: Deborah Abraham: Film and send the USC video that Nihar asked for. Due 2026-11-22. OPEN [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L372]

@@ -72,6 +72,9 @@
 - Vendors bill vegetables in pounds and vessels order in kg. The system converts internally. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L249, L254]
 - Shrimp easy peel comes as 2 by 5 lb or 6 by 5 lb, and the staff must pick which case to buy. [src: 2026-11-12-ocean-victory-order-stock-po-test L322]
 - Kaushal said Trinidad Seafood is better given quantities in pounds than in kg. [src: 2026-11-12-ocean-victory-order-stock-po-test L247]
+- Deborah converts pounds to kg by dividing by 2.21, so 60 lb is 27.14 kg. [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L119]
+- A shrimp case is 6 packs of 5 lb, which is 30 lb. [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L252]
+- Trinidad Seafood cases carry the pack weight marked on the case, for example 60 lb. [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L209]
 
 ## Requirements
 - R-014 The system should calculate the per kg price itself when the line is entered in kg, instead of staff dividing by hand. (first raised 2026-08-20, last 2026-08-20, 1 meeting) [src: 2026-08-20-vendor-bill-units-per-case-review L183]
@@ -95,6 +98,8 @@
 - R-195 When an order is smaller than a whole case of a slow-moving item, USC sends the whole case; the system should point it out and USC decides. (first raised 2026-10-29, last 2026-10-29, 1 meeting) [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L160]
 - R-204 Prefer whole cases over breaking a case, even if slightly over the quantity ordered. (first raised 2026-11-03, last 2026-11-03, 1 meeting) [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L61]
 - R-219 On a quantity mismatch staff must be able to choose to break a case or send the whole case. (first raised 2026-11-06, last 2026-11-06, 1 meeting) [src: 2026-11-06-vendor-invoice-auto-matching-review L108]
+- R-235 A pre-packed pack is never broken. The client gets at least one whole pack and quantities are whole packs. (first raised 2026-11-18, last 2026-11-18, 1 meeting) [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L270]
+- R-236 The system should suggest whole packs for pre-packed goods and not tell staff to break a pack. (first raised 2026-11-18, last 2026-11-18, 1 meeting) [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L234]
 
 ## Open
 - P-010 Look into converting the per case price to a per kg price automatically. (status in open.md)
@@ -115,8 +120,10 @@
 - P-141 Make case quantity conversion work for kg, ounce and gram lines on vendor POs. Try today, otherwise Monday. (status in open.md)
 - Q-059 What is the solution for converting ounces to litres? Preet answered for solid items only (kg to grams to ounces), so liquids are not clearly covered. (status in open.md)
 - P-153 Retest the Friday and today's fixes once Agility says they are corrected. (status in open.md)
+- Q-070 Will the system add or subtract a pack from the requested quantity when cases are pre-packed, for example 10 packs of 5 lb? (status in open.md)
 
 ## History
+- 2026-11-18 R-235 raised: A pre-packed pack is never broken. The client gets at least one whole pack and quantities are whole packs. R-236 raised: The system should suggest whole packs for pre-packed goods and not tell staff to break a pack. Q-070 opened: Will the system add or subtract a pack from the requested quantity when cases are pre-packed, for example 10 ...
 - 2026-11-06 R-219 raised: On a quantity mismatch staff must be able to choose to break a case or send the whole case.
 - 2026-11-03 R-204 raised: Prefer whole cases over breaking a case, even if slightly over the quantity ordered.
 - 2026-10-29 R-195 raised: When an order is smaller than a whole case of a slow-moving item, USC sends the whole case; the system should...

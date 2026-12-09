@@ -1,6 +1,7 @@
 # Calendar
 
 ## 2026-11
+- 2026-11-18 | Client invoice walkthrough: whole cases and descriptions | working session | Kaushal walked Deborah through how a vendor invoice is attached to an order and flows into the client invoice, on the QA site because production was ... | [summary](meetings/2026-11-18-client-invoice-pack-descriptions-walkthrough.md)
 - 2026-11-12 | Ocean Victory order, stock check and vendor PO test | test feedback | Deborah (USC) and JP had been testing the Ocean Victory order. With Kaushal they applied a revised PO's quantities, checked stock before vendor POs, ... | [summary](meetings/2026-11-12-ocean-victory-order-stock-po-test.md)
 - 2026-11-09 | USC and Tidal progress check before testing | check-in | Kaushal walked Deborah through an eight point list in the meeting chat (supplier bill matching, vessel call view, captain signed copies, stock value)... | [summary](meetings/2026-11-09-supplier-bill-matching-test-plan.md)
 - 2026-11-06 | Vendor invoice matching and client billing flow | requirements and progress check-in | Deborah wanted to walk through the Wisdom vessel order and argued that client billing must run from the vendor invoice, not the PO, because the vendo... | [summary](meetings/2026-11-06-vendor-invoice-auto-matching-review.md)

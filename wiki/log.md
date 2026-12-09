@@ -29,3 +29,4 @@
 2026-12-09 ingest | 2026-11-06-vendor-invoice-auto-matching-review
 2026-12-09 ingest | 2026-11-09-supplier-bill-matching-test-plan
 2026-12-09 ingest | 2026-11-12-ocean-victory-order-stock-po-test
+2026-12-09 ingest | 2026-11-18-client-invoice-pack-descriptions-walkthrough
