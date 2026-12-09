@@ -8,16 +8,28 @@
 - The French fries conversion (one case equals four pieces, one piece equals 2 kg) was picked up from the invoice entry into the master catalog. [src: 2026-08-31-vendor-invoice-units-meat-boxes L127]
 - A correction made in the master catalog changes the master file and the inventory prices. [src: 2026-08-31-vendor-invoice-units-meat-boxes L338]
 - A pork item had a price of 27.5 in the master catalog but no unit. [src: 2026-08-31-vendor-invoice-units-meat-boxes L381]
+- The master catalog can be sorted by last updated, newest first. [src: 2026-09-04-case-counts-po-linking-shipserv L341]
+- The tick box on each master catalog row selects items for export and price lists. [src: 2026-09-04-case-counts-po-linking-shipserv L435]
+- The same item from the same supplier updates the existing entry's price rather than creating a duplicate. [src: 2026-09-04-case-counts-po-linking-shipserv L475]
+- Category and subcategory are empty on all catalogue items. [src: 2026-09-04-case-counts-po-linking-shipserv L445]
+- The catalogue has a per-case price column and a per-pack per-kg price column. [src: 2026-09-04-case-counts-po-linking-shipserv L423]
 
 ## Requirements
 - R-001 Assorted items are one item in stock, on the client invoice and in the generator, even though supplier lines carry flavours (example: 10 vanilla, 10 chocolate, 5 other = 30 packs shown as one line). (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L149-153, L158-160]
 - R-016 Users must be able to delete any unwanted item, such as a shipping line. (first raised 2026-08-20, last 2026-08-20, 1 meeting) [src: 2026-08-20-vendor-bill-units-per-case-review L390]
+- R-037 Deborah wants to see all items from one vendor invoice together in the master catalog without checking each item. (first raised 2026-09-04, last 2026-09-04, 1 meeting) [src: 2026-09-04-case-counts-po-linking-shipserv L362]
+- R-038 Catalogue items need categories (chicken, beef, pork, deli, dairy, cheese) so price lists can be built by category. (first raised 2026-09-04, last 2026-09-04, 1 meeting) [src: 2026-09-04-case-counts-po-linking-shipserv L438]
 
 ## Open
 - Q-003 OPEN How to build assorted items. P-001 OPEN Agility plan due 2026-08-04. See [open.md](../open.md).
 - Q-011 Were the pork loin and pork breast entries (unit and box mixed) calculated correctly in the master catalog? Deborah asked Agility to check. (status in open.md)
+- Q-014 How will master catalog items get categories when vendor invoices carry none? (status in open.md)
+- P-025 Allow searching the master catalog by vendor invoice number. (status in open.md)
+- P-026 Look into the case price showing the pound price and the French fries entries, and update the Google sheet with the answers. (status in open.md)
+- P-029 Send Agility a sample price list showing how items are categorized. (status in open.md)
 
 ## History
+- 2026-09-04 R-037 raised: Deborah wants to see all items from one vendor invoice together in the master catalog without checking each i... R-038 raised: Catalogue items need categories (chicken, beef, pork, deli, dairy, cheese) so price lists can be built by cat... Q-014 opened: How will master catalog items get categories when vendor invoices carry none?
 - 2026-08-31 D-011 agreed: The same item in different packaging is kept as separate rows, and the quotation generator shows the other packaging as... [src: 2026-08-31-vendor-invoice-units-meat-boxes L220] Q-011 opened: Were the pork loin and pork breast entries (unit and box mixed) calculated correctly in the master catalog? D...
 - 2026-08-20 R-016 raised: Users must be able to delete any unwanted item, such as a shipping line.
 - 2026-08-03 First meeting: R-001 raised. [src: 2026-08-03-vendor-invoice-price-list-demo L149-169]

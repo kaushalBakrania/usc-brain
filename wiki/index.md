@@ -1,12 +1,12 @@
-Next IDs: D-012 R-028 Q-013 P-020
+Next IDs: D-016 R-040 Q-016 P-032
 
 # Index
 
 ## Core pages
 - [overview.md](overview.md): current state of the project, one line per module and the top open issues.
 - [calendar.md](calendar.md): every meeting by month, newest first.
-- [decisions.md](decisions.md): every decision, grouped by module (D-001 to D-011).
-- [open.md](open.md): open questions and promises both ways (Q-001 to Q-012, P-001 to P-019).
+- [decisions.md](decisions.md): every decision, grouped by module (D-001 to D-015).
+- [open.md](open.md): open questions and promises both ways (Q-001 to Q-015, P-001 to P-031).
 - [people.md](people.md): everyone who speaks, side, role, speaker-label aliases.
 - [glossary.md](glossary.md): USC terms, product terms, supplier names.
 - [log.md](log.md): append-only list of operations.
@@ -16,6 +16,7 @@ Next IDs: D-012 R-028 Q-013 P-020
 - [meetings/2026-08-20-vendor-bill-units-per-case-review.md](meetings/2026-08-20-vendor-bill-units-per-case-review.md): Tidal and USC vendor bill units review
 - [meetings/2026-08-24-units-in-case-upload-fragment.md](meetings/2026-08-24-units-in-case-upload-fragment.md): Tidal X USC: units in a case fragment
 - [meetings/2026-08-31-vendor-invoice-units-meat-boxes.md](meetings/2026-08-31-vendor-invoice-units-meat-boxes.md): Vendor invoice test review, pack units and meat entries
+- [meetings/2026-09-04-case-counts-po-linking-shipserv.md](meetings/2026-09-04-case-counts-po-linking-shipserv.md): Case counts, order linking, ShipServ account
 
 ## Modules
 - [modules/vendor-bill.md](modules/vendor-bill.md): vendor invoice upload, allocation to inventory or vessel, links to client invoices.
@@ -32,6 +33,8 @@ Next IDs: D-012 R-028 Q-013 P-020
 - [modules/users-roles.md](modules/users-roles.md): created 2026-08-31.
 - [modules/purchase-orders.md](modules/purchase-orders.md): created 2026-08-31.
 - [modules/bug-reporter.md](modules/bug-reporter.md): created 2026-08-31.
+- [modules/portals-inbox.md](modules/portals-inbox.md): created 2026-09-04.
+- [modules/pantry.md](modules/pantry.md): created 2026-09-04.
 
 ## Specs and prep
 - None yet.

@@ -12,16 +12,20 @@
 - The stored unit conversion is checked when a new RFQ comes in, to get the right per kg and per case prices. [src: 2026-08-31-vendor-invoice-units-meat-boxes L129-131]
 - The quotation generator fetches one packaging price and offers other packaging in the supplier drop down. [src: 2026-08-31-vendor-invoice-units-meat-boxes L237]
 - Preferred vendors are set on the client record and get priority on that client's RFQs. [src: 2026-08-31-vendor-invoice-units-meat-boxes L505-507]
+- The quote list shows an email subject and no vessel name. [src: 2026-09-04-case-counts-po-linking-shipserv L223]
 
 ## Requirements
 - R-008 The client sees description, unit of measure, quantity, unit price, extension and remarks. Staff also see source (which supplier's price) and last updated. (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L281-295]
 - R-009 Export is for the client only; staff get a separate internal view, and can preview what the client will get before sending, because an email cannot be recalled. (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L305-316]
 - R-022 The quotation must show which packaging is used, because packaging changes the price and how it is bought from the supplier. (first raised 2026-08-31, last 2026-08-31, 1 meeting) [src: 2026-08-31-vendor-invoice-units-meat-boxes L234]
+- R-034 The quote list must show vessel name and client name, plus an order category (food, cabin, safety, bonded). (first raised 2026-09-04, last 2026-09-04, 1 meeting) [src: 2026-09-04-case-counts-po-linking-shipserv L240]
 
 ## Open
 - Q-004 OPEN Client export versus internal view. Q-005 OPEN Missing remark. P-004, P-005 OPEN. See [open.md](../open.md).
+- Q-013 How will the order category be known for a quote, given RFQ emails may not always name it? (status in open.md)
 
 ## History
+- 2026-09-04 R-034 raised: The quote list must show vessel name and client name, plus an order category (food, cabin, safety, bonded). Q-013 opened: How will the order category be known for a quote, given RFQ emails may not always name it?
 - 2026-08-31 R-022 raised: The quotation must show which packaging is used, because packaging changes the price and how it is bought fro...
 - 2026-08-03 First meeting: D-001 agreed; R-008, R-009 raised. [src: 2026-08-03-vendor-invoice-price-list-demo L200-316]
 

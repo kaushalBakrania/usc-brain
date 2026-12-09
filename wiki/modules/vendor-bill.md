@@ -7,7 +7,7 @@
 - USC puts the ship name on the vendor PO and writes the client invoice number on the physical bill. USC buys separately per ship where it can, to avoid confusion. [src: 2026-08-03-vendor-invoice-price-list-demo L12-14, L85-87, L134]
 - Deborah said the vendor invoice module "captured everything" on 2026-08-03. [src: 2026-08-03-vendor-invoice-price-list-demo L173]
 - D-002 2026-08-03 Upload asks inventory or vessel (one or several); any unassigned quantity goes to inventory. [src: 2026-08-03-vendor-invoice-price-list-demo L91-95, L102-103]
-- D-008 2026-08-20 For the pounds supplier, Deborah will write the box count (for example 24 boxes) in the description so it follows the line. [src: 2026-08-20-vendor-bill-units-per-case-review L536-539]
+- ~~D-008 2026-08-20 For the pounds supplier, Deborah will write the box count (for example 24 boxes) in the description so it follows the line.~~ REPLACED by D-012 on 2026-09-04 [src: 2026-08-20-vendor-bill-units-per-case-review L536-539]
 - Confirm and sync to inventory is refused when total units is empty, and the error lists the reasons. [src: 2026-08-20-vendor-bill-units-per-case-review L40]
 - The tested build still accepted a sync with empty units per case; Kaushal said it should not. [src: 2026-08-20-vendor-bill-units-per-case-review L54]
 - After sync, the sync button does not appear on edit; the change is made but not yet on Deborah's system. [src: 2026-08-20-vendor-bill-units-per-case-review L80]
@@ -18,6 +18,12 @@
 - Two different PDFs with the same invoice number are flagged as duplicate by invoice number. [src: 2026-08-31-vendor-invoice-units-meat-boxes L103]
 - Item name text does not change prices. Quantities, units per case, total units and unit price do. [src: 2026-08-31-vendor-invoice-units-meat-boxes L421]
 - For the French fries line the vendor invoice did not show the packing, so Deborah entered the packing by hand. [src: 2026-08-31-vendor-invoice-units-meat-boxes L118]
+- D-012 2026-09-04 Case or box counts for meat are entered manually in a separate notes field beside the item name, not inside the description and not automated; the note shows on client invoices and packing lists. [src: 2026-09-04-case-counts-po-linking-shipserv L139]
+- D-013 2026-09-04 Vendor invoices get a dropdown to assign them to a client order by vessel name, so they appear on the vendor PO page. [src: 2026-09-04-case-counts-po-linking-shipserv L167, L261]
+- Deborah currently types the box count next to the description in her invoice file by hand. [src: 2026-09-04-case-counts-po-linking-shipserv L74]
+- Supplier bills such as Lawrence's show the box count in brackets in the center of the line. [src: 2026-09-04-case-counts-po-linking-shipserv L98]
+- Handwritten supplier descriptions are misread and Deborah corrects them manually. [src: 2026-09-04-case-counts-po-linking-shipserv L148]
+- Pressing save, confirm and validate shows a centered pop-up listing the problems. [src: 2026-09-04-case-counts-po-linking-shipserv L288]
 
 ## Requirements
 - R-003 USC wants vendor invoices linked to client invoice numbers (U0001 and up), shown both ways, so it can see where a purchase went. (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L65-70, L130-134]
@@ -25,6 +31,9 @@
 - R-015 A Westco vendor invoice should be left identical to the supplier's wording when uploaded; conversion to kg or packs happens later in inventory. (first raised 2026-08-20, last 2026-08-20, 1 meeting) [src: 2026-08-20-vendor-bill-units-per-case-review L252-259]
 - R-020 Deborah wants staff to be able to fix unit terms at invoice upload instead of the administrator editing the master file afterwards. (first raised 2026-08-31, last 2026-08-31, 1 meeting) [src: 2026-08-31-vendor-invoice-units-meat-boxes L20]
 - R-024 Deborah expected a warning to check an entry that was stored with the wrong unit, and got none. (first raised 2026-08-31, last 2026-08-31, 1 meeting) [src: 2026-08-31-vendor-invoice-units-meat-boxes L266]
+- R-028 Vendor invoice assignment should offer vessel name, not only client name. (first raised 2026-09-04, last 2026-09-04, 1 meeting) [src: 2026-09-04-case-counts-po-linking-shipserv L170]
+- R-035 The validation pop-up must leave the item names readable so each message can be checked without closing it. (first raised 2026-09-04, last 2026-09-04, 1 meeting) [src: 2026-09-04-case-counts-po-linking-shipserv L308]
+- R-036 Show a note on the screen explaining the copy and paste keyboard shortcuts. (first raised 2026-09-04, last 2026-09-04, 1 meeting) [src: 2026-09-04-case-counts-po-linking-shipserv L324]
 
 ## Open
 - Q-001 OPEN Very long receipts. See [open.md](../open.md).
@@ -33,8 +42,12 @@
 - P-009 Fix the sync so a bill with empty total units is refused instead of being accepted into inventory. (status in open.md)
 - P-014 Ask the handwriting supplier (Lawrence) to write in block letters. (status in open.md)
 - P-019 Go through more of the system and send further findings. (status in open.md)
+- P-021 Add a notes field beside the item name for case counts that shows on client invoices and packing lists. (status in open.md)
+- P-022 Add the dropdown to assign vendor invoices to a vessel and show them on the vendor PO page. (status in open.md)
+- P-024 Make the validation pop-up readable so items are not blurred behind it. (status in open.md)
 
 ## History
+- 2026-09-04 D-012 replaces D-008. [src: 2026-09-04-case-counts-po-linking-shipserv L139] D-013 agreed: Vendor invoices get a dropdown to assign them to a client order by vessel name, so they appear on the vendor PO page. [src: 2026-09-04-case-counts-po-linking-shipserv L167, L261] R-028 raised: Vendor invoice assignment should offer vessel name, not only client name. R-035 raised: The validation pop-up must leave the item names readable so each message can be checked without closing it. R-036 raised: Show a note on the screen explaining the copy and paste keyboard shortcuts.
 - 2026-08-31 R-020 raised: Deborah wants staff to be able to fix unit terms at invoice upload instead of the administrator editing the m... R-024 raised: Deborah expected a warning to check an entry that was stored with the wrong unit, and got none.
 - 2026-08-20 D-008 agreed: For the pounds supplier, Deborah will write the box count (for example 24 boxes) in the description so it follows the l... [src: 2026-08-20-vendor-bill-units-per-case-review L536-539] R-015 raised: A Westco vendor invoice should be left identical to the supplier's wording when uploaded; conversion to kg or... Q-007 opened: Does a supplier's 'average 40 kg' mean 40 kg in one case? Deborah assumed yes and had not confirmed with the ...
 - 2026-08-03 First meeting: D-002 agreed; R-003, R-005 raised. [src: 2026-08-03-vendor-invoice-price-list-demo L91-103]

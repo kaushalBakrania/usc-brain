@@ -6,6 +6,7 @@
 - Goods bought for stock (example: 200 kg of tenderloin) are pulled from stock later. [src: 2026-08-03-vendor-invoice-price-list-demo L85-87]
 - D-009 2026-08-20 For meat, the exact billed weight (38.7 kg), not the nominal 40 kg, goes into inventory. [src: 2026-08-20-vendor-bill-units-per-case-review L314-315]
 - A line of 5 cases of 15 kg shows in inventory as 75 kg and 5 cases. [src: 2026-08-20-vendor-bill-units-per-case-review L417-418]
+- Received goods are marked with color stickers and name tags before cold storage. [src: 2026-09-04-case-counts-po-linking-shipserv L67]
 
 ## Requirements
 - R-004 Weight lines: cases differ in weight (9.5 to 10.1 kg), so allocate to a vessel by the actual weighed quantity; the balance stays for the next vessel (100 kg: 50.1 to one ship, 49.9 to the next). (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L72-83]

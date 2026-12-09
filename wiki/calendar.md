@@ -1,5 +1,8 @@
 # Calendar
 
+## 2026-09
+- 2026-09-04 | Case counts, order linking, ShipServ account | test feedback | Deborah went through her test findings on the vendor invoice flow: a case-count note for meat items, linking vendor invoices to client orders and ves... | [summary](meetings/2026-09-04-case-counts-po-linking-shipserv.md)
+
 ## 2026-08
 - 2026-08-31 | Vendor invoice test review, pack units and meat entries | test feedback | Agility walked Deborah and Matthew through Deborah's Google Sheet of vendor invoice test issues: unit terms such as C24 vs case, item memory, duplica... | [summary](meetings/2026-08-31-vendor-invoice-units-meat-boxes.md)
 - 2026-08-24 | Tidal X USC: units in a case fragment | fragment | Very short fragment, about 30 seconds of text. It starts mid-sentence and ends before the screen share. | [summary](meetings/2026-08-24-units-in-case-upload-fragment.md)

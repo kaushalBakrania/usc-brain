@@ -5,7 +5,9 @@
 
 ## vendor-bill
 - D-002 2026-08-03 Vendor invoice upload asks whether the goods go to inventory or to a vessel, and for a vessel whether one or several. Any quantity not assigned to a vessel goes to inventory. [src: 2026-08-03-vendor-invoice-price-list-demo L91-95, L102-103]
-- D-008 2026-08-20 For the pounds supplier, Deborah will write the box count (for example 24 boxes) in the description so it follows the line. [src: 2026-08-20-vendor-bill-units-per-case-review L536-539]
+- ~~D-008 2026-08-20 For the pounds supplier, Deborah will write the box count (for example 24 boxes) in the description so it follows the line.~~ REPLACED by D-012 on 2026-09-04 [src: 2026-08-20-vendor-bill-units-per-case-review L536-539]
+- D-012 2026-09-04 Case or box counts for meat are entered manually in a separate notes field beside the item name, not inside the description and not automated; the note shows on client invoices and packing lists. [src: 2026-09-04-case-counts-po-linking-shipserv L139]
+- D-013 2026-09-04 Vendor invoices get a dropdown to assign them to a client order by vessel name, so they appear on the vendor PO page. [src: 2026-09-04-case-counts-po-linking-shipserv L167, L261]
 
 ## client-invoice
 - D-003 2026-08-03 A client invoice asks, per line, whether the item comes from stock or from a purchase. [src: 2026-08-03-vendor-invoice-price-list-demo L115-118]
@@ -16,9 +18,13 @@
 - D-006 2026-08-20 Meats and fish sold by kg are entered in kg: units per case empty, unit size 1 kg, price per kg. [src: 2026-08-20-vendor-bill-units-per-case-review L177]
 - D-007 2026-08-20 For count items that vessels order by kg, Deborah will enter the weight of one pack as unit size in kg, and put the pack layout (for example 6 by 8 counts) in the description. [src: 2026-08-20-vendor-bill-units-per-case-review L362, L376]
 - D-010 2026-08-31 Unit size is a measurable unit (LBS, kg) and the line price is per pack unit (case, box). [src: 2026-08-31-vendor-invoice-units-meat-boxes L272-273, L349]
+- D-015 2026-09-04 Agility will use 2.2 as the pounds to kg factor, matching USC's usual rate; Deborah's own figure was also heard as 2.21. [src: 2026-09-04-case-counts-po-linking-shipserv L383]
 
 ## stock-ledger
 - D-009 2026-08-20 For meat, the exact billed weight (38.7 kg), not the nominal 40 kg, goes into inventory. [src: 2026-08-20-vendor-bill-units-per-case-review L314-315]
 
 ## items-vendor-lines
 - D-011 2026-08-31 The same item in different packaging is kept as separate rows, and the quotation generator shows the other packaging as an option. [src: 2026-08-31-vendor-invoice-units-meat-boxes L220]
+
+## confirmed-order
+- D-014 2026-09-04 Quote, confirmed order and vendor PO lists drop the email column and show client, vessel, category and the confirm order number instead of the quotation number. [src: 2026-09-04-case-counts-po-linking-shipserv L255, L259]

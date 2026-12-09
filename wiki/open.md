@@ -13,6 +13,9 @@
 - Q-010 2026-08-31 OPEN How should meat sold by pound in boxes of varying weight be entered? Kaushal doubted box should be used at all. Asked by Kaushal Bakrania. [src: 2026-08-31-vendor-invoice-units-meat-boxes L363]
 - Q-011 2026-08-31 OPEN Were the pork loin and pork breast entries (unit and box mixed) calculated correctly in the master catalog? Deborah asked Agility to check. Asked by Deborah. [src: 2026-08-31-vendor-invoice-units-meat-boxes L378]
 - Q-012 2026-08-31 OPEN How to keep box notes in item text out of later POs while still sending needed pack size: strip text in brackets, or add a packing note column. Asked by Kaushal Bakrania. [src: 2026-08-31-vendor-invoice-units-meat-boxes L444]
+- Q-013 2026-09-04 OPEN How will the order category be known for a quote, given RFQ emails may not always name it? Asked by Kaushal Bakrania. [src: 2026-09-04-case-counts-po-linking-shipserv L241]
+- Q-014 2026-09-04 OPEN How will master catalog items get categories when vendor invoices carry none? Asked by Kaushal Bakrania. [src: 2026-09-04-case-counts-po-linking-shipserv L447]
+- Q-015 2026-09-04 OPEN How many decimal places should converted kg weights keep? Deborah said four or five, Kaushal said two, and no result was stated. Asked by Deborah. [src: 2026-09-04-case-counts-po-linking-shipserv L372-377]
 
 ## Promises: Agility owes USC
 - P-001 2026-08-03 Agility to USC: plan for assorted items, tomorrow (2026-08-04). Kaushal. OPEN [src: 2026-08-03-vendor-invoice-price-list-demo L167-169]
@@ -31,8 +34,20 @@
 - P-016 2026-08-31 Agility to USC: Kaushal Bakrania: Add a feature that blocks wrong meat entries from reaching the master file. OPEN [src: 2026-08-31-vendor-invoice-units-meat-boxes L398]
 - P-017 2026-08-31 Agility to USC: Kaushal Bakrania: Think for a day or two about how POs treat box notes and pack size, then come back. OPEN [src: 2026-08-31-vendor-invoice-units-meat-boxes L455]
 - P-018 2026-08-31 Agility to USC: Kaushal Bakrania: Come up with a solution for the meat entries and for the box counts and show it to USC. OPEN [src: 2026-08-31-vendor-invoice-units-meat-boxes L513, L515]
+- P-020 2026-09-04 Agility to USC: Kaushal Bakrania: Make the bug reporter screenshot show the vendor invoice open inside, not the list behind it. OPEN [src: 2026-09-04-case-counts-po-linking-shipserv L39]
+- P-021 2026-09-04 Agility to USC: Kaushal Bakrania: Add a notes field beside the item name for case counts that shows on client invoices and packing lists. OPEN [src: 2026-09-04-case-counts-po-linking-shipserv L139]
+- P-022 2026-09-04 Agility to USC: Kaushal Bakrania: Add the dropdown to assign vendor invoices to a vessel and show them on the vendor PO page. OPEN [src: 2026-09-04-case-counts-po-linking-shipserv L261]
+- P-023 2026-09-04 Agility to USC: Kaushal Bakrania: Remove email from the list screens and add client, vessel, category and confirm order number. OPEN [src: 2026-09-04-case-counts-po-linking-shipserv L255]
+- P-024 2026-09-04 Agility to USC: Kaushal Bakrania: Make the validation pop-up readable so items are not blurred behind it. OPEN [src: 2026-09-04-case-counts-po-linking-shipserv L308-309]
+- P-025 2026-09-04 Agility to USC: Kaushal Bakrania: Allow searching the master catalog by vendor invoice number. OPEN [src: 2026-09-04-case-counts-po-linking-shipserv L365]
+- P-026 2026-09-04 Agility to USC: Kaushal Bakrania: Look into the case price showing the pound price and the French fries entries, and update the Google sheet with the answers. OPEN [src: 2026-09-04-case-counts-po-linking-shipserv L477]
+- P-027 2026-09-04 Agility to USC: Kaushal Bakrania: Post the copy and paste shortcuts in the WhatsApp group. OPEN [src: 2026-09-04-case-counts-po-linking-shipserv L329]
+- P-028 2026-09-04 Agility to USC: Kaushal Bakrania: Push all the changes after reviewing the last items. OPEN [src: 2026-09-04-case-counts-po-linking-shipserv L544]
 
 ## Promises: USC owes Agility
 - P-008 2026-08-03 USC to Agility: Deborah to use the vendor invoice module for two or three days and send any additions. OPEN [src: 2026-08-03-vendor-invoice-price-list-demo L174-175]
 - P-014 2026-08-20 USC to Agility: Deborah: Ask the handwriting supplier (Lawrence) to write in block letters. OPEN [src: 2026-08-20-vendor-bill-units-per-case-review L490]
 - P-019 2026-08-31 USC to Agility: Deborah: Go through more of the system and send further findings. OPEN [src: 2026-08-31-vendor-invoice-units-meat-boxes L502]
+- P-029 2026-09-04 USC to Agility: Deborah: Send Agility a sample price list showing how items are categorized. OPEN [src: 2026-09-04-case-counts-po-linking-shipserv L448]
+- P-030 2026-09-04 USC to Agility: Jp: Pay the ShipServ bills to restore the Trade Business account and tell Agility when done. OPEN [src: 2026-09-04-case-counts-po-linking-shipserv L524]
+- P-031 2026-09-04 USC to Agility: Deborah: Test the changes once they are pushed. OPEN [src: 2026-09-04-case-counts-po-linking-shipserv L543]

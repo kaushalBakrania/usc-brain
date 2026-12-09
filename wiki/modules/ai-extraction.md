@@ -9,6 +9,7 @@
 - Item learning depends on the same name; reordered words count as a different item. [src: 2026-08-20-vendor-bill-units-per-case-review L515-521]
 - Handwritten bills are misread, for example lbs not visible. [src: 2026-08-20-vendor-bill-units-per-case-review L475]
 - The Westco invoice date came out wrong for the first time in testing; Deborah corrected it. Another bill's date came out right. [src: 2026-08-20-vendor-bill-units-per-case-review L396, L419]
+- A case-count field that is empty on most invoices confuses the AI extraction. [src: 2026-09-04-case-counts-po-linking-shipserv L121]
 
 ## Requirements
 - None recorded yet.

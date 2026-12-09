@@ -10,6 +10,9 @@
 ## Open
 - P-012 Most of the changes discussed this week go live in production the next day. (status in open.md)
 - P-013 Update the status column on Deborah's Google Sheet as issues are fixed. (status in open.md)
+- P-027 Post the copy and paste shortcuts in the WhatsApp group. (status in open.md)
+- P-028 Push all the changes after reviewing the last items. (status in open.md)
+- P-031 Test the changes once they are pushed. (status in open.md)
 
 ## History
 - 2026-08-20 R-019 raised: Deborah wants a status column on her Google Sheet showing which issues are completed.

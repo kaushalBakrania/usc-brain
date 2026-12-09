@@ -20,6 +20,8 @@
 - Items can be priced by case, piece and dozen, because 12 pieces make a dozen. [src: 2026-08-31-vendor-invoice-units-meat-boxes L325]
 - A conversion that makes no sense, such as case to case, is rejected on save. [src: 2026-08-31-vendor-invoice-units-meat-boxes L192]
 - The case conversion feature was implemented the week before this meeting and is still being tested. [src: 2026-08-31-vendor-invoice-units-meat-boxes L398]
+- D-015 2026-09-04 Agility will use 2.2 as the pounds to kg factor, matching USC's usual rate; Deborah's own figure was also heard as 2.21. [src: 2026-09-04-case-counts-po-linking-shipserv L383]
+- The pounds to kg rate comes from a universal converter. [src: 2026-09-04-case-counts-po-linking-shipserv L369]
 
 ## Requirements
 - R-014 The system should calculate the per kg price itself when the line is entered in kg, instead of staff dividing by hand. (first raised 2026-08-20, last 2026-08-20, 1 meeting) [src: 2026-08-20-vendor-bill-units-per-case-review L183]
@@ -34,8 +36,10 @@
 - Q-010 How should meat sold by pound in boxes of varying weight be entered? Kaushal doubted box should be used at all. (status in open.md)
 - P-016 Add a feature that blocks wrong meat entries from reaching the master file. (status in open.md)
 - P-018 Come up with a solution for the meat entries and for the box counts and show it to USC. (status in open.md)
+- Q-015 How many decimal places should converted kg weights keep? Deborah said four or five, Kaushal said two, and no result was stated. (status in open.md)
 
 ## History
+- 2026-09-04 D-015 agreed: Agility will use 2.2 as the pounds to kg factor, matching USC's usual rate; Deborah's own figure was also heard as 2.21. [src: 2026-09-04-case-counts-po-linking-shipserv L383] Q-015 opened: How many decimal places should converted kg weights keep? Deborah said four or five, Kaushal said two, and no...
 - 2026-08-31 D-010 agreed: Unit size is a measurable unit (LBS, kg) and the line price is per pack unit (case, box). [src: 2026-08-31-vendor-invoice-units-meat-boxes L272-273, L349] R-023 raised: Eggs must work when ordered by case, by piece or by dozen. Q-009 opened: Should vendor invoice units be restricted to the recognized list with a drop down? Kaushal offered it, Debora... Q-010 opened: How should meat sold by pound in boxes of varying weight be entered? Kaushal doubted box should be used at al...
 - 2026-08-24 Q-008 opened: Deborah appears to ask whether units in a case is compulsory on file upload and why she has to enter 12 or 8 ...
 - 2026-08-20 D-004 agreed: Units per case is left empty, not 1, for items counted individually. It is filled only when the pack unit is case. [src: 2026-08-20-vendor-bill-units-per-case-review L21] D-005 agreed: A bulk case bought with pack unit case gets 1 in units per case (example: 15 kg chicken case). [src: 2026-08-20-vendor-bill-units-per-case-review L85] D-006 agreed: Meats and fish sold by kg are entered in kg: units per case empty, unit size 1 kg, price per kg. [src: 2026-08-20-vendor-bill-units-per-case-review L177] D-007 agreed: For count items that vessels order by kg, Deborah will enter the weight of one pack as unit size in kg, and put the pac... [src: 2026-08-20-vendor-bill-units-per-case-review L362, L376] R-014 raised: The system should calculate the per kg price itself when the line is entered in kg, instead of staff dividing... R-018 raised: Count items that vessels request by kg (corn on the cob) need pricing per kg without manual work.

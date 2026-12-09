@@ -22,6 +22,9 @@
 - Confirm and sync: the step that posts a reviewed vendor invoice into inventory. [src: 2026-08-31-vendor-invoice-units-meat-boxes L113]
 - Quotation generator: builds quotes and lists packaging options in the supplier drop down. [src: 2026-08-31-vendor-invoice-units-meat-boxes L237]
 - Report a bug: sidebar button that takes a screenshot with box, arrow, draw and blackout tools. [src: 2026-08-31-vendor-invoice-units-meat-boxes L487, L494]
+- Trade Basic, Trade Business, Trade Enterprise, premium profile: ShipServ account tiers; API access needs Business or Enterprise. [src: 2026-09-04-case-counts-po-linking-shipserv L496, L508]
+- Ship show, SIP show: transcript spellings, likely ShipServ (inferred from the RFQ portal context). [src: 2026-09-04-case-counts-po-linking-shipserv L481, L498]
+- Code generator: transcript spelling, likely the quote generator page (inferred). [src: 2026-09-04-case-counts-po-linking-shipserv L223]
 
 ## USC terms
 - Assorted yoghurt, assorted cookies: items ordered without flavour; the supplier mixes flavours. [src: 2026-08-03-vendor-invoice-price-list-demo L151-153, L158, L164]
@@ -33,6 +36,9 @@
 - C24: a unit code seen on a vendor invoice that staff should enter as case. [src: 2026-08-31-vendor-invoice-units-meat-boxes L14, L34]
 - Packing list: list used by stock staff to pull boxes for a ship, found by ship name and colour. [src: 2026-08-31-vendor-invoice-units-meat-boxes L409, L416]
 - Pack unit and unit size: price is per pack unit (case, box), and unit size is a measurable unit such as LBS or kg. [src: 2026-08-31-vendor-invoice-units-meat-boxes L273, L349]
+- Case and box: Deborah uses them as synonyms. [src: 2026-09-04-case-counts-po-linking-shipserv L106]
+- Color code sticker: sticker on each package so staff load the right goods. [src: 2026-09-04-case-counts-po-linking-shipserv L67, L272]
+- Andre: USC staff member (inferred) who summarizes the additional payments to verify. [src: 2026-09-04-case-counts-po-linking-shipserv L533]
 
 ## Suppliers
 - LJ Williams: supplies yoghurt (transcript also reads "LG" at L164). [src: 2026-08-03-vendor-invoice-price-list-demo L147, L153, L164]
@@ -40,3 +46,5 @@
 - Al Brasco: supplier named as an example for tracing a quality problem. [src: 2026-08-03-vendor-invoice-price-list-demo L124]
 - Westco (also Wesco, Western): vendor whose invoices were tested. [src: 2026-08-20-vendor-bill-units-per-case-review L257, L396]
 - Lawrence (also Lauren, Lawrence Mill): supplier with handwritten bills in pounds. [src: 2026-08-20-vendor-bill-units-per-case-review L454, L508]
+- Lawrence (Lawrence Marketing): meat supplier whose bills show weight and case counts. [src: 2026-09-04-case-counts-po-linking-shipserv L98, L111]
+- Hatco (heard as Hat code): supplier whose bill shows case counts per item. [src: 2026-09-04-case-counts-po-linking-shipserv L114, L144]
