@@ -1,6 +1,7 @@
 # Calendar
 
 ## 2026-11
+- 2026-11-27 | Tidal demo: inbox, invoices, pack changes, IFS prices | demo and requirements | Preet showed the improved inbox (automatic classification, an Others section) and Kaushal demoed client invoice updates: split by category, cash paym... | [summary](meetings/2026-11-27-inbox-invoice-packs-ifs-pricing.md)
 - 2026-11-24 | USC X Tidal: categories, invoice split, captain cash | check-in | Agility is still fixing issues found in testing yesterday, so nothing new was pushed. Kaushal wants to take quotations live first and estimated the I... | [summary](meetings/2026-11-24-categories-client-invoice-split-cash.md)
 - 2026-11-19 | Bug review, stock use and go-live plan | bug review and requirements | Kaushal had no demo because the changes from the day before are still in development. He asked how USC mixes stock and supplier buying, then went thr... | [summary](meetings/2026-11-19-bug-review-go-live-plan.md)
 - 2026-11-18 | Client invoice walkthrough: whole cases and descriptions | working session | Kaushal walked Deborah through how a vendor invoice is attached to an order and flows into the client invoice, on the QA site because production was ... | [summary](meetings/2026-11-18-client-invoice-pack-descriptions-walkthrough.md)

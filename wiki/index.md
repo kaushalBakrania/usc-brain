@@ -1,12 +1,12 @@
-Next IDs: D-114 R-264 Q-076 P-212
+Next IDs: D-119 R-278 Q-079 P-219
 
 # Index
 
 ## Core pages
 - [overview.md](overview.md): current state of the project, one line per module and the top open issues.
 - [calendar.md](calendar.md): every meeting by month, newest first.
-- [decisions.md](decisions.md): every decision, grouped by module (D-001 to D-113).
-- [open.md](open.md): open questions and promises both ways (Q-001 to Q-075, P-001 to P-211).
+- [decisions.md](decisions.md): every decision, grouped by module (D-001 to D-118).
+- [open.md](open.md): open questions and promises both ways (Q-001 to Q-078, P-001 to P-218).
 - [people.md](people.md): everyone who speaks, side, role, speaker-label aliases.
 - [glossary.md](glossary.md): USC terms, product terms, supplier names.
 - [log.md](log.md): append-only list of operations.
@@ -43,6 +43,7 @@ Next IDs: D-114 R-264 Q-076 P-212
 - [meetings/2026-11-18-client-invoice-pack-descriptions-walkthrough.md](meetings/2026-11-18-client-invoice-pack-descriptions-walkthrough.md): Client invoice walkthrough: whole cases and descriptions
 - [meetings/2026-11-19-bug-review-go-live-plan.md](meetings/2026-11-19-bug-review-go-live-plan.md): Bug review, stock use and go-live plan
 - [meetings/2026-11-24-categories-client-invoice-split-cash.md](meetings/2026-11-24-categories-client-invoice-split-cash.md): USC X Tidal: categories, invoice split, captain cash
+- [meetings/2026-11-27-inbox-invoice-packs-ifs-pricing.md](meetings/2026-11-27-inbox-invoice-packs-ifs-pricing.md): Tidal demo: inbox, invoices, pack changes, IFS prices
 
 ## Modules
 - [modules/vendor-bill.md](modules/vendor-bill.md): vendor invoice upload, allocation to inventory or vessel, links to client invoices.
@@ -68,6 +69,7 @@ Next IDs: D-114 R-264 Q-076 P-212
 - [modules/order-workspace.md](modules/order-workspace.md): created 2026-10-13.
 - [modules/delivery-slip.md](modules/delivery-slip.md): created 2026-10-13.
 - [modules/release-status.md](modules/release-status.md): created 2026-10-26.
+- [modules/price-lists.md](modules/price-lists.md): created 2026-11-27.
 
 ## Specs and prep
 - None yet.

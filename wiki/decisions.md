@@ -50,6 +50,9 @@
 - D-107 2026-11-18 The notice about extra quantity is replaced by a suggestion on the line that staff accept or reject, with the description added, as on the PO screen. [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L200-205]
 - D-108 2026-11-18 No automatic pack math for whole-fish cases. Staff enter the weighed quantity and pieces by hand, and Kaushal adds an entry button on the line. [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L299-303]
 - D-113 2026-11-24 For a cash client invoice (captain purchases), after the signed delivery note is uploaded the app asks whether cash was received. Accounts receivable updates only if yes. Deborah agreed. [src: 2026-11-24-categories-client-invoice-split-cash L69-70]
+- D-115 2026-11-27 The custom TT rate is used only when the TT invoice is produced; the rest of Tidal stays at the normal rate. [src: 2026-11-27-inbox-invoice-packs-ifs-pricing L73-74]
+- D-116 2026-11-27 On a short supply USC bills what was received, and a later vendor invoice attached to the same PO adds the balance. [src: 2026-11-27-inbox-invoice-packs-ifs-pricing L183-185, L189]
+- D-118 2026-11-27 Alternative pack options with margins are wanted only when the supplier cannot give the quoted size, not as a standing suggestion. [src: 2026-11-27-inbox-invoice-packs-ifs-pricing L266-269]
 
 ## units
 - D-004 2026-08-20 Units per case is left empty, not 1, for items counted individually. It is filled only when the pack unit is case. [src: 2026-08-20-vendor-bill-units-per-case-review L21]
@@ -67,6 +70,7 @@
 - D-070 2026-10-16 Pieces, tins, cans, jars and bottles are treated as the same as pieces automatically, so a price set per can also works for an order in pieces. [src: 2026-10-16-quote-to-invoice-test-walkthrough L183-189]
 - D-071 2026-10-16 Case and box are not treated as equal automatically. The user sets one case equals one box on the item when needed. [src: 2026-10-16-quote-to-invoice-test-walkthrough L152-156]
 - D-086 2026-10-26 Solid items get a conversion: kg to grams and grams to ounces, using the earlier formula. Jp accepted this. [src: 2026-10-26-vendor-po-unit-change-rules L31-32]
+- D-117 2026-11-27 For a 25 count tea box the unit size is one piece and one pack holds 25 pieces; Deborah and JP agreed. [src: 2026-11-27-inbox-invoice-packs-ifs-pricing L144-148]
 
 ## stock-ledger
 - D-009 2026-08-20 For meat, the exact billed weight (38.7 kg), not the nominal 40 kg, goes into inventory. [src: 2026-08-20-vendor-bill-units-per-case-review L314-315]
@@ -111,6 +115,7 @@
 ## data-migration
 - D-056 2026-10-05 Agility will delete the stale quotations, confirm orders and vendor POs and keep the master catalog, removing its double and wrong entries. Deborah agreed. [src: 2026-10-05-live-rfq-ifs-pricing-plan L297-300]
 - D-102 2026-11-09 Price and supplier updates before go-live are made in the master file, not through a vendor bill. [src: 2026-11-09-supplier-bill-matching-test-plan L204-205]
+- D-114 2026-11-27 Vendor invoices go to Agility as one photo per invoice in a zip folder by email; no PDF is needed. [src: 2026-11-27-inbox-invoice-packs-ifs-pricing L98, L106-107]
 
 ## training-rollout
 - D-057 2026-10-05 USC and Agility will run two RFQs through the full process live on Friday 2026-10-09. [src: 2026-10-05-live-rfq-ifs-pricing-plan L326-327]

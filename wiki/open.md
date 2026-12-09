@@ -75,7 +75,10 @@
 - Q-072 2026-11-18 OPEN Why does the extra-quantity suggestion not appear on the kingfish line? Asked by Kaushal Bakrania. [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L337]
 - Q-073 2026-11-19 OPEN How many portals does USC use? Kaushal believes only ShipServ; Deborah did not list the others and said she would send a video. Asked by Kaushal Bakrania. [src: 2026-11-19-bug-review-go-live-plan L296-299]
 - Q-074 2026-11-24 OPEN How big is USC's real catalog compared with the 1700 items in the master catalog? Deborah said 'Yeah' but gave no size. Asked by Kaushal. [src: 2026-11-24-categories-client-invoice-split-cash L52-53]
-- Q-075 2026-11-24 OPEN Which exchange rate applies for the USD-billed client who pays in TT is not stated. Deborah said it depends on what USC decides. Asked by Deborah. [src: 2026-11-24-categories-client-invoice-split-cash L138]
+- Q-075 2026-11-24 ANSWERED 2026-11-27 by D-115 Which exchange rate applies for the USD-billed client who pays in TT is not stated. Deborah said it depends on what USC decides. Asked by Deborah. [src: 2026-11-24-categories-client-invoice-split-cash L138]
+- Q-076 2026-11-27 OPEN If a quotation is already done and someone re-tags the email as RFQ, how is it avoided that the quotation is replaced, and will the next user see it was done already? Preet said a duplicate would replace it. Asked by Deborah. [src: 2026-11-27-inbox-invoice-packs-ifs-pricing L45-48]
+- Q-077 2026-11-27 OPEN Should each IFS item be linked to one vendor? Deborah leans to keeping it by vendor with JP choosing; Preet suggested picking the cheapest or the average automatically. Asked by Preet Dave. [src: 2026-11-27-inbox-invoice-packs-ifs-pricing L514]
+- Q-078 2026-11-27 OPEN How should the system tell that a branded item (for example Hans tomato sauce) and a generic tomato sauce line in the IFS list are the same product? Asked by Kaushal Bakrania. [src: 2026-11-27-inbox-invoice-packs-ifs-pricing L549]
 
 ## Promises: Agility owes USC
 - P-001 2026-08-03 Agility to USC: plan for assorted items, tomorrow (2026-08-04). Kaushal. OPEN [src: 2026-08-03-vendor-invoice-price-list-demo L167-169]
@@ -225,10 +228,14 @@
 - P-203 2026-11-19 Agility to USC: Kaushal Bakrania: Try to bring the catalog link to the vendor bill so users can fix a wrong match themselves. OPEN [src: 2026-11-19-bug-review-go-live-plan L464]
 - P-204 2026-11-19 Agility to USC: Kaushal Bakrania: Apply case conversion when matching the vendor bill to the PO in reconciliation. OPEN [src: 2026-11-19-bug-review-go-live-plan L488]
 - P-205 2026-11-19 Agility to USC: Kaushal Bakrania: Try to fix each problem raised in this call. OPEN [src: 2026-11-19-bug-review-go-live-plan L450]
-- P-206 2026-11-24 Agility to USC: Kaushal: Build the captain cash flow: signed delivery note upload, cash received prompt on cash invoices, accounts receivable updates only on yes. OPEN [src: 2026-11-24-categories-client-invoice-split-cash L69-71]
-- P-207 2026-11-24 Agility to USC: Kaushal: Add splitting a finalized client invoice into a new invoice to the development plan. OPEN [src: 2026-11-24-categories-client-invoice-split-cash L127]
+- P-206 2026-11-24 Agility to USC: Kaushal: Build the captain cash flow: signed delivery note upload, cash received prompt on cash invoices, accounts receivable updates only on yes. DONE 2026-11-27 [src: 2026-11-24-categories-client-invoice-split-cash L69-71; 2026-11-27-inbox-invoice-packs-ifs-pricing L60]
+- P-207 2026-11-24 Agility to USC: Kaushal: Add splitting a finalized client invoice into a new invoice to the development plan. DONE 2026-11-27 [src: 2026-11-24-categories-client-invoice-split-cash L127; 2026-11-27-inbox-invoice-packs-ifs-pricing L64]
 - P-208 2026-11-24 Agility to USC: Kaushal: Tell USC in the WhatsApp group when development and testing are done, then hold a meeting to show the changes. OPEN [src: 2026-11-24-categories-client-invoice-split-cash L127]
 - P-209 2026-11-24 Agility to USC: Kaushal: Tell Deborah when she can test client invoices. He asked for maybe a couple of days. OPEN [src: 2026-11-24-categories-client-invoice-split-cash L144-146]
+- P-212 2026-11-27 Agility to USC: Kaushal Bakrania: Add bulk selection so many lines can be moved into one category on the split. OPEN [src: 2026-11-27-inbox-invoice-packs-ifs-pricing L207]
+- P-213 2026-11-27 Agility to USC: Kaushal Bakrania: Check that the loaded vendor bills go properly into every section of the master file. OPEN [src: 2026-11-27-inbox-invoice-packs-ifs-pricing L110-111]
+- P-214 2026-11-27 Agility to USC: Kaushal Bakrania: Rework pack size handling so a changed pack size is detected and carried to the client invoice. First said over the weekend with a demo Monday, later said that is too much for the weekend and asked for a few days. OPEN [src: 2026-11-27-inbox-invoice-packs-ifs-pricing L427-429, L695]
+- P-215 2026-11-27 Agility to USC: Preet Dave: No meeting on Monday 2026-11-30 while the team works on the system; Preet will let USC know on Tuesday (about what is not stated). Due 2026-12-01. OPEN [src: 2026-11-27-inbox-invoice-packs-ifs-pricing L714-715]
 
 ## Promises: USC owes Agility
 - P-008 2026-08-03 USC to Agility: Deborah to use the vendor invoice module for two or three days and send any additions. OPEN [src: 2026-08-03-vendor-invoice-price-list-demo L174-175]
@@ -291,3 +298,6 @@
 - P-199 2026-11-19 USC to Agility: Deborah Abraham: Send Kaushal a video tomorrow (content tied to the portal question, not stated clearly). Due 2026-11-20. OPEN [src: 2026-11-19-bug-review-go-live-plan L302]
 - P-210 2026-11-24 USC to Agility: Deborah: Test the client invoices on USC's side once Agility finishes. OPEN [src: 2026-11-24-categories-client-invoice-split-cash L147]
 - P-211 2026-11-24 USC to Agility: JP: Gather from each supplier the items USC uses often as an Excel list with package, price before VAT and VAT, for price list upload. Deborah asked, JP answered 'Mhm, mhm. Yeah.' OPEN [src: 2026-11-24-categories-client-invoice-split-cash L59-62]
+- P-216 2026-11-27 USC to Agility: Deborah: Have staff photograph the November (and October) vendor bills next week and send them as a zip. OPEN [src: 2026-11-27-inbox-invoice-packs-ifs-pricing L436, L439]
+- P-217 2026-11-27 USC to Agility: Jean-Paul Abraham: Send Agility the IFS files, including the file that compares last year prices with new prices. OPEN [src: 2026-11-27-inbox-invoice-packs-ifs-pricing L484, L701-702]
+- P-218 2026-11-27 USC to Agility: Jean-Paul Abraham: Create the missing drop-down options for a sub sub category in settings. OPEN [src: 2026-11-27-inbox-invoice-packs-ifs-pricing L364-366]

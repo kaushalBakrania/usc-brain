@@ -96,6 +96,8 @@
 - Invoice quantity: the quantity billed, in the unit the client ordered [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L250]
 - catalog link: link on a quotation line to its master catalogue item, so a wrong match can be fixed by the user [src: 2026-11-19-bug-review-go-live-plan L462]
 - Item categories: Settings list that drives categories in the master catalog, e.g. provisions, bonded, cabin, dock, deck, engine, safety [src: 2026-11-24-categories-client-invoice-split-cash L85, L87]
+- Others: inbox section for non-business mail, removed from Tidal after seven days [src: 2026-11-27-inbox-invoice-packs-ifs-pricing L29]
+- Split by category: client invoice option that splits one RFQ into invoices per category [src: 2026-11-27-inbox-invoice-packs-ifs-pricing L64]
 
 ## USC terms
 - Assorted yoghurt, assorted cookies: items ordered without flavour; the supplier mixes flavours. [src: 2026-08-03-vendor-invoice-price-list-demo L151-153, L158, L164]
@@ -168,6 +170,9 @@
 - RFQ categories seen: food, hardware, cabin stores, bonded stores, electrical [src: 2026-11-19-bug-review-go-live-plan L388, L396]
 - TT dollars: Trinidad and Tobago currency, used when a client billed in USD pays in TT [src: 2026-11-24-categories-client-invoice-split-cash L132, L138]
 - Deck, cabin, engine, bonded stores: client budget departments that appear as separate client invoices [src: 2026-11-24-categories-client-invoice-split-cash L82, L92]
+- Bonded store: lines a client wants moved out and billed on a separate invoice [src: 2026-11-27-inbox-invoice-packs-ifs-pricing L215-217]
+- Rump: beef cut priced by origin (New Zealand, Uruguay, USA) [src: 2026-11-27-inbox-invoice-packs-ifs-pricing L453]
+- CProc and ShipServ: procurement portals; the transcript spells them 'C proc', 'ship show' and 'ship serve' [src: 2026-11-27-inbox-invoice-packs-ifs-pricing L678]
 
 ## Suppliers
 - LJ Williams: supplies yoghurt (transcript also reads "LG" at L164). [src: 2026-08-03-vendor-invoice-price-list-demo L147, L153, L164]

@@ -118,6 +118,9 @@
 - Supplier discounts are temporary and USC does not know when they end. [src: 2026-11-19-bug-review-go-live-plan L280]
 - Vendor bills carry the vendor's own item code, but the catalogue has no unique ID to match it with. [src: 2026-11-19-bug-review-go-live-plan L458]
 - Vendor bill lines are matched to the catalogue by words and synonyms, so a wrong match can lack the case conversion. [src: 2026-11-19-bug-review-go-live-plan L462]
+- A vendor invoice is first matched to a PO by number, then by lines, and reconciled against the invoice and the PO. [src: 2026-11-27-inbox-invoice-packs-ifs-pricing L123]
+- Vendor bill matching compares case to case and does not yet compare pack sizes. [src: 2026-11-27-inbox-invoice-packs-ifs-pricing L385]
+- More than one vendor invoice can be attached to one PO. [src: 2026-11-27-inbox-invoice-packs-ifs-pricing L189]
 
 ## Requirements
 - R-003 USC wants vendor invoices linked to client invoice numbers (U0001 and up), shown both ways, so it can see where a purchase went. (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L65-70, L130-134]

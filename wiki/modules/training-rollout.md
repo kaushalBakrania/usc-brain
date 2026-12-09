@@ -74,6 +74,7 @@
 - P-191 Find a real quotation of about 30 to 40 lines for the live test, within the next week or two. (status in open.md)
 - P-192 Send a video she is working on for the team, probably on Saturday or Sunday (2026-11-14 or 2026-11-15). The line is garbled. (status in open.md)
 - P-208 Tell USC in the WhatsApp group when development and testing are done, then hold a meeting to show the changes. (status in open.md)
+- P-215 No meeting on Monday 2026-11-30 while the team works on the system; Preet will let USC know on Tuesday (about what is not stated). (status in open.md)
 
 ## History
 - 2026-11-19 D-111 agreed: USC will start making its quotes in the system instead of Excel, module by module. [src: 2026-11-19-bug-review-go-live-plan L293-294]

@@ -76,6 +76,10 @@
 - A shrimp case is 6 packs of 5 lb, which is 30 lb. [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L252]
 - Trinidad Seafood cases carry the pack weight marked on the case, for example 60 lb. [src: 2026-11-18-client-invoice-pack-descriptions-walkthrough L209]
 - The cake mix example is 12 packs in a case. [src: 2026-11-19-bug-review-go-live-plan L256]
+- D-117 2026-11-27 For a 25 count tea box the unit size is one piece and one pack holds 25 pieces; Deborah and JP agreed. [src: 2026-11-27-inbox-invoice-packs-ifs-pricing L144-148]
+- A 25 count tea box has no unit size, so one piece is the unit size and one pack is 25 pieces. [src: 2026-11-27-inbox-invoice-packs-ifs-pricing L133, L147]
+- Blue Waters normally comes as 12 bottles of 1.5 per case, and Deborah expects that pack to show. [src: 2026-11-27-inbox-invoice-packs-ifs-pricing L152]
+- Case conversion used to cause many issues and now works, so Kaushal wants the same approach for pack size. [src: 2026-11-27-inbox-invoice-packs-ifs-pricing L427]
 
 ## Requirements
 - R-014 The system should calculate the per kg price itself when the line is entered in kg, instead of staff dividing by hand. (first raised 2026-08-20, last 2026-08-20, 1 meeting) [src: 2026-08-20-vendor-bill-units-per-case-review L183]
@@ -125,8 +129,10 @@
 - Q-070 Will the system add or subtract a pack from the requested quantity when cases are pre-packed, for example 10 packs of 5 lb? (status in open.md)
 - P-201 Look at why the cake mix case packaging was not converted. (status in open.md)
 - P-202 Look at auto-filling 1 case in packing details when a line is a whole case. (status in open.md)
+- P-214 Rework pack size handling so a changed pack size is detected and carried to the client invoice. First said over the weekend with a demo Monday, later said that is too much for the weekend and asked for a few days. (status in open.md)
 
 ## History
+- 2026-11-27 D-117 agreed: For a 25 count tea box the unit size is one piece and one pack holds 25 pieces; Deborah and JP agreed. [src: 2026-11-27-inbox-invoice-packs-ifs-pricing L144-148]
 - 2026-11-19 R-251 raised: When a line is exactly one whole case (for example 12 packs in a case), packing details should fill in 1 case...
 - 2026-11-18 R-235 raised: A pre-packed pack is never broken. The client gets at least one whole pack and quantities are whole packs. R-236 raised: The system should suggest whole packs for pre-packed goods and not tell staff to break a pack. Q-070 opened: Will the system add or subtract a pack from the requested quantity when cases are pre-packed, for example 10 ...
 - 2026-11-06 R-219 raised: On a quantity mismatch staff must be able to choose to break a case or send the whole case.

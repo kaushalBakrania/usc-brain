@@ -36,6 +36,7 @@
 - Small quantities can be served from stock when USC knows it has them; large ones are bought. [src: 2026-11-19-bug-review-go-live-plan L58]
 - One delivery can contain boxes of the same item with different weights. [src: 2026-11-19-bug-review-go-live-plan L175]
 - One speaker says the system already keeps such lines separate (speaker unclear, label Deborah). [src: 2026-11-19-bug-review-go-live-plan L187]
+- The ship chandler inventory lists items currently in USC's warehouse; confirm and sync now updates the existing row. [src: 2026-11-27-inbox-invoice-packs-ifs-pricing L127]
 
 ## Requirements
 - R-004 Weight lines: cases differ in weight (9.5 to 10.1 kg), so allocate to a vessel by the actual weighed quantity; the balance stays for the next vessel (100 kg: 50.1 to one ship, 49.9 to the next). (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L72-83]

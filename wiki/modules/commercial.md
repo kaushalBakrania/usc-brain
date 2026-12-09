@@ -17,6 +17,7 @@
 - D-083 2026-10-21 USC and Agility will talk again on Friday after testing; Preet agreed. [src: 2026-10-21-cost-price-order-flow-walkthrough L225-226]
 - Skin-off fish costs more than skin-on. When Deborah must supply skin-off she takes a much lower markup, 0 to 2 percent against about 30. [src: 2026-11-12-ocean-victory-order-stock-po-test L99]
 - IFS is one of USC's major clients and its prices are reset every quarter by hand. [src: 2026-11-19-bug-review-go-live-plan L90]
+- Deborah prefers quotations to price lists because prices move and she marks up price lists thinner at her own risk. [src: 2026-11-27-inbox-invoice-packs-ifs-pricing L570]
 
 ## Requirements
 - R-010 VAT must remain possible for local Trinidad-registered vessels, though it is never shown to international clients. (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L223-229]

@@ -32,3 +32,4 @@
 2026-12-09 ingest | 2026-11-18-client-invoice-pack-descriptions-walkthrough
 2026-12-09 ingest | 2026-11-19-bug-review-go-live-plan
 2026-12-09 ingest | 2026-11-24-categories-client-invoice-split-cash
+2026-12-09 ingest | 2026-11-27-inbox-invoice-packs-ifs-pricing
