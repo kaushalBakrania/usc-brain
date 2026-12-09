@@ -26,6 +26,8 @@
 - Q-023 2026-09-14 OPEN Which price should be used for the same item from several suppliers: always the latest, or the cheaper one when update dates are close? Preet will try approaches and report back. Asked by Preet Dave. [src: 2026-09-14-price-rule-keywords-pack-unit-review L48-50]
 - Q-024 2026-09-14 OPEN Why did the system say an invoice number already existed when the invoice dates were different? Is it a bug? Asked by Deborah. [src: 2026-09-14-price-rule-keywords-pack-unit-review L130]
 - Q-025 2026-09-14 OPEN Can the system alert Deborah to check the master file when a vendor invoice lacks proper case packaging? No answer was given. Asked by Deborah. [src: 2026-09-14-price-rule-keywords-pack-unit-review L162]
+- Q-026 2026-09-17 OPEN Whether a case of plain ripple cups is 20 packs of 25 is not confirmed. Deborah says she is not 100% sure, then later states it as 20 by 25. Asked by Deborah. [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L169]
+- Q-027 2026-09-17 OPEN How can a new finding be connected to the bug report it relates to? Kaushal's answer at L266 is garbled. Asked by Deborah. [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L265]
 
 ## Promises: Agility owes USC
 - P-001 2026-08-03 Agility to USC: plan for assorted items, tomorrow (2026-08-04). Kaushal. OPEN [src: 2026-08-03-vendor-invoice-price-list-demo L167-169]
@@ -67,6 +69,10 @@
 - P-050 2026-09-14 Agility to USC: Kaushal Bakrania: Fix the bug so the vendor name comes from the registered Vendor list. OPEN [src: 2026-09-14-price-rule-keywords-pack-unit-review L123]
 - P-051 2026-09-14 Agility to USC: Kaushal Bakrania: Add the case column Deborah asked for. OPEN [src: 2026-09-14-price-rule-keywords-pack-unit-review L79]
 - P-052 2026-09-14 Agility to USC: Kaushal Bakrania: Try the PriceSmart bill Deborah mentioned on Agility's side tomorrow. Due 2026-09-15. OPEN [src: 2026-09-14-price-rule-keywords-pack-unit-review L222-223]
+- P-054 2026-09-17 Agility to USC: Kaushal Bakrania: Push the latest build to production on Friday morning, with the fixes discussed. Due 2026-09-18. OPEN [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L204]
+- P-055 2026-09-17 Agility to USC: Kaushal Bakrania: Tell USC when the latest build is pushed so they can check over the weekend. OPEN [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L256]
+- P-056 2026-09-17 Agility to USC: Kaushal Bakrania: Make item memory store the latest price per unit and per pack, to flag large price differences at sync. OPEN [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L116]
+- P-057 2026-09-17 Agility to USC: Preet Dave: Build an API flow that fetches prices for certain items from PriceSmart and adds them to the catalog with the keyword price mark. OPEN [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L250]
 
 ## Promises: USC owes Agility
 - P-008 2026-08-03 USC to Agility: Deborah to use the vendor invoice module for two or three days and send any additions. OPEN [src: 2026-08-03-vendor-invoice-price-list-demo L174-175]
@@ -83,3 +89,4 @@
 - P-043 2026-09-08 USC to Agility: Deborah and Jp: Try the system and test RFQs and vendor invoices as much as possible; Deborah agreed at L317. OPEN [src: 2026-09-08-master-catalog-vegetables-pack-conversions L315-317]
 - P-044 2026-09-14 USC to Agility: Deborah: Send the file of PriceSmart item codes so Agility can upload it. Due 2026-09-14. OPEN [src: 2026-09-14-bug-review-bills-returns-pricing L152]
 - P-053 2026-09-14 USC to Agility: Deborah: Upload a bill (words garbled in the transcript) and show it at tomorrow's meeting. Due 2026-09-15. OPEN [src: 2026-09-14-price-rule-keywords-pack-unit-review L222]
+- P-058 2026-09-17 USC to Agility: Deborah: Upload invoices on the new build and try it out. OPEN [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L253]

@@ -24,6 +24,7 @@
 - The app currently picks the lowest price when an item has several suppliers. [src: 2026-09-14-price-rule-keywords-pack-unit-review L17]
 - Today the app compares update dates and picks the cheaper price when the gap is small. Preet says it can be changed to always use the latest date. [src: 2026-09-14-price-rule-keywords-pack-unit-review L34]
 - Staff sometimes call suppliers to confirm stock and lose out when the cheapest one is out. [src: 2026-09-14-price-rule-keywords-pack-unit-review L76]
+- Kaushal says RFQs ask for cases or packs and are priced per case. Deborah says ships can also ask for pieces and KG. [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L194-195]
 
 ## Requirements
 - R-008 The client sees description, unit of measure, quantity, unit price, extension and remarks. Staff also see source (which supplier's price) and last updated. (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L281-295]

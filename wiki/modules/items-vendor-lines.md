@@ -29,6 +29,13 @@
 - Item memory has a screen listing the items saved per vendor, shown for Albrosco. [src: 2026-09-14-price-rule-keywords-pack-unit-review L207]
 - Albrosco invoices give CS counts with no unit size, so Deborah enters sizes herself. [src: 2026-09-14-price-rule-keywords-pack-unit-review L178]
 - The DNM price list is uploaded to the master catalog every month. [src: 2026-09-14-price-rule-keywords-pack-unit-review L14]
+- D-032 2026-09-17 No pack price column is added to the vendor screen. Item memory instead stores the latest price per unit size and per pack and compares at each sync, with the screen unchanged. Deborah agrees. [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L126-130]
+- D-035 2026-09-17 PriceSmart prices come from vendor invoices, not fetched on each RFQ. Agility only maps the PriceSmart item code and description to the item. [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L244-248]
+- Item memory does not store prices at the moment. [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L116]
+- USC buys from PriceSmart as a supplier but gets no credit and pays cash or card. [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L233]
+- USC gave Agility an Excel list of the items bought at PriceSmart in the last two months. Deborah expects 10 to 15 missing items to be entered manually. [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L235-237]
+- PriceSmart carries items such as whole chicken and beef that USC does not buy there. [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L244]
+- Preet says PriceSmart has a public API. [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L220]
 
 ## Requirements
 - R-001 Assorted items are one item in stock, on the client invoice and in the generator, even though supplier lines carry flavours (example: 10 vanilla, 10 chocolate, 5 other = 30 packs shown as one line). (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L149-153, L158-160]
@@ -41,6 +48,9 @@
 - R-053 Show packaging in the master catalogue so users do not open each item. (first raised 2026-09-14, last 2026-09-14, 2 meetings) [src: 2026-09-14-bug-review-bills-returns-pricing L121; 2026-09-14-price-rule-keywords-pack-unit-review L82]
 - R-058 A generic keyword (for example instant noodles) should group different brands and packs of the same product. (first raised 2026-09-14, last 2026-09-14, 1 meeting) [src: 2026-09-14-price-rule-keywords-pack-unit-review L57-63]
 - R-059 If a vendor's monthly prices are unchanged, USC wants to keep the current price list for the next month without a new upload. (first raised 2026-09-14, last 2026-09-14, 1 meeting) [src: 2026-09-14-price-rule-keywords-pack-unit-review L14]
+- R-064 Staff need a pack price reference so they notice when a pack price is wrong even though bill totals match. (first raised 2026-09-17, last 2026-09-17, 1 meeting) [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L97]
+- R-067 PriceSmart prices should come from the uploaded bills into the master catalog. (first raised 2026-09-17, last 2026-09-17, 1 meeting) [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L231]
+- R-068 Deborah wants the PriceSmart item code kept against the item for when it is bought again. The wording is garbled. (first raised 2026-09-17, last 2026-09-17, 1 meeting) [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L237]
 
 ## Open
 - Q-003 OPEN How to build assorted items. P-001 OPEN Agility plan due 2026-08-04. See [open.md](../open.md).
@@ -54,8 +64,11 @@
 - P-042 Upload more items to see how previous cost behaves. (status in open.md)
 - Q-022 For a non produce item such as ketchup, does a bill or return slip update the item price? Preet asked for watermelon and ketchup. Deborah's reply for ketchup is garbled in the transcript. (status in open.md)
 - P-051 Add the case column Deborah asked for. (status in open.md)
+- P-056 Make item memory store the latest price per unit and per pack, to flag large price differences at sync. (status in open.md)
+- P-057 Build an API flow that fetches prices for certain items from PriceSmart and adds them to the catalog with the keyword price mark. (status in open.md)
 
 ## History
+- 2026-09-17 D-032 agreed: No pack price column is added to the vendor screen. Item memory instead stores the latest price per unit size and per p... [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L126-130] D-035 agreed: PriceSmart prices come from vendor invoices, not fetched on each RFQ. Agility only maps the PriceSmart item code and de... [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L244-248] R-064 raised: Staff need a pack price reference so they notice when a pack price is wrong even though bill totals match. R-067 raised: PriceSmart prices should come from the uploaded bills into the master catalog. R-068 raised: Deborah wants the PriceSmart item code kept against the item for when it is bought again. The wording is garb...
 - 2026-09-14 R-058 raised: A generic keyword (for example instant noodles) should group different brands and packs of the same product. R-059 raised: If a vendor's monthly prices are unchanged, USC wants to keep the current price list for the next month witho...
 - 2026-09-14 R-053 raised: Show packaging in the master catalogue so users do not open each item. Q-022 opened: For a non produce item such as ketchup, does a bill or return slip update the item price? Preet asked for wat...
 - 2026-09-08 R-044 raised: Freeze the item name column in the master catalog so it stays visible while scrolling right. Q-020 opened: When a re-uploaded cost is the same, does anything move into previous cost? Deborah was unsure.

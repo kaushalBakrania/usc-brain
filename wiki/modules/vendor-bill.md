@@ -44,6 +44,11 @@
 - The app warns when an invoice number is already stored. [src: 2026-09-14-price-rule-keywords-pack-unit-review L130]
 - A pack size change made on an invoice already in inventory does not change the master catalog. [src: 2026-09-14-price-rule-keywords-pack-unit-review L175]
 - Deborah finds prices calculate right on uploaded invoices when the case pack size is stated. [src: 2026-09-14-price-rule-keywords-pack-unit-review L148]
+- D-031 2026-09-17 After confirm and sync, staff can edit invoice fields that do not change prices (date, name, invoice number, email, address, item names) on the vendor invoice. Deborah agrees. [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L76-79]
+- After confirm and sync, an edited invoice and the master file conflicted and the conflicting item was not shown in the master catalog, to protect prices. [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L88]
+- A wrong units per case still passes the match check, because invoice totals match but the per-pack price is wrong. [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L97]
+- Kaushal says VAT of 12.5 is also added automatically (unit not stated). [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L106]
+- Deborah suspects an item went missing from the master file because she entered an earlier-dated invoice after a later one. [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L201-203]
 
 ## Requirements
 - R-003 USC wants vendor invoices linked to client invoice numbers (U0001 and up), shown both ways, so it can see where a purchase went. (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L65-70, L130-134]
@@ -57,6 +62,7 @@
 - R-047 At vendor invoice upload, record how it is paid (charge account, check, debit, credit card, cash) so a charge account goes straight to charge. (first raised 2026-09-08, last 2026-09-08, 1 meeting) [src: 2026-09-08-master-catalog-vegetables-pack-conversions L184-192]
 - R-050 Header totals at the top right of a vendor bill should be the figures printed on the bill. (first raised 2026-09-14, last 2026-09-14, 1 meeting) [src: 2026-09-14-bug-review-bills-returns-pricing L56]
 - R-052 PriceSmart bills need their item codes matched to descriptions and packaging, so these items and codes must be entered in the system. (first raised 2026-09-14, last 2026-09-14, 1 meeting) [src: 2026-09-14-bug-review-bills-returns-pricing L152]
+- R-063 Staff must be able to correct non-price details (name, invoice number, item description) from the invoice update screen, with the change showing in the master file, instead of going into the master file. (first raised 2026-09-17, last 2026-09-17, 1 meeting) [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L69-73]
 
 ## Open
 - Q-001 OPEN Very long receipts. See [open.md](../open.md).
@@ -75,8 +81,10 @@
 - P-050 Fix the bug so the vendor name comes from the registered Vendor list. (status in open.md)
 - P-052 Try the PriceSmart bill Deborah mentioned on Agility's side tomorrow. (status in open.md)
 - P-053 Upload a bill (words garbled in the transcript) and show it at tomorrow's meeting. (status in open.md)
+- P-054 Push the latest build to production on Friday morning, with the fixes discussed. (status in open.md)
 
 ## History
+- 2026-09-17 D-031 agreed: After confirm and sync, staff can edit invoice fields that do not change prices (date, name, invoice number, email, add... [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L76-79] R-063 raised: Staff must be able to correct non-price details (name, invoice number, item description) from the invoice upd...
 - 2026-09-14 D-030 agreed: The vendor name on a vendor invoice will come from the registered Vendor list, not the extracted name. [src: 2026-09-14-price-rule-keywords-pack-unit-review L123-125] Q-024 opened: Why did the system say an invoice number already existed when the invoice dates were different? Is it a bug?
 - 2026-09-14 R-050 raised: Header totals at the top right of a vendor bill should be the figures printed on the bill. R-052 raised: PriceSmart bills need their item codes matched to descriptions and packaging, so these items and codes must b... Q-021 opened: Can Agility connect to the PriceSmart website so a code on a bill pulls its full description?
 - 2026-09-08 D-020 agreed: The Confirm and sync to inventory button is not shown for that supplier, so its goods never enter stock. [src: 2026-09-08-master-catalog-vegetables-pack-conversions L175-177] R-047 raised: At vendor invoice upload, record how it is paid (charge account, check, debit, credit card, cash) so a charge...

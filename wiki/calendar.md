@@ -1,6 +1,7 @@
 # Calendar
 
 ## 2026-09
+- 2026-09-17 | Vendor invoice fixes, pack sizes and PriceSmart | test feedback | Deborah and JP went through problems found while uploading vendor invoices: edits not reaching the master file, wrong units per case giving wrong pac... | [summary](meetings/2026-09-17-vendor-invoice-fixes-pricesmart-codes.md)
 - 2026-09-14 | Price rules, keywords and pack unit review | test feedback and working session | Deborah (USC) and the Agility team went through which supplier price a quote should use, a keyword idea for grouping brands, and how pack unit and un... | [summary](meetings/2026-09-14-price-rule-keywords-pack-unit-review.md)
 - 2026-09-14 | Bug page walkthrough and vendor bill feedback | bug review and test feedback | Preet and Kaushal showed Deborah the bug reporting page (26 issues raised, with screenshots). The fixes are done but not yet on production. | [summary](meetings/2026-09-14-bug-review-bills-returns-pricing.md)
 - 2026-09-08 | USC and Tidal master catalog test feedback | test feedback | Deborah tested the pushed update. Per case, per dozen and per piece prices and the kg/LB maths looked right. A unit changed on a vendor invoice (box ... | [summary](meetings/2026-09-08-master-catalog-vegetables-pack-conversions.md)

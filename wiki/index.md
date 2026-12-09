@@ -1,12 +1,12 @@
-Next IDs: D-031 R-063 Q-026 P-054
+Next IDs: D-036 R-070 Q-028 P-059
 
 # Index
 
 ## Core pages
 - [overview.md](overview.md): current state of the project, one line per module and the top open issues.
 - [calendar.md](calendar.md): every meeting by month, newest first.
-- [decisions.md](decisions.md): every decision, grouped by module (D-001 to D-030).
-- [open.md](open.md): open questions and promises both ways (Q-001 to Q-025, P-001 to P-053).
+- [decisions.md](decisions.md): every decision, grouped by module (D-001 to D-035).
+- [open.md](open.md): open questions and promises both ways (Q-001 to Q-027, P-001 to P-058).
 - [people.md](people.md): everyone who speaks, side, role, speaker-label aliases.
 - [glossary.md](glossary.md): USC terms, product terms, supplier names.
 - [log.md](log.md): append-only list of operations.
@@ -21,6 +21,7 @@ Next IDs: D-031 R-063 Q-026 P-054
 - [meetings/2026-09-08-master-catalog-vegetables-pack-conversions.md](meetings/2026-09-08-master-catalog-vegetables-pack-conversions.md): USC and Tidal master catalog test feedback
 - [meetings/2026-09-14-bug-review-bills-returns-pricing.md](meetings/2026-09-14-bug-review-bills-returns-pricing.md): Bug page walkthrough and vendor bill feedback
 - [meetings/2026-09-14-price-rule-keywords-pack-unit-review.md](meetings/2026-09-14-price-rule-keywords-pack-unit-review.md): Price rules, keywords and pack unit review
+- [meetings/2026-09-17-vendor-invoice-fixes-pricesmart-codes.md](meetings/2026-09-17-vendor-invoice-fixes-pricesmart-codes.md): Vendor invoice fixes, pack sizes and PriceSmart
 
 ## Modules
 - [modules/vendor-bill.md](modules/vendor-bill.md): vendor invoice upload, allocation to inventory or vessel, links to client invoices.
@@ -41,6 +42,7 @@ Next IDs: D-031 R-063 Q-026 P-054
 - [modules/pantry.md](modules/pantry.md): created 2026-09-04.
 - [modules/returns.md](modules/returns.md): created 2026-09-08.
 - [modules/reports.md](modules/reports.md): created 2026-09-14.
+- [modules/bug-reporting.md](modules/bug-reporting.md): created 2026-09-17.
 
 ## Specs and prep
 - None yet.

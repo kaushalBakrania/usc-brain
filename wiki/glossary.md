@@ -35,6 +35,8 @@
 - Fallback totals: the system calculates header totals from the lines when the AI cannot find them on the bill [src: 2026-09-14-bug-review-bills-returns-pricing L75]
 - Return receipt: record that returns part of a received quantity and removes its price and quantity [src: 2026-09-14-bug-review-bills-returns-pricing L203]
 - Keywords: a column in the master catalog (Deborah's 'go to the right') proposed for a generic name like instant noodles. [src: 2026-09-14-price-rule-keywords-pack-unit-review L57-63]
+- Master file / master catalog: the item list with prices that invoice lines feed. [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L67, L88]
+- Invoice uploader / invoice update: the screen where staff upload and correct vendor invoices. [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L67, L69]
 
 ## USC terms
 - Assorted yoghurt, assorted cookies: items ordered without flavour; the supplier mixes flavours. [src: 2026-08-03-vendor-invoice-price-list-demo L151-153, L158, L164]
@@ -73,6 +75,7 @@
 - Albrosco: supplier whose invoices give CS counts without unit sizes (spelled El Brosco, Albrusco, Alberosco in the transcript). [src: 2026-09-14-price-rule-keywords-pack-unit-review L29, L42, L178]
 - Deal Foods Enterprises: vendor wrongly shown on an invoice instead of the correct seafood vendor. [src: 2026-09-14-price-rule-keywords-pack-unit-review L111-119]
 - Fun men chicken: a brand of instant noodles used as the example; ramen is another brand of the same product. [src: 2026-09-14-price-rule-keywords-pack-unit-review L17, L55-57]
+- Guy and Gordon (as transcribed): supplier named for the plain ripple cups sold by the pack. [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L169-173]
 
 ## Vessels and ports
 - Corn ship: vessel name read as a bill line, spelled 'count ship', 'can't ship' and 'conship' elsewhere in the transcript [src: 2026-09-14-bug-review-bills-returns-pricing L127, L131, L188, L192]

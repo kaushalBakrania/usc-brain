@@ -39,6 +39,14 @@
 - USC uses 2.21 lb per kg. [src: 2026-09-14-bug-review-bills-returns-pricing L48]
 - A pack unit like CS10PK cannot be converted, so the app needs the pack unit to be case. [src: 2026-09-14-price-rule-keywords-pack-unit-review L209]
 - Kaushal queried the unit GR (gram) and asked to use the standard unit instead; the replacement is garbled as 'T' in the transcript. [src: 2026-09-14-price-rule-keywords-pack-unit-review L187-189]
+- D-033 2026-09-17 An item bought in rolls is entered with roll as the case unit and one roll as the pack unit, so one case equals one roll. Deborah accepts it. [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L146-153]
+- D-034 2026-09-17 For cups, per kg, per pound and per ounce prices are shown but not used for pricing. [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L182-190]
+- The cream cheese bill said 12 by three counts, which is 36 per case, and the system picked 12. [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L95]
+- Item memory remembers units per case per item, so the next invoice with that item is corrected. [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L104]
+- Item memory also remembers unit size. [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L156]
+- The pack unit field is mandatory. For a roll item, enter roll, the same way as for KG. [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L143-149]
+- For the plain ripple cups the system worked out the price of one cup and called it a pack. [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L157]
+- Cups are saved as one case equals 20 and one pack has 25. [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L186]
 
 ## Requirements
 - R-014 The system should calculate the per kg price itself when the line is entered in kg, instead of staff dividing by hand. (first raised 2026-08-20, last 2026-08-20, 1 meeting) [src: 2026-08-20-vendor-bill-units-per-case-review L183]
@@ -49,6 +57,8 @@
 - R-054 Show item prices per kg, pound, liter and gallon. (first raised 2026-09-14, last 2026-09-14, 1 meeting) [src: 2026-09-14-bug-review-bills-returns-pricing L135]
 - R-061 The system should alert Deborah when an invoice lacks case packaging so she can check the master file packing. (first raised 2026-09-14, last 2026-09-14, 1 meeting) [src: 2026-09-14-price-rule-keywords-pack-unit-review L212-214]
 - R-062 Staff should not have to open each conversion to check it. Deborah wants conversions remembered. (first raised 2026-09-14, last 2026-09-14, 1 meeting) [src: 2026-09-14-price-rule-keywords-pack-unit-review L160]
+- R-065 When an item is not bought in a case, the actual unit bought (for example roll) must be specified. (first raised 2026-09-17, last 2026-09-17, 1 meeting) [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L139]
+- R-066 Cups need no per kg or per pound price. The ounce size only identifies the cup size, because a 6 ounce request cannot be filled with a 12 ounce cup. (first raised 2026-09-17, last 2026-09-17, 1 meeting) [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L177-179]
 
 ## Open
 - P-010 Look into converting the per case price to a per kg price automatically. (status in open.md)
@@ -63,8 +73,10 @@
 - Q-018 Why do two prices that should match differ by a few cents (transcribed as 2750 and 2755)? (status in open.md)
 - P-037 Investigate why the pound unit entered on a vendor invoice did not reach the master catalog. (status in open.md)
 - Q-025 Can the system alert Deborah to check the master file when a vendor invoice lacks proper case packaging? No answer was given. (status in open.md)
+- Q-026 Whether a case of plain ripple cups is 20 packs of 25 is not confirmed. Deborah says she is not 100% sure, then later states it as 20 by 25. (status in open.md)
 
 ## History
+- 2026-09-17 D-033 agreed: An item bought in rolls is entered with roll as the case unit and one roll as the pack unit, so one case equals one rol... [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L146-153] D-034 agreed: For cups, per kg, per pound and per ounce prices are shown but not used for pricing. [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L182-190] R-065 raised: When an item is not bought in a case, the actual unit bought (for example roll) must be specified. R-066 raised: Cups need no per kg or per pound price. The ounce size only identifies the cup size, because a 6 ounce reques... Q-026 opened: Whether a case of plain ripple cups is 20 packs of 25 is not confirmed. Deborah says she is not 100% sure, th...
 - 2026-09-14 R-061 raised: The system should alert Deborah when an invoice lacks case packaging so she can check the master file packing. R-062 raised: Staff should not have to open each conversion to check it. Deborah wants conversions remembered. Q-025 opened: Can the system alert Deborah to check the master file when a vendor invoice lacks proper case packaging? No a...
 - 2026-09-14 D-023 replaces D-015. [src: 2026-09-14-bug-review-bills-returns-pricing L42-44] D-024 agreed: 1 gallon is fixed at 4 liters, with no option to change it. [src: 2026-09-14-bug-review-bills-returns-pricing L143-146] R-054 raised: Show item prices per kg, pound, liter and gallon.
 - 2026-09-08 D-021 agreed: Pack conversions stay as the vendor supplied them on the invoice (for example 30 stays 30). Do not edit the conversion ... [src: 2026-09-08-master-catalog-vegetables-pack-conversions L263] D-022 agreed: The same product with a different pack size from a different vendor is a separate item and a separate stock line (24 do... [src: 2026-09-08-master-catalog-vegetables-pack-conversions L262-263, L267] R-045 raised: A unit changed on a vendor invoice (for example box to pound) must carry across to the master catalog automat... R-048 raised: Prices that should be equal for the same item (per kg against per LB, as discussed) must match up. Q-017 opened: Why did the pound unit set on the vendor invoice not transfer to the master catalog? Kaushal suspected timing... Q-018 opened: Why do two prices that should match differ by a few cents (transcribed as 2750 and 2755)?

@@ -10,6 +10,7 @@
 - D-019 2026-09-08 Items from the vegetable supplier (transcribed as Dylan Martinez, DM vegetables) are assigned straight to a ship and bypass inventory. [src: 2026-09-08-master-catalog-vegetables-pack-conversions L156-160]
 - Meat can be stored; Deborah gave its shelf life as about 2 years, as transcribed, against a week or two for vegetables. [src: 2026-09-08-master-catalog-vegetables-pack-conversions L148]
 - A receipt of 8 when 7 arrived would make stock look higher than the physical count. [src: 2026-09-14-bug-review-bills-returns-pricing L200]
+- The total units on the invoice line is what goes into stock. [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L111]
 
 ## Requirements
 - R-004 Weight lines: cases differ in weight (9.5 to 10.1 kg), so allocate to a vessel by the actual weighed quantity; the balance stays for the next vessel (100 kg: 50.1 to one ship, 49.9 to the next). (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L72-83]

@@ -13,6 +13,7 @@
 - D-013 2026-09-04 Vendor invoices get a dropdown to assign them to a client order by vessel name, so they appear on the vendor PO page. [src: 2026-09-04-case-counts-po-linking-shipserv L167, L261]
 - D-020 2026-09-08 The Confirm and sync to inventory button is not shown for that supplier, so its goods never enter stock. [src: 2026-09-08-master-catalog-vegetables-pack-conversions L175-177]
 - D-030 2026-09-14 The vendor name on a vendor invoice will come from the registered Vendor list, not the extracted name. [src: 2026-09-14-price-rule-keywords-pack-unit-review L123-125]
+- D-031 2026-09-17 After confirm and sync, staff can edit invoice fields that do not change prices (date, name, invoice number, email, address, item names) on the vendor invoice. Deborah agrees. [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L76-79]
 
 ## client-invoice
 - D-003 2026-08-03 A client invoice asks, per line, whether the item comes from stock or from a purchase. [src: 2026-08-03-vendor-invoice-price-list-demo L115-118]
@@ -28,6 +29,8 @@
 - D-022 2026-09-08 The same product with a different pack size from a different vendor is a separate item and a separate stock line (24 dozen eggs versus 30 dozen eggs). [src: 2026-09-08-master-catalog-vegetables-pack-conversions L262-263, L267]
 - D-023 2026-09-14 1 kg is 2.21 lb. This is the value USC uses today. [src: 2026-09-14-bug-review-bills-returns-pricing L42-44]
 - D-024 2026-09-14 1 gallon is fixed at 4 liters, with no option to change it. [src: 2026-09-14-bug-review-bills-returns-pricing L143-146]
+- D-033 2026-09-17 An item bought in rolls is entered with roll as the case unit and one roll as the pack unit, so one case equals one roll. Deborah accepts it. [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L146-153]
+- D-034 2026-09-17 For cups, per kg, per pound and per ounce prices are shown but not used for pricing. [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L182-190]
 
 ## stock-ledger
 - D-009 2026-08-20 For meat, the exact billed weight (38.7 kg), not the nominal 40 kg, goes into inventory. [src: 2026-08-20-vendor-bill-units-per-case-review L314-315]
@@ -37,6 +40,8 @@
 - D-011 2026-08-31 The same item in different packaging is kept as separate rows, and the quotation generator shows the other packaging as an option. [src: 2026-08-31-vendor-invoice-units-meat-boxes L220]
 - D-016 2026-09-07 The master catalogue keeps one row per supplier per item, with the latest date. Same supplier, item and price is shown once; different suppliers get separate rows. [src: 2026-09-07-master-catalogue-case-pricing-review L137]
 - D-017 2026-09-07 Box counts are removed from master catalogue item names and kept in a separate field. [src: 2026-09-07-master-catalogue-case-pricing-review L47]
+- D-032 2026-09-17 No pack price column is added to the vendor screen. Item memory instead stores the latest price per unit size and per pack and compares at each sync, with the screen unchanged. Deborah agrees. [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L126-130]
+- D-035 2026-09-17 PriceSmart prices come from vendor invoices, not fetched on each RFQ. Agility only maps the PriceSmart item code and description to the item. [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L244-248]
 
 ## confirmed-order
 - D-014 2026-09-04 Quote, confirmed order and vendor PO lists drop the email column and show client, vessel, category and the confirm order number instead of the quotation number. [src: 2026-09-04-case-counts-po-linking-shipserv L255, L259]
