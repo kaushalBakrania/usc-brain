@@ -36,3 +36,4 @@
 2026-12-09 ingest | 2026-12-01-real-bill-test-pack-ocado-pricesmart
 2026-12-09 ingest | 2026-12-07-bill-scans-ifs-pricesmart-update
 2026-12-09 overview | rewritten for 34 meetings, 2671 citations checked against raw line counts
+2026-12-10 lint | report only, no wiki changes: 65 questions open over 30 days, 48 promises past due, 9 duplicate glossary groups, module Current state sections are append-only logs
