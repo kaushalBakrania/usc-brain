@@ -1,12 +1,12 @@
-Next IDs: D-061 R-116 Q-041 P-103
+Next IDs: D-065 R-128 Q-045 P-115
 
 # Index
 
 ## Core pages
 - [overview.md](overview.md): current state of the project, one line per module and the top open issues.
 - [calendar.md](calendar.md): every meeting by month, newest first.
-- [decisions.md](decisions.md): every decision, grouped by module (D-001 to D-060).
-- [open.md](open.md): open questions and promises both ways (Q-001 to Q-040, P-001 to P-102).
+- [decisions.md](decisions.md): every decision, grouped by module (D-001 to D-064).
+- [open.md](open.md): open questions and promises both ways (Q-001 to Q-044, P-001 to P-114).
 - [people.md](people.md): everyone who speaks, side, role, speaker-label aliases.
 - [glossary.md](glossary.md): USC terms, product terms, supplier names.
 - [log.md](log.md): append-only list of operations.
@@ -27,6 +27,7 @@ Next IDs: D-061 R-116 Q-041 P-103
 - [meetings/2026-09-25-vendor-invoice-quotation-demo-review.md](meetings/2026-09-25-vendor-invoice-quotation-demo-review.md): Vendor Invoice and Quotation Review With USC
 - [meetings/2026-09-30-price-list-credit-notes-rfq-walkthrough.md](meetings/2026-09-30-price-list-credit-notes-rfq-walkthrough.md): Price list load, credit notes and RFQ check
 - [meetings/2026-10-05-live-rfq-ifs-pricing-plan.md](meetings/2026-10-05-live-rfq-ifs-pricing-plan.md): Live RFQ test, IFS pricing and Friday plan
+- [meetings/2026-10-12-test-quote-po-client-invoice-review.md](meetings/2026-10-12-test-quote-po-client-invoice-review.md): Test quote, PO and client invoice walkthrough
 
 ## Modules
 - [modules/vendor-bill.md](modules/vendor-bill.md): vendor invoice upload, allocation to inventory or vessel, links to client invoices.

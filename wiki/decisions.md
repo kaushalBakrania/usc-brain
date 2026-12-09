@@ -28,6 +28,8 @@
 - D-031 2026-09-17 After confirm and sync, staff can edit invoice fields that do not change prices (date, name, invoice number, email, address, item names) on the vendor invoice. Deborah agrees. [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L76-79]
 - D-042 2026-09-24 Charge account purchases use Not paid yet with a date and a reference note. No separate charge account status is added. [src: 2026-09-24-quotation-price-vat-bill-status L65-70]
 - D-043 2026-09-24 Paid in full will accept a payment date up to one week in the future. [src: 2026-09-24-quotation-price-vat-bill-status L77-78]
+- D-061 2026-10-12 The price-change alert threshold will be 25 percent instead of the current level above 100 percent. Kaushal also floated different thresholds per category. [src: 2026-10-12-test-quote-po-client-invoice-review L176-177]
+- D-063 2026-10-12 For now a purchase with no vendor bill is entered by hand as a client invoice line, not as a vendor invoice. Custom or manual vendor bills wait until the core flow works. [src: 2026-10-12-test-quote-po-client-invoice-review L390-392, L397, L400]
 
 ## client-invoice
 - D-003 2026-08-03 A client invoice asks, per line, whether the item comes from stock or from a purchase. [src: 2026-08-03-vendor-invoice-price-list-demo L115-118]
@@ -61,6 +63,7 @@
 - D-038 2026-09-22 Items added from a quote line wait in pending review. Anything that affects a price or adds to the master catalog is reviewed by an admin first. [src: 2026-09-22-quotation-picker-catalog-approval-returns L180, L198]
 - D-039 2026-09-22 One master catalog, not a separate quotes section. Each price shows its source (historical quotation or vendor invoice) and its date. [src: 2026-09-22-quotation-picker-catalog-approval-returns L220]
 - D-053 2026-09-30 New vendors without invoices are created with fake emails; the fake email is replaced when the first real invoice from that vendor arrives. [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L128-133]
+- D-062 2026-10-12 Frozen items get a frozen keyword (frozen, FZ or DF) in the catalogue keywords; items without it are treated as fresh. [src: 2026-10-12-test-quote-po-client-invoice-review L185-189]
 
 ## confirmed-order
 - D-014 2026-09-04 Quote, confirmed order and vendor PO lists drop the email column and show client, vessel, category and the confirm order number instead of the quotation number. [src: 2026-09-04-case-counts-po-linking-shipserv L255, L259]
@@ -83,3 +86,4 @@
 ## training-rollout
 - D-057 2026-10-05 USC and Agility will run two RFQs through the full process live on Friday 2026-10-09. [src: 2026-10-05-live-rfq-ifs-pricing-plan L326-327]
 - D-060 2026-10-05 USC will hold its own RFQ testing until the Friday session while Agility cleans the system; Deborah agreed. [src: 2026-10-05-live-rfq-ifs-pricing-plan L323-324]
+- D-064 2026-10-12 Change requests beyond the list Kaushal noted today go in through the report-a-bug screen. [src: 2026-10-12-test-quote-po-client-invoice-review L589-590]

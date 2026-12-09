@@ -54,6 +54,9 @@
 - Payment run: accounts payable screen where unpaid invoices due by a date are ticked and paid together. [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L612-655]
 - Vendor return: a return of goods or money against a vendor invoice, made from the vendor side. [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L421-428]
 - Competitor price: a field on the quote screen where USC wants IFS fixed prices (L279) [src: 2026-10-05-live-rfq-ifs-pricing-plan L279]
+- Crawl: the step where the AI reads the whole RFQ email before the quote is made; about 6 to 7 minutes. [src: 2026-10-12-test-quote-po-client-invoice-review L32-36]
+- Confirm order: the client's order after a quote; created from the client email or by hand. [src: 2026-10-12-test-quote-po-client-invoice-review L333-337]
+- Vendor 1, 2, 3: vendor price columns on the client invoice, one per PO vendor. [src: 2026-10-12-test-quote-po-client-invoice-review L482-485]
 
 ## USC terms
 - Assorted yoghurt, assorted cookies: items ordered without flavour; the supplier mixes flavours. [src: 2026-08-03-vendor-invoice-price-list-demo L151-153, L158, L164]
@@ -88,6 +91,8 @@
 - Pantry: a separate USC area with its own stock and invoices (L18-20, L148) [src: 2026-10-05-live-rfq-ifs-pricing-plan L18-20, L148]
 - IFS: a USC client that buys from a fixed price list refreshed every three months (L168-172) [src: 2026-10-05-live-rfq-ifs-pricing-plan L168-172]
 - Fixed prices: the prices USC gave IFS on its price list (L202-204) [src: 2026-10-05-live-rfq-ifs-pricing-plan L202-204]
+- FZ and DF: shorthand for frozen used on ships' lists. [src: 2026-10-12-test-quote-po-client-invoice-review L185]
+- Packing list remarks: where Deborah tells a vendor mixed pack sizes for one line. [src: 2026-10-12-test-quote-po-client-invoice-review L214]
 
 ## Suppliers
 - LJ Williams: supplies yoghurt (transcript also reads "LG" at L164). [src: 2026-08-03-vendor-invoice-price-list-demo L147, L153, L164]
@@ -113,7 +118,11 @@
 - Blue Waters: water supplier used in the return example. [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L498-502]
 - Camacho Brothers, Associative Brands Limited, LJ Williams: new vendors created without invoices. [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L126, L133]
 - PriceSmart (spoken as Price Smart or PriceMart): a major supplier USC buys from (L10-14) [src: 2026-10-05-live-rfq-ifs-pricing-plan L10-14]
+- Flanders: frozen cauliflower item in the catalogue (as transcribed, 'Flanders best'). [src: 2026-10-12-test-quote-po-client-invoice-review L182]
+- A Trinidad vendor that is also a ship chandler: USC never puts the vessel name on POs to him. [src: 2026-10-12-test-quote-po-client-invoice-review L440]
+- Brussels sprouts seller and mango seller: small local suppliers who give no bill and are paid cash or cheque. [src: 2026-10-12-test-quote-po-client-invoice-review L382, L402]
 
 ## Vessels and ports
 - Corn ship: vessel name read as a bill line, spelled 'count ship', 'can't ship' and 'conship' elsewhere in the transcript [src: 2026-09-14-bug-review-bills-returns-pricing L127, L131, L188, L192]
 - Hulk: vessel name as transcribed; JP's RFQs for it went to the error section. [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L155]
+- ABC vessel: placeholder vessel name Deborah used as an example. [src: 2026-10-12-test-quote-po-client-invoice-review L434]

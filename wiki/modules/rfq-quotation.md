@@ -70,6 +70,10 @@
 - Tidal's IFS price request screen shows filled prices and red rows for missing prices, for one ship. [src: 2026-10-05-live-rfq-ifs-pricing-plan L190-194]
 - The quote screen has a column for markup on supplier price. [src: 2026-10-05-live-rfq-ifs-pricing-plan L250]
 - The quote screen has a competitor price field; USC wants it to hold the IFS fixed prices set each quarter. [src: 2026-10-05-live-rfq-ifs-pricing-plan L279]
+- On a quote line the user can swap the chosen catalogue item for another. [src: 2026-10-12-test-quote-po-client-invoice-review L306]
+- A quote line shows the quantity asked and the quantity offered, for example 18 bottles asked and 18 pieces offered. [src: 2026-10-12-test-quote-po-client-invoice-review L307]
+- An item can be added to a quote with a unit, and a fetch price button gets the price. [src: 2026-10-12-test-quote-po-client-invoice-review L319]
+- The markup applies automatically on a quote, and a custom expense can be entered; Deborah set it at 175 in the test. [src: 2026-10-12-test-quote-po-client-invoice-review L324]
 
 ## Requirements
 - R-008 The client sees description, unit of measure, quantity, unit price, extension and remarks. Staff also see source (which supplier's price) and last updated. (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L281-295]

@@ -64,6 +64,7 @@
 - R-062 Staff should not have to open each conversion to check it. Deborah wants conversions remembered. (first raised 2026-09-14, last 2026-09-14, 1 meeting) [src: 2026-09-14-price-rule-keywords-pack-unit-review L160]
 - R-065 When an item is not bought in a case, the actual unit bought (for example roll) must be specified. (first raised 2026-09-17, last 2026-09-17, 1 meeting) [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L139]
 - R-066 Cups need no per kg or per pound price. The ounce size only identifies the cup size, because a 6 ounce request cannot be filled with a 12 ounce cup. (first raised 2026-09-17, last 2026-09-17, 1 meeting) [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L177-179]
+- R-119 When the requested quantity does not fit whole vendor packs, Deborah wants to be able to supply as close as possible with two pack sizes (for example 2 bags of 10 kg plus 2 packs of 2 kg) and wants to test this through POs. (first raised 2026-10-12, last 2026-10-12, 1 meeting) [src: 2026-10-12-test-quote-po-client-invoice-review L212-216]
 
 ## Open
 - P-010 Look into converting the per case price to a per kg price automatically. (status in open.md)
@@ -80,8 +81,10 @@
 - Q-025 Can the system alert Deborah to check the master file when a vendor invoice lacks proper case packaging? No answer was given. (status in open.md)
 - Q-026 Whether a case of plain ripple cups is 20 packs of 25 is not confirmed. Deborah says she is not 100% sure, then later states it as 20 by 25. (status in open.md)
 - Q-039 On Friday, check whether the vendor POs use the supplier's preferred units, and the same for client documents (wording garbled). (status in open.md)
+- Q-041 How should a 25 kg request be quoted and bought when the vendor sells 10 kg bags and the PO needs whole bags? (status in open.md)
 
 ## History
+- 2026-10-12 R-119 raised: When the requested quantity does not fit whole vendor packs, Deborah wants to be able to supply as close as p... Q-041 opened: How should a 25 kg request be quoted and bought when the vendor sells 10 kg bags and the PO needs whole bags?
 - 2026-10-05 Q-039 opened: On Friday, check whether the vendor POs use the supplier's preferred units, and the same for client documents...
 - 2026-09-17 D-033 agreed: An item bought in rolls is entered with roll as the case unit and one roll as the pack unit, so one case equals one rol... [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L146-153] D-034 agreed: For cups, per kg, per pound and per ounce prices are shown but not used for pricing. [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L182-190] R-065 raised: When an item is not bought in a case, the actual unit bought (for example roll) must be specified. R-066 raised: Cups need no per kg or per pound price. The ounce size only identifies the cup size, because a 6 ounce reques... Q-026 opened: Whether a case of plain ripple cups is 20 packs of 25 is not confirmed. Deborah says she is not 100% sure, th...
 - 2026-09-14 R-061 raised: The system should alert Deborah when an invoice lacks case packaging so she can check the master file packing. R-062 raised: Staff should not have to open each conversion to check it. Deborah wants conversions remembered. Q-025 opened: Can the system alert Deborah to check the master file when a vendor invoice lacks proper case packaging? No a...

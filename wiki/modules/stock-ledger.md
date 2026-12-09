@@ -14,6 +14,7 @@
 - D-054 2026-09-30 Once stock is in inventory the quantity is locked; to change it, make a vendor return. [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L478-481]
 - D-059 2026-10-05 Pantry and ship chandlery stock will be kept as two separate inventories. Deborah agreed. [src: 2026-10-05-live-rfq-ifs-pricing-plan L25-26]
 - Inventory today mixes vendor invoice stock with pantry items that arrive through the pantry API without invoices. [src: 2026-10-05-live-rfq-ifs-pricing-plan L147]
+- Inventory is zero after the data was cleared. [src: 2026-10-12-test-quote-po-client-invoice-review L600]
 
 ## Requirements
 - R-004 Weight lines: cases differ in weight (9.5 to 10.1 kg), so allocate to a vessel by the actual weighed quantity; the balance stays for the next vessel (100 kg: 50.1 to one ship, 49.9 to the next). (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L72-83]

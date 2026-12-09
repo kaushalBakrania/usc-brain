@@ -1,6 +1,7 @@
 # Calendar
 
 ## 2026-10
+- 2026-10-12 | Test quote, PO and client invoice walkthrough | test feedback | Kaushal walked Deborah and JP through a test quote, confirm order and purchase orders, then the client invoice screen, and noted many change requests. | [summary](meetings/2026-10-12-test-quote-po-client-invoice-review.md)
 - 2026-10-05 | Live RFQ test, IFS pricing and Friday plan | working session | Deborah forwarded a live RFQ to test Tidal. Kaushal found JP had already uploaded it, and 20 to 30 items in it have no prices yet, so Deborah will co... | [summary](meetings/2026-10-05-live-rfq-ifs-pricing-plan.md)
 
 ## 2026-09

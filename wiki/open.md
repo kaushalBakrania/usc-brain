@@ -41,6 +41,10 @@
 - Q-038 2026-10-05 OPEN If Deborah enters prices for the missing items, will they go on the review so USC can compare them? Asked by Deborah. [src: 2026-10-05-live-rfq-ifs-pricing-plan L90]
 - Q-039 2026-10-05 OPEN On Friday, check whether the vendor POs use the supplier's preferred units, and the same for client documents (wording garbled). Asked by Kaushal. [src: 2026-10-05-live-rfq-ifs-pricing-plan L307-309]
 - Q-040 2026-10-05 OPEN Deborah had not looked at whether the RFQ screen already shows a markup percentage over cost; Kaushal began to say it is in the RFQ (cut off). Asked by Deborah. [src: 2026-10-05-live-rfq-ifs-pricing-plan L252-253]
+- Q-041 2026-10-12 OPEN How should a 25 kg request be quoted and bought when the vendor sells 10 kg bags and the PO needs whole bags? Asked by Kaushal Bakrania. [src: 2026-10-12-test-quote-po-client-invoice-review L209]
+- Q-042 2026-10-12 OPEN How should purchases from small suppliers that give no bill be recorded? Deborah floated creating bills by hand on USC's side and did not settle it. Asked by Deborah. [src: 2026-10-12-test-quote-po-client-invoice-review L420]
+- Q-043 2026-10-12 OPEN Should the price-change alert threshold differ by category, since some items such as meat change price often? Asked by Kaushal Bakrania. [src: 2026-10-12-test-quote-po-client-invoice-review L169]
+- Q-044 2026-10-12 OPEN Does the client invoice cost price come from the master catalog or from the vendor invoices Deborah uploads? Kaushal did not answer directly. Asked by Deborah. [src: 2026-10-12-test-quote-po-client-invoice-review L534-537]
 
 ## Promises: Agility owes USC
 - P-001 2026-08-03 Agility to USC: plan for assorted items, tomorrow (2026-08-04). Kaushal. OPEN [src: 2026-08-03-vendor-invoice-price-list-demo L167-169]
@@ -107,10 +111,18 @@
 - P-091 2026-09-30 Agility to USC: Kaushal Bakrania: Link credit notes into accounts payable, do internal testing, then give it to USC. OPEN [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L699]
 - P-092 2026-09-30 Agility to USC: Kaushal Bakrania: Finish client invoices first, then build the accounts for client invoices. OPEN [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L708]
 - P-093 2026-09-30 Agility to USC: Kaushal Bakrania: Vendor invoice fixes to be done by Friday; Deborah stated it and Kaushal said yeah. Due 2026-10-02. OPEN [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L758-760]
-- P-096 2026-10-05 Agility to USC: Kaushal: Delete all demo data and old data before the Friday session. Due 2026-10-09. OPEN [src: 2026-10-05-live-rfq-ifs-pricing-plan L327]
+- P-096 2026-10-05 Agility to USC: Kaushal: Delete all demo data and old data before the Friday session. Due 2026-10-09. DONE 2026-10-12 [src: 2026-10-05-live-rfq-ifs-pricing-plan L327; 2026-10-12-test-quote-po-client-invoice-review L598]
 - P-097 2026-10-05 Agility to USC: Kaushal: Stop incoming inboxes and quotations until Friday. Due 2026-10-09. OPEN [src: 2026-10-05-live-rfq-ifs-pricing-plan L303]
 - P-098 2026-10-05 Agility to USC: Kaushal: Add automatic loading of IFS fixed prices into the competitor price field, after the 12-module test. OPEN [src: 2026-10-05-live-rfq-ifs-pricing-plan L287]
 - P-099 2026-10-05 Agility to USC: Kaushal: Set up a new instance with the 30 to 35 vendors from Deborah's invoices and the item and packaging data from JP. OPEN [src: 2026-10-05-live-rfq-ifs-pricing-plan L123-125]
+- P-103 2026-10-12 Agility to USC: Kaushal Bakrania: Add a link from the source invoice on a master catalog price straight to the vendor invoice view. OPEN [src: 2026-10-12-test-quote-po-client-invoice-review L159, L163]
+- P-104 2026-10-12 Agility to USC: Kaushal Bakrania: Set the price-change alert threshold to 25 percent. OPEN [src: 2026-10-12-test-quote-po-client-invoice-review L177]
+- P-105 2026-10-12 Agility to USC: Kaushal Bakrania: Add the vessel name to the PO. OPEN [src: 2026-10-12-test-quote-po-client-invoice-review L435]
+- P-106 2026-10-12 Agility to USC: Kaushal Bakrania: Add a general remarks field for the whole PO. OPEN [src: 2026-10-12-test-quote-po-client-invoice-review L453]
+- P-107 2026-10-12 Agility to USC: Kaushal Bakrania: Show the actual cost and the actual margin per vessel on the client invoice. OPEN [src: 2026-10-12-test-quote-po-client-invoice-review L549, L555]
+- P-108 2026-10-12 Agility to USC: Kaushal Bakrania: Add undo and redo to the client invoice. OPEN [src: 2026-10-12-test-quote-po-client-invoice-review L561]
+- P-109 2026-10-12 Agility to USC: Kaushal Bakrania: Send Deborah dummy vendor invoices for the five POs of today's test order on WhatsApp and upload them. OPEN [src: 2026-10-12-test-quote-po-client-invoice-review L597, L636]
+- P-110 2026-10-12 Agility to USC: Kaushal Bakrania: Make the requested changes by Friday once USC sends the list; date is the Friday after this Monday meeting. Due 2026-10-16. OPEN [src: 2026-10-12-test-quote-po-client-invoice-review L629]
 
 ## Promises: USC owes Agility
 - P-008 2026-08-03 USC to Agility: Deborah to use the vendor invoice module for two or three days and send any additions. OPEN [src: 2026-08-03-vendor-invoice-price-list-demo L174-175]
@@ -147,3 +159,7 @@
 - P-100 2026-10-05 USC to Agility: Deborah: Compare Tidal's quote for the live RFQ with the live quote USC made and report which prices differ. OPEN [src: 2026-10-05-live-rfq-ifs-pricing-plan L88]
 - P-101 2026-10-05 USC to Agility: Deborah: Organize two RFQs to run live on Friday. Due 2026-10-09. OPEN [src: 2026-10-05-live-rfq-ifs-pricing-plan L326]
 - P-102 2026-10-05 USC to Agility: Deborah: Send Agility the information on JP's vessel quotations (what exactly is unclear). OPEN [src: 2026-10-05-live-rfq-ifs-pricing-plan L140]
+- P-111 2026-10-12 USC to Agility: Deborah: Send the list of wanted changes for each screen, entered in the report-a-bug screen, as soon as possible. OPEN [src: 2026-10-12-test-quote-po-client-invoice-review L581-584]
+- P-112 2026-10-12 USC to Agility: JP: Take about one hour to list what he wants to see on each screen. OPEN [src: 2026-10-12-test-quote-po-client-invoice-review L627-631]
+- P-113 2026-10-12 USC to Agility: Deborah: After the dummy invoices arrive, upload them, assign them to ships, and check inventory and the client invoice. OPEN [src: 2026-10-12-test-quote-po-client-invoice-review L598-604]
+- P-114 2026-10-12 USC to Agility: Deborah: Test with two or three items built from real vendor invoices, as JP asked. OPEN [src: 2026-10-12-test-quote-po-client-invoice-review L658-663]

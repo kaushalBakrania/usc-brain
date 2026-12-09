@@ -12,6 +12,10 @@
 - Clients track costs per vessel and keep owner costs separate from charterer costs. [src: 2026-09-04-case-counts-po-linking-shipserv L216]
 - Most big clients are on charge account, but some clients pay cash or check. [src: 2026-09-08-master-catalog-vegetables-pack-conversions L196]
 - Client invoice is still being built by Agility. [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L213]
+- The vendor columns (Vendor 1, 2, 3) come from the POs made, so more vendors appear if the POs have more. [src: 2026-10-12-test-quote-po-client-invoice-review L485]
+- The client invoice has a switch between TT dollars and USD. [src: 2026-10-12-test-quote-po-client-invoice-review L491]
+- The client invoice is created automatically only after the order, the POs and the packaging are confirmed. [src: 2026-10-12-test-quote-po-client-invoice-review L531]
+- A vendor cost increase after the quote does not change the selling price, which is already quoted. [src: 2026-10-12-test-quote-po-client-invoice-review L537]
 
 ## Requirements
 - R-002 The client invoice worksheet shows, per line, whether it came from stock or which vendor (short supplier code), so USC can trace quality problems back to a supplier. (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L120-124]
@@ -23,6 +27,11 @@
 - R-033 Additional items after an invoice is shipped should be billable as a separate invoice under the same PO. (first raised 2026-09-04, last 2026-09-04, 1 meeting) [src: 2026-09-04-case-counts-po-linking-shipserv L206]
 - R-081 JP wants the USC logo on the generated documents (inferred: quotations and client invoices). (first raised 2026-09-22, last 2026-09-22, 1 meeting) [src: 2026-09-22-quotation-picker-catalog-approval-returns L382]
 - R-107 Client credit notes must flow to accounts receivable. (first raised 2026-09-30, last 2026-09-30, 1 meeting) [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L579-580]
+- R-123 Show the TT dollar cost price per unit, and let the user enter a TT dollar price that converts to USD and recalculates the markup when a substitute is bought. (first raised 2026-10-12, last 2026-10-12, 1 meeting) [src: 2026-10-12-test-quote-po-client-invoice-review L504-508]
+- R-124 Show on each client invoice line which size or pack the cost price refers to. (first raised 2026-10-12, last 2026-10-12, 1 meeting) [src: 2026-10-12-test-quote-po-client-invoice-review L470-474]
+- R-125 Allow changing unit of measure, unit size, cost and selling price on a line when a substitute item is bought. (first raised 2026-10-12, last 2026-10-12, 1 meeting) [src: 2026-10-12-test-quote-po-client-invoice-review L514-520]
+- R-126 The client invoice should use the actual cost from the vendor invoices uploaded for that purchase, not the master catalog cost, so the final profit margin per vessel and delivery is correct. (first raised 2026-10-12, last 2026-10-12, 1 meeting) [src: 2026-10-12-test-quote-po-client-invoice-review L614, L617, L622]
+- R-127 Undo and redo for changes on the right-hand side of the client invoice. (first raised 2026-10-12, last 2026-10-12, 1 meeting) [src: 2026-10-12-test-quote-po-client-invoice-review L560]
 
 ## Open
 - Q-002 OPEN How vendor invoice assignment shows in client invoice quantities. See [open.md](../open.md).
@@ -31,8 +40,12 @@
 - P-011 Check whether the client invoice can change a case line into kg. (status in open.md)
 - P-067 Show Agility USC's standard client invoice with items so the format can be built. (status in open.md)
 - P-092 Finish client invoices first, then build the accounts for client invoices. (status in open.md)
+- Q-044 Does the client invoice cost price come from the master catalog or from the vendor invoices Deborah uploads? Kaushal did not answer directly. (status in open.md)
+- P-107 Show the actual cost and the actual margin per vessel on the client invoice. (status in open.md)
+- P-108 Add undo and redo to the client invoice. (status in open.md)
 
 ## History
+- 2026-10-12 R-123 raised: Show the TT dollar cost price per unit, and let the user enter a TT dollar price that converts to USD and rec... R-124 raised: Show on each client invoice line which size or pack the cost price refers to. R-125 raised: Allow changing unit of measure, unit size, cost and selling price on a line when a substitute item is bought. R-126 raised: The client invoice should use the actual cost from the vendor invoices uploaded for that purchase, not the ma... R-127 raised: Undo and redo for changes on the right-hand side of the client invoice. Q-044 opened: Does the client invoice cost price come from the master catalog or from the vendor invoices Deborah uploads? ...
 - 2026-09-30 R-107 raised: Client credit notes must flow to accounts receivable.
 - 2026-09-22 R-081 raised: JP wants the USC logo on the generated documents (inferred: quotations and client invoices).
 - 2026-09-04 R-029 raised: The client PO number must appear on the client invoice. R-030 raised: Several client POs for the same vessel, client and delivery date each need their own separate invoice. R-033 raised: Additional items after an invoice is shipped should be billable as a separate invoice under the same PO.

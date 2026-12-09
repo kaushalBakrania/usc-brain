@@ -67,6 +67,13 @@
 - The production link is not the most updated; vendor invoice fixes are not there yet. [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L754]
 - Some invoices Deborah uploads are pantry invoices, not ship invoices. [src: 2026-10-05-live-rfq-ifs-pricing-plan L148]
 - Everything uploaded in Tidal is currently supposed to be for the ship. [src: 2026-10-05-live-rfq-ifs-pricing-plan L150]
+- D-061 2026-10-12 The price-change alert threshold will be 25 percent instead of the current level above 100 percent. Kaushal also floated different thresholds per category. [src: 2026-10-12-test-quote-po-client-invoice-review L176-177]
+- D-063 2026-10-12 For now a purchase with no vendor bill is entered by hand as a client invoice line, not as a vendor invoice. Custom or manual vendor bills wait until the core flow works. [src: 2026-10-12-test-quote-po-client-invoice-review L390-392, L397, L400]
+- A vendor invoice is found by pasting its invoice number in the vendor invoice search; a view attachment button opens the file. [src: 2026-10-12-test-quote-po-client-invoice-review L78-80]
+- When a vendor invoice is merged into the master catalog, each item shows the current price and the price after the push. [src: 2026-10-12-test-quote-po-client-invoice-review L144]
+- An existing price-change alert triggers only above 100 percent change today. [src: 2026-10-12-test-quote-po-client-invoice-review L126]
+- Vendor invoices must be uploaded; there is no way to enter a no-bill purchase as a vendor invoice. [src: 2026-10-12-test-quote-po-client-invoice-review L384]
+- Agility has no real vendor invoices for testing and uses dummy invoices. [src: 2026-10-12-test-quote-po-client-invoice-review L642]
 
 ## Requirements
 - R-003 USC wants vendor invoices linked to client invoice numbers (U0001 and up), shown both ways, so it can see where a purchase went. (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L65-70, L130-134]
@@ -86,6 +93,7 @@
 - R-093 When the vendor file credit terms are correct (30 days) and the invoice shows none, the reviewer must be able to accept the vendor file value so the mismatch message does not keep returning. (first raised 2026-09-25, last 2026-09-25, 1 meeting) [src: 2026-09-25-vendor-invoice-quotation-demo-review L66-68]
 - R-094 The line total (extension) should recalculate automatically when the reviewer changes the unit price, to cut mistakes. (first raised 2026-09-25, last 2026-09-25, 1 meeting) [src: 2026-09-25-vendor-invoice-quotation-demo-review L360]
 - R-109 Company purchases that are not for ships or pantry (truck parts, stationery, renovations) must be catered for in the system without going into ship stock. (first raised 2026-10-05, last 2026-10-05, 1 meeting) [src: 2026-10-05-live-rfq-ifs-pricing-plan L30-32]
+- R-117 When staff enter an invoice, the system should flag a price that moved sharply from the catalogue price, because staff do not check prices themselves. (first raised 2026-10-12, last 2026-10-12, 1 meeting) [src: 2026-10-12-test-quote-po-client-invoice-review L121]
 
 ## Open
 - Q-001 OPEN Very long receipts. See [open.md](../open.md).
@@ -114,8 +122,14 @@
 - Q-036 JP was unsure whether, once the real vendor invoice arrives from the supplier, it still has to be uploaded to inventory; the answer given was only about test invoices. (status in open.md)
 - P-093 Vendor invoice fixes to be done by Friday; Deborah stated it and Kaushal said yeah. (status in open.md)
 - Q-037 How will purchases that are not for the ship (office, vehicles, online grocery) be handled? Deborah did not know and asked Agility to create something. (status in open.md)
+- Q-042 How should purchases from small suppliers that give no bill be recorded? Deborah floated creating bills by hand on USC's side and did not settle it. (status in open.md)
+- Q-043 Should the price-change alert threshold differ by category, since some items such as meat change price often? (status in open.md)
+- P-104 Set the price-change alert threshold to 25 percent. (status in open.md)
+- P-109 Send Deborah dummy vendor invoices for the five POs of today's test order on WhatsApp and upload them. (status in open.md)
+- P-113 After the dummy invoices arrive, upload them, assign them to ships, and check inventory and the client invoice. (status in open.md)
 
 ## History
+- 2026-10-12 D-061 agreed: The price-change alert threshold will be 25 percent instead of the current level above 100 percent. Kaushal also floate... [src: 2026-10-12-test-quote-po-client-invoice-review L176-177] D-063 agreed: For now a purchase with no vendor bill is entered by hand as a client invoice line, not as a vendor invoice. Custom or ... [src: 2026-10-12-test-quote-po-client-invoice-review L390-392, L397, L400] R-117 raised: When staff enter an invoice, the system should flag a price that moved sharply from the catalogue price, beca... Q-042 opened: How should purchases from small suppliers that give no bill be recorded? Deborah floated creating bills by ha... Q-043 opened: Should the price-change alert threshold differ by category, since some items such as meat change price often?
 - 2026-10-05 R-109 raised: Company purchases that are not for ships or pantry (truck parts, stationery, renovations) must be catered for... Q-037 opened: How will purchases that are not for the ship (office, vehicles, online grocery) be handled? Deborah did not k...
 - 2026-09-30 Q-036 opened: JP was unsure whether, once the real vendor invoice arrives from the supplier, it still has to be uploaded to...
 - 2026-09-25 R-093 raised: When the vendor file credit terms are correct (30 days) and the invoice shows none, the reviewer must be able... R-094 raised: The line total (extension) should recalculate automatically when the reviewer changes the unit price, to cut ... Q-032 opened: Why does review flag the grand total of one Lawrence invoice off by about 300 when the lines look right? Kaus...

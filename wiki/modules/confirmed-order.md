@@ -8,6 +8,9 @@
 - Tidal chains the RFQ, quotation, confirmed order, vendor POs and client invoice. [src: 2026-09-04-case-counts-po-linking-shipserv L193]
 - Some clients use one PO for everything and some use a separate PO per department. [src: 2026-09-04-case-counts-po-linking-shipserv L176-178]
 - Kaushal says confirm order and vendor PO are done and were tried on test data; real data is with USC. [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L762]
+- Once a quote is finalized, a send confirm order button appears. [src: 2026-10-12-test-quote-po-client-invoice-review L333]
+- The confirm order is generated automatically from the client's email, as the quotation is. [src: 2026-10-12-test-quote-po-client-invoice-review L337]
+- A manually made confirm order has a button to change quantities. [src: 2026-10-12-test-quote-po-client-invoice-review L343]
 
 ## Requirements
 - None recorded yet.
