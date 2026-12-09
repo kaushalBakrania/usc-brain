@@ -1,0 +1,24 @@
+# units
+
+## Current state
+- D-004 2026-08-20 Units per case is left empty, not 1, for items counted individually. It is filled only when the pack unit is case. [src: 2026-08-20-vendor-bill-units-per-case-review L21]
+- D-005 2026-08-20 A bulk case bought with pack unit case gets 1 in units per case (example: 15 kg chicken case). [src: 2026-08-20-vendor-bill-units-per-case-review L85]
+- D-006 2026-08-20 Meats and fish sold by kg are entered in kg: units per case empty, unit size 1 kg, price per kg. [src: 2026-08-20-vendor-bill-units-per-case-review L177]
+- D-007 2026-08-20 For count items that vessels order by kg, Deborah will enter the weight of one pack as unit size in kg, and put the pack layout (for example 6 by 8 counts) in the description. [src: 2026-08-20-vendor-bill-units-per-case-review L362, L376]
+- For a bulk case with pack unit case, units per case is 1, so two cases give total units 2 and unit size 15 kg. [src: 2026-08-20-vendor-bill-units-per-case-review L34]
+- Unit size accepts only units the system recognizes, because anything else cannot be broken. [src: 2026-08-20-vendor-bill-units-per-case-review L383]
+- Breaking is one layer only: a case into its packs, and no further. [src: 2026-08-20-vendor-bill-units-per-case-review L345]
+- Pieces cannot be converted to kg; only a known weight per unit allows kg breaking. [src: 2026-08-20-vendor-bill-units-per-case-review L361]
+- Unit size must be entered correctly because the system breaks by unit size. [src: 2026-08-20-vendor-bill-units-per-case-review L367]
+
+## Requirements
+- R-014 The system should calculate the per kg price itself when the line is entered in kg, instead of staff dividing by hand. (first raised 2026-08-20, last 2026-08-20, 1 meeting) [src: 2026-08-20-vendor-bill-units-per-case-review L183]
+- R-018 Count items that vessels request by kg (corn on the cob) need pricing per kg without manual work. (first raised 2026-08-20, last 2026-08-20, 1 meeting) [src: 2026-08-20-vendor-bill-units-per-case-review L348]
+
+## Open
+- P-010 Look into converting the per case price to a per kg price automatically. (status in open.md)
+
+## History
+- 2026-08-20 D-004 agreed: Units per case is left empty, not 1, for items counted individually. It is filled only when the pack unit is case. [src: 2026-08-20-vendor-bill-units-per-case-review L21] D-005 agreed: A bulk case bought with pack unit case gets 1 in units per case (example: 15 kg chicken case). [src: 2026-08-20-vendor-bill-units-per-case-review L85] D-006 agreed: Meats and fish sold by kg are entered in kg: units per case empty, unit size 1 kg, price per kg. [src: 2026-08-20-vendor-bill-units-per-case-review L177] D-007 agreed: For count items that vessels order by kg, Deborah will enter the weight of one pack as unit size in kg, and put the pac... [src: 2026-08-20-vendor-bill-units-per-case-review L362, L376] R-014 raised: The system should calculate the per kg price itself when the line is entered in kg, instead of staff dividing... R-018 raised: Count items that vessels request by kg (corn on the cob) need pricing per kg without manual work.
+
+## Related

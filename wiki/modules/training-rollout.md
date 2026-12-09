@@ -1,0 +1,17 @@
+# training-rollout
+
+## Current state
+- Once operational, staff will photograph items before adding them. [src: 2026-08-20-vendor-bill-units-per-case-review L389]
+- The changes from this week's sessions are already on the QA site. [src: 2026-08-20-vendor-bill-units-per-case-review L593]
+
+## Requirements
+- R-019 Deborah wants a status column on her Google Sheet showing which issues are completed. (first raised 2026-08-20, last 2026-08-20, 1 meeting) [src: 2026-08-20-vendor-bill-units-per-case-review L598]
+
+## Open
+- P-012 Most of the changes discussed this week go live in production the next day. (status in open.md)
+- P-013 Update the status column on Deborah's Google Sheet as issues are fixed. (status in open.md)
+
+## History
+- 2026-08-20 R-019 raised: Deborah wants a status column on her Google Sheet showing which issues are completed.
+
+## Related
