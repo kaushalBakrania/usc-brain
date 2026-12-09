@@ -1,12 +1,12 @@
-Next IDs: D-016 R-040 Q-016 P-032
+Next IDs: D-019 R-044 Q-017 P-037
 
 # Index
 
 ## Core pages
 - [overview.md](overview.md): current state of the project, one line per module and the top open issues.
 - [calendar.md](calendar.md): every meeting by month, newest first.
-- [decisions.md](decisions.md): every decision, grouped by module (D-001 to D-015).
-- [open.md](open.md): open questions and promises both ways (Q-001 to Q-015, P-001 to P-031).
+- [decisions.md](decisions.md): every decision, grouped by module (D-001 to D-018).
+- [open.md](open.md): open questions and promises both ways (Q-001 to Q-016, P-001 to P-036).
 - [people.md](people.md): everyone who speaks, side, role, speaker-label aliases.
 - [glossary.md](glossary.md): USC terms, product terms, supplier names.
 - [log.md](log.md): append-only list of operations.
@@ -17,6 +17,7 @@ Next IDs: D-016 R-040 Q-016 P-032
 - [meetings/2026-08-24-units-in-case-upload-fragment.md](meetings/2026-08-24-units-in-case-upload-fragment.md): Tidal X USC: units in a case fragment
 - [meetings/2026-08-31-vendor-invoice-units-meat-boxes.md](meetings/2026-08-31-vendor-invoice-units-meat-boxes.md): Vendor invoice test review, pack units and meat entries
 - [meetings/2026-09-04-case-counts-po-linking-shipserv.md](meetings/2026-09-04-case-counts-po-linking-shipserv.md): Case counts, order linking, ShipServ account
+- [meetings/2026-09-07-master-catalogue-case-pricing-review.md](meetings/2026-09-07-master-catalogue-case-pricing-review.md): Master catalogue pricing and Lawrence invoice format
 
 ## Modules
 - [modules/vendor-bill.md](modules/vendor-bill.md): vendor invoice upload, allocation to inventory or vessel, links to client invoices.

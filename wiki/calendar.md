@@ -1,6 +1,7 @@
 # Calendar
 
 ## 2026-09
+- 2026-09-07 | Master catalogue pricing and Lawrence invoice format | test feedback and working session | Agility reported weekend fixes (bug reporter button, no screen blur on confirm and sync, master catalogue search by vendor invoice number), all in QA... | [summary](meetings/2026-09-07-master-catalogue-case-pricing-review.md)
 - 2026-09-04 | Case counts, order linking, ShipServ account | test feedback | Deborah went through her test findings on the vendor invoice flow: a case-count note for meat items, linking vendor invoices to client orders and ves... | [summary](meetings/2026-09-04-case-counts-po-linking-shipserv.md)
 
 ## 2026-08

@@ -10,14 +10,22 @@
 - Handwritten bills are misread, for example lbs not visible. [src: 2026-08-20-vendor-bill-units-per-case-review L475]
 - The Westco invoice date came out wrong for the first time in testing; Deborah corrected it. Another bill's date came out right. [src: 2026-08-20-vendor-bill-units-per-case-review L396, L419]
 - A case-count field that is empty on most invoices confuses the AI extraction. [src: 2026-09-04-case-counts-po-linking-shipserv L121]
+- D-018 2026-09-07 An agreed invoice format will be requested from Lawrence Marketing only, not from other suppliers. [src: 2026-09-07-master-catalogue-case-pricing-review L175]
+- Lawrence usually writes the weight on the left and the box count in the centre, but one bill put the case in the quantity. [src: 2026-09-07-master-catalogue-case-pricing-review L188]
+- Other suppliers are computerized and cannot easily change their invoice layout. [src: 2026-09-07-master-catalogue-case-pricing-review L197]
 
 ## Requirements
 - None recorded yet.
+- R-043 The word 'case' should be taken out of the item description on Lawrence bills and placed in its own place. (first raised 2026-09-07, last 2026-09-07, 1 meeting) [src: 2026-09-07-master-catalogue-case-pricing-review L185]
 
 ## Open
 - Q-001 OPEN Very long receipts. See [open.md](../open.md).
+- Q-016 Where should the weight and the case count go on Lawrence's invoice (left column or other column)? Preet has no definite answer yet. (status in open.md)
+- P-033 Run tests to find the best invoice format for Lawrence, discuss with Kaushal, and come back with a solid answer. (status in open.md)
+- P-034 Talk to Lawrence about the invoice format (inferred from the combined label 'Deborah and Jp'). (status in open.md)
 
 ## History
+- 2026-09-07 D-018 agreed: An agreed invoice format will be requested from Lawrence Marketing only, not from other suppliers. [src: 2026-09-07-master-catalogue-case-pricing-review L175] R-043 raised: The word 'case' should be taken out of the item description on Lawrence bills and placed in its own place. Q-016 opened: Where should the weight and the case count go on Lawrence's invoice (left column or other column)? Preet has ...
 - 2026-08-03 First meeting: confidence score and verify demoed. [src: 2026-08-03-vendor-invoice-price-list-demo L136-147]
 
 ## Related

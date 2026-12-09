@@ -16,6 +16,7 @@
 - Q-013 2026-09-04 OPEN How will the order category be known for a quote, given RFQ emails may not always name it? Asked by Kaushal Bakrania. [src: 2026-09-04-case-counts-po-linking-shipserv L241]
 - Q-014 2026-09-04 OPEN How will master catalog items get categories when vendor invoices carry none? Asked by Kaushal Bakrania. [src: 2026-09-04-case-counts-po-linking-shipserv L447]
 - Q-015 2026-09-04 OPEN How many decimal places should converted kg weights keep? Deborah said four or five, Kaushal said two, and no result was stated. Asked by Deborah. [src: 2026-09-04-case-counts-po-linking-shipserv L372-377]
+- Q-016 2026-09-07 OPEN Where should the weight and the case count go on Lawrence's invoice (left column or other column)? Preet has no definite answer yet. Asked by Deborah. [src: 2026-09-07-master-catalogue-case-pricing-review L192-193]
 
 ## Promises: Agility owes USC
 - P-001 2026-08-03 Agility to USC: plan for assorted items, tomorrow (2026-08-04). Kaushal. OPEN [src: 2026-08-03-vendor-invoice-price-list-demo L167-169]
@@ -38,11 +39,14 @@
 - P-021 2026-09-04 Agility to USC: Kaushal Bakrania: Add a notes field beside the item name for case counts that shows on client invoices and packing lists. OPEN [src: 2026-09-04-case-counts-po-linking-shipserv L139]
 - P-022 2026-09-04 Agility to USC: Kaushal Bakrania: Add the dropdown to assign vendor invoices to a vessel and show them on the vendor PO page. OPEN [src: 2026-09-04-case-counts-po-linking-shipserv L261]
 - P-023 2026-09-04 Agility to USC: Kaushal Bakrania: Remove email from the list screens and add client, vessel, category and confirm order number. OPEN [src: 2026-09-04-case-counts-po-linking-shipserv L255]
-- P-024 2026-09-04 Agility to USC: Kaushal Bakrania: Make the validation pop-up readable so items are not blurred behind it. OPEN [src: 2026-09-04-case-counts-po-linking-shipserv L308-309]
-- P-025 2026-09-04 Agility to USC: Kaushal Bakrania: Allow searching the master catalog by vendor invoice number. OPEN [src: 2026-09-04-case-counts-po-linking-shipserv L365]
-- P-026 2026-09-04 Agility to USC: Kaushal Bakrania: Look into the case price showing the pound price and the French fries entries, and update the Google sheet with the answers. OPEN [src: 2026-09-04-case-counts-po-linking-shipserv L477]
+- P-024 2026-09-04 Agility to USC: Kaushal Bakrania: Make the validation pop-up readable so items are not blurred behind it. DONE 2026-09-07 [src: 2026-09-04-case-counts-po-linking-shipserv L308-309; 2026-09-07-master-catalogue-case-pricing-review L30]
+- P-025 2026-09-04 Agility to USC: Kaushal Bakrania: Allow searching the master catalog by vendor invoice number. DONE 2026-09-07 [src: 2026-09-04-case-counts-po-linking-shipserv L365; 2026-09-07-master-catalogue-case-pricing-review L37]
+- P-026 2026-09-04 Agility to USC: Kaushal Bakrania: Look into the case price showing the pound price and the French fries entries, and update the Google sheet with the answers. DONE 2026-09-07 [src: 2026-09-04-case-counts-po-linking-shipserv L477; 2026-09-07-master-catalogue-case-pricing-review L72]
 - P-027 2026-09-04 Agility to USC: Kaushal Bakrania: Post the copy and paste shortcuts in the WhatsApp group. OPEN [src: 2026-09-04-case-counts-po-linking-shipserv L329]
 - P-028 2026-09-04 Agility to USC: Kaushal Bakrania: Push all the changes after reviewing the last items. OPEN [src: 2026-09-04-case-counts-po-linking-shipserv L544]
+- P-032 2026-09-07 Agility to USC: Agility team: Make the bug button, separate boxes column and invoice number search visible to USC by the next morning. Due 2026-09-08. OPEN [src: 2026-09-07-master-catalogue-case-pricing-review L162]
+- P-033 2026-09-07 Agility to USC: Preet Dave: Run tests to find the best invoice format for Lawrence, discuss with Kaushal, and come back with a solid answer. OPEN [src: 2026-09-07-master-catalogue-case-pricing-review L181, L193]
+- P-036 2026-09-07 Agility to USC: Kaushal Bakrania: Show ShipServ notifications in the Tidal inbox once the business account is in place. OPEN [src: 2026-09-07-master-catalogue-case-pricing-review L202]
 
 ## Promises: USC owes Agility
 - P-008 2026-08-03 USC to Agility: Deborah to use the vendor invoice module for two or three days and send any additions. OPEN [src: 2026-08-03-vendor-invoice-price-list-demo L174-175]
@@ -51,3 +55,5 @@
 - P-029 2026-09-04 USC to Agility: Deborah: Send Agility a sample price list showing how items are categorized. OPEN [src: 2026-09-04-case-counts-po-linking-shipserv L448]
 - P-030 2026-09-04 USC to Agility: Jp: Pay the ShipServ bills to restore the Trade Business account and tell Agility when done. OPEN [src: 2026-09-04-case-counts-po-linking-shipserv L524]
 - P-031 2026-09-04 USC to Agility: Deborah: Test the changes once they are pushed. OPEN [src: 2026-09-04-case-counts-po-linking-shipserv L543]
+- P-034 2026-09-07 USC to Agility: Deborah: Talk to Lawrence about the invoice format (inferred from the combined label 'Deborah and Jp'). OPEN [src: 2026-09-07-master-catalogue-case-pricing-review L195]
+- P-035 2026-09-07 USC to Agility: Deborah and JP: Enter more vendor invoices and test a small RFQ between today and tomorrow. Due 2026-09-08. OPEN [src: 2026-09-07-master-catalogue-case-pricing-review L207]

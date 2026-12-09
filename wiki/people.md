@@ -6,3 +6,4 @@
 - Ayushi Soni. Side: Agility (inferred: demos the product). Role: demoed the vendor invoice screen and the client price list. Aliases: none seen. [src: 2026-08-03-vendor-invoice-price-list-demo L136, L200, L321]
 - Matthew Abraham. Side: USC (inferred from USC billing and supplier remarks, called Matthew by Kaushal (L172, L538-542)). Role: USC participant. Aliases: matthew abraham. [src: 2026-08-20-vendor-bill-units-per-case-review]
 - Vishal Mishra. Side: Agility (inferred from the hint list only; speaks only at L522). Role: Attendee, no discussion. Aliases: Vishal Mishra. [src: 2026-08-31-vendor-invoice-units-meat-boxes]
+- Preet Dave. Side: Agility (inferred from building the invoice number search and the boxes change (L37, L48)). Role: builds features, will test a format for Lawrence. Aliases: Preet Dave, Preet. [src: 2026-09-07-master-catalogue-case-pricing-review]

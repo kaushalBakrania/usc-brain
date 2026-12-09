@@ -24,6 +24,7 @@
 - Supplier bills such as Lawrence's show the box count in brackets in the center of the line. [src: 2026-09-04-case-counts-po-linking-shipserv L98]
 - Handwritten supplier descriptions are misread and Deborah corrects them manually. [src: 2026-09-04-case-counts-po-linking-shipserv L148]
 - Pressing save, confirm and validate shows a centered pop-up listing the problems. [src: 2026-09-04-case-counts-po-linking-shipserv L288]
+- Master catalogue search by vendor invoice number exists in QA but not yet in production. [src: 2026-09-07-master-catalogue-case-pricing-review L40]
 
 ## Requirements
 - R-003 USC wants vendor invoices linked to client invoice numbers (U0001 and up), shown both ways, so it can see where a purchase went. (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L65-70, L130-134]

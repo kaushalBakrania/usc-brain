@@ -22,6 +22,11 @@
 - The case conversion feature was implemented the week before this meeting and is still being tested. [src: 2026-08-31-vendor-invoice-units-meat-boxes L398]
 - D-015 2026-09-04 Agility will use 2.2 as the pounds to kg factor, matching USC's usual rate; Deborah's own figure was also heard as 2.21. [src: 2026-09-04-case-counts-po-linking-shipserv L383]
 - The pounds to kg rate comes from a universal converter. [src: 2026-09-04-case-counts-po-linking-shipserv L369]
+- French fries pack structure: one case has four packs and one pack is 2.5 kg. [src: 2026-09-07-master-catalogue-case-pricing-review L98]
+- If the vendor invoice pack unit is case, the master catalogue prices per case. If it is pound, it is saved per kg (line is garbled). [src: 2026-09-07-master-catalogue-case-pricing-review L111]
+- One item showed 46 per pound and 101 per kg (Deborah's reading; Kaushal earlier called 46 a per kg price, L58). [src: 2026-09-07-master-catalogue-case-pricing-review L73]
+- The edit button on a master catalogue item shows how pieces convert to pounds and other units. [src: 2026-09-07-master-catalogue-case-pricing-review L72]
+- Small rounding differences come from repeated USD and TTD conversion. [src: 2026-09-07-master-catalogue-case-pricing-review L79]
 
 ## Requirements
 - R-014 The system should calculate the per kg price itself when the line is entered in kg, instead of staff dividing by hand. (first raised 2026-08-20, last 2026-08-20, 1 meeting) [src: 2026-08-20-vendor-bill-units-per-case-review L183]

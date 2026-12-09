@@ -25,6 +25,11 @@
 
 ## items-vendor-lines
 - D-011 2026-08-31 The same item in different packaging is kept as separate rows, and the quotation generator shows the other packaging as an option. [src: 2026-08-31-vendor-invoice-units-meat-boxes L220]
+- D-016 2026-09-07 The master catalogue keeps one row per supplier per item, with the latest date. Same supplier, item and price is shown once; different suppliers get separate rows. [src: 2026-09-07-master-catalogue-case-pricing-review L137]
+- D-017 2026-09-07 Box counts are removed from master catalogue item names and kept in a separate field. [src: 2026-09-07-master-catalogue-case-pricing-review L47]
 
 ## confirmed-order
 - D-014 2026-09-04 Quote, confirmed order and vendor PO lists drop the email column and show client, vessel, category and the confirm order number instead of the quotation number. [src: 2026-09-04-case-counts-po-linking-shipserv L255, L259]
+
+## ai-extraction
+- D-018 2026-09-07 An agreed invoice format will be requested from Lawrence Marketing only, not from other suppliers. [src: 2026-09-07-master-catalogue-case-pricing-review L175]

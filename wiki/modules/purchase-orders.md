@@ -2,6 +2,7 @@
 
 ## Current state
 - The PO is made before the vendor invoice arrives. [src: 2026-08-31-vendor-invoice-units-meat-boxes L430]
+- Lawrence receives a purchase order for every order. [src: 2026-09-07-master-catalogue-case-pricing-review L199]
 
 ## Requirements
 - R-026 On a PO, pre-packed goods such as macaroni need the pack size so the vendor sends the right size. (first raised 2026-08-31, last 2026-08-31, 1 meeting) [src: 2026-08-31-vendor-invoice-units-meat-boxes L445]

@@ -6,11 +6,13 @@
 - ShipServ order management API access needs a business or enterprise account. [src: 2026-09-04-case-counts-po-linking-shipserv L508]
 - ShipServ emails arrive but no RFQs from it are generated in the system. [src: 2026-09-04-case-counts-po-linking-shipserv L517]
 - JP says Trade Business is an efficiency tool, separate from ShipServ's post-delivery charge checks. [src: 2026-09-04-case-counts-po-linking-shipserv L532]
+- ShipServ notifications are currently seen only inside ShipServ; Agility is speaking with the ShipServ team about bringing them into the inbox. [src: 2026-09-07-master-catalogue-case-pricing-review L202]
 
 ## Requirements
 
 ## Open
 - P-030 Pay the ShipServ bills to restore the Trade Business account and tell Agility when done. (status in open.md)
+- P-036 Show ShipServ notifications in the Tidal inbox once the business account is in place. (status in open.md)
 
 ## History
 

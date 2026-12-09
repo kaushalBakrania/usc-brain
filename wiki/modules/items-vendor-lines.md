@@ -13,12 +13,20 @@
 - The same item from the same supplier updates the existing entry's price rather than creating a duplicate. [src: 2026-09-04-case-counts-po-linking-shipserv L475]
 - Category and subcategory are empty on all catalogue items. [src: 2026-09-04-case-counts-po-linking-shipserv L445]
 - The catalogue has a per-case price column and a per-pack per-kg price column. [src: 2026-09-04-case-counts-po-linking-shipserv L423]
+- D-016 2026-09-07 The master catalogue keeps one row per supplier per item, with the latest date. Same supplier, item and price is shown once; different suppliers get separate rows. [src: 2026-09-07-master-catalogue-case-pricing-review L137]
+- D-017 2026-09-07 Box counts are removed from master catalogue item names and kept in a separate field. [src: 2026-09-07-master-catalogue-case-pricing-review L47]
+- The master catalogue currently holds about 463 items. [src: 2026-09-07-master-catalogue-case-pricing-review L130]
+- The master catalogue shows a case price without VAT and with VAT. [src: 2026-09-07-master-catalogue-case-pricing-review L117]
+- Rows last updated on 3 September show stale unit dropdown prices; rows from 7 September are correct per pack, kg and lb. [src: 2026-09-07-master-catalogue-case-pricing-review L126]
+- Box counts are meant to stay out of the master catalogue and be limited to packing list style documents (rest of the line is garbled). [src: 2026-09-07-master-catalogue-case-pricing-review L52]
 
 ## Requirements
 - R-001 Assorted items are one item in stock, on the client invoice and in the generator, even though supplier lines carry flavours (example: 10 vanilla, 10 chocolate, 5 other = 30 packs shown as one line). (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L149-153, L158-160]
 - R-016 Users must be able to delete any unwanted item, such as a shipping line. (first raised 2026-08-20, last 2026-08-20, 1 meeting) [src: 2026-08-20-vendor-bill-units-per-case-review L390]
-- R-037 Deborah wants to see all items from one vendor invoice together in the master catalog without checking each item. (first raised 2026-09-04, last 2026-09-04, 1 meeting) [src: 2026-09-04-case-counts-po-linking-shipserv L362]
+- R-037 Deborah wants to see all items from one vendor invoice together in the master catalog without checking each item. (first raised 2026-09-04, last 2026-09-07, 2 meetings) [src: 2026-09-04-case-counts-po-linking-shipserv L362; 2026-09-07-master-catalogue-case-pricing-review L36]
 - R-038 Catalogue items need categories (chicken, beef, pork, deli, dairy, cheese) so price lists can be built by category. (first raised 2026-09-04, last 2026-09-04, 1 meeting) [src: 2026-09-04-case-counts-po-linking-shipserv L438]
+- R-040 Box counts must not appear in the master catalogue. (first raised 2026-09-07, last 2026-09-07, 1 meeting) [src: 2026-09-07-master-catalogue-case-pricing-review L51]
+- R-041 In the master catalogue the case, pound and kg choice must show the correct price for what an RFQ asks. (first raised 2026-09-07, last 2026-09-07, 1 meeting) [src: 2026-09-07-master-catalogue-case-pricing-review L122]
 
 ## Open
 - Q-003 OPEN How to build assorted items. P-001 OPEN Agility plan due 2026-08-04. See [open.md](../open.md).
@@ -27,8 +35,10 @@
 - P-025 Allow searching the master catalog by vendor invoice number. (status in open.md)
 - P-026 Look into the case price showing the pound price and the French fries entries, and update the Google sheet with the answers. (status in open.md)
 - P-029 Send Agility a sample price list showing how items are categorized. (status in open.md)
+- P-032 Make the bug button, separate boxes column and invoice number search visible to USC by the next morning. (status in open.md)
 
 ## History
+- 2026-09-07 D-016 agreed: The master catalogue keeps one row per supplier per item, with the latest date. Same supplier, item and price is shown ... [src: 2026-09-07-master-catalogue-case-pricing-review L137] D-017 agreed: Box counts are removed from master catalogue item names and kept in a separate field. [src: 2026-09-07-master-catalogue-case-pricing-review L47] R-040 raised: Box counts must not appear in the master catalogue. R-041 raised: In the master catalogue the case, pound and kg choice must show the correct price for what an RFQ asks.
 - 2026-09-04 R-037 raised: Deborah wants to see all items from one vendor invoice together in the master catalog without checking each i... R-038 raised: Catalogue items need categories (chicken, beef, pork, deli, dairy, cheese) so price lists can be built by cat... Q-014 opened: How will master catalog items get categories when vendor invoices carry none?
 - 2026-08-31 D-011 agreed: The same item in different packaging is kept as separate rows, and the quotation generator shows the other packaging as... [src: 2026-08-31-vendor-invoice-units-meat-boxes L220] Q-011 opened: Were the pork loin and pork breast entries (unit and box mixed) calculated correctly in the master catalog? D...
 - 2026-08-20 R-016 raised: Users must be able to delete any unwanted item, such as a shipping line.

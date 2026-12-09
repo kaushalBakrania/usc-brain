@@ -3,6 +3,7 @@
 ## Current state
 - Once operational, staff will photograph items before adding them. [src: 2026-08-20-vendor-bill-units-per-case-review L389]
 - The changes from this week's sessions are already on the QA site. [src: 2026-08-20-vendor-bill-units-per-case-review L593]
+- Deborah plans to use the invoice number search at the start of go-live to check that entries are made properly. [src: 2026-09-07-master-catalogue-case-pricing-review L144]
 
 ## Requirements
 - R-019 Deborah wants a status column on her Google Sheet showing which issues are completed. (first raised 2026-08-20, last 2026-08-20, 1 meeting) [src: 2026-08-20-vendor-bill-units-per-case-review L598]
