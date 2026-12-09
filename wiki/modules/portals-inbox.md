@@ -13,6 +13,7 @@
 ## Open
 - P-030 Pay the ShipServ bills to restore the Trade Business account and tell Agility when done. (status in open.md)
 - P-036 Show ShipServ notifications in the Tidal inbox once the business account is in place. (status in open.md)
+- P-097 Stop incoming inboxes and quotations until Friday. (status in open.md)
 
 ## History
 

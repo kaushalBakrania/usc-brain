@@ -1,5 +1,8 @@
 # Calendar
 
+## 2026-10
+- 2026-10-05 | Live RFQ test, IFS pricing and Friday plan | working session | Deborah forwarded a live RFQ to test Tidal. Kaushal found JP had already uploaded it, and 20 to 30 items in it have no prices yet, so Deborah will co... | [summary](meetings/2026-10-05-live-rfq-ifs-pricing-plan.md)
+
 ## 2026-09
 - 2026-09-30 | Price list load, credit notes and RFQ check | working session | Kaushal reported that the USC price list of about 1200 items is in the master catalogue on production (1809 items), with 20 items where case price an... | [summary](meetings/2026-09-30-price-list-credit-notes-rfq-walkthrough.md)
 - 2026-09-25 | Vendor Invoice and Quotation Review With USC | demo and test feedback | Kaushal demoed the vendor invoice review page and the quotation generator to the USC side after about five minutes of echo trouble. | [summary](meetings/2026-09-25-vendor-invoice-quotation-demo-review.md)

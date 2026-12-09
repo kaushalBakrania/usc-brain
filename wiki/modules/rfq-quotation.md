@@ -61,6 +61,15 @@
 - JP's RFQs were read but no quotation was generated and they sat in the error section. [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L173]
 - Kaushal tied the failure to a threshold setting: the default is 45 and the test set uses a different value that is cut off. [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L179]
 - On a first quotation, manual entries made by JP go into the master catalogue. [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L765]
+- D-058 2026-10-05 The two Friday test quotes will be small, around 40 to 50 lines, not the 203 line quote. [src: 2026-10-05-live-rfq-ifs-pricing-plan L305-307]
+- After the live RFQ was forwarded, Kaushal said the quotation would take one or two minutes to appear and then reported it as being made. [src: 2026-10-05-live-rfq-ifs-pricing-plan L47]
+- The live RFQ shown has no vessel name. [src: 2026-10-05-live-rfq-ifs-pricing-plan L61]
+- USC used a 38 percent markup on the live order. [src: 2026-10-05-live-rfq-ifs-pricing-plan L74]
+- Every line of the test quote carries 38 percent markup on cost. [src: 2026-10-05-live-rfq-ifs-pricing-plan L277]
+- At 38 percent the test quote came to about 23700, with items missing prices. [src: 2026-10-05-live-rfq-ifs-pricing-plan L81]
+- Tidal's IFS price request screen shows filled prices and red rows for missing prices, for one ship. [src: 2026-10-05-live-rfq-ifs-pricing-plan L190-194]
+- The quote screen has a column for markup on supplier price. [src: 2026-10-05-live-rfq-ifs-pricing-plan L250]
+- The quote screen has a competitor price field; USC wants it to hold the IFS fixed prices set each quarter. [src: 2026-10-05-live-rfq-ifs-pricing-plan L279]
 
 ## Requirements
 - R-008 The client sees description, unit of measure, quantity, unit price, extension and remarks. Staff also see source (which supplier's price) and last updated. (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L281-295]
@@ -87,6 +96,9 @@
 - R-096 For case lines the pack remark should spell out the case, for example 'case of 24 by 200 gram', so the ship does not misread the price basis. (first raised 2026-09-25, last 2026-09-25, 1 meeting) [src: 2026-09-25-vendor-invoice-quotation-demo-review L536]
 - R-097 In the price summary the USD amount should show right under the TT amount. (first raised 2026-09-25, last 2026-09-25, 1 meeting) [src: 2026-09-25-vendor-invoice-quotation-demo-review L614]
 - R-099 Quotes must work with transport included in the unit price and with transport charged separately, as the same client changes this between vessels. (first raised 2026-09-25, last 2026-09-25, 1 meeting) [src: 2026-09-25-vendor-invoice-quotation-demo-review L704]
+- R-111 When IFS fixed prices are entered against a quote line, show the markup percentage over USC cost price. (first raised 2026-10-05, last 2026-10-05, 1 meeting) [src: 2026-10-05-live-rfq-ifs-pricing-plan L280]
+- R-112 Highlight quote lines whose markup is under 20 percent so USC can review them. (first raised 2026-10-05, last 2026-10-05, 1 meeting) [src: 2026-10-05-live-rfq-ifs-pricing-plan L252]
+- R-114 Compare USC cost price against IFS fixed prices and let USC override any line where the markup is too low. (first raised 2026-10-05, last 2026-10-05, 1 meeting) [src: 2026-10-05-live-rfq-ifs-pricing-plan L232]
 
 ## Open
 - Q-004 OPEN Client export versus internal view. Q-005 OPEN Missing remark. P-004, P-005 OPEN. See [open.md](../open.md).
@@ -113,8 +125,13 @@
 - Q-034 Why did JP's RFQs, by upload and by email, still end in the error section? Kaushal said he would have to look into it; the cause was not stated clearly. (status in open.md)
 - P-094 Concentrate testing on RFQs, then confirm orders and vendor purchase orders. (status in open.md)
 - P-095 Try the RFQ upload again and check the quotation Kaushal generated, the next day. (status in open.md)
+- Q-038 If Deborah enters prices for the missing items, will they go on the review so USC can compare them? (status in open.md)
+- Q-040 Deborah had not looked at whether the RFQ screen already shows a markup percentage over cost; Kaushal began to say it is in the RFQ (cut off). (status in open.md)
+- P-100 Compare Tidal's quote for the live RFQ with the live quote USC made and report which prices differ. (status in open.md)
+- P-102 Send Agility the information on JP's vessel quotations (what exactly is unclear). (status in open.md)
 
 ## History
+- 2026-10-05 D-058 agreed: The two Friday test quotes will be small, around 40 to 50 lines, not the 203 line quote. [src: 2026-10-05-live-rfq-ifs-pricing-plan L305-307] R-111 raised: When IFS fixed prices are entered against a quote line, show the markup percentage over USC cost price. R-112 raised: Highlight quote lines whose markup is under 20 percent so USC can review them. R-114 raised: Compare USC cost price against IFS fixed prices and let USC override any line where the markup is too low. Q-038 opened: If Deborah enters prices for the missing items, will they go on the review so USC can compare them? Q-040 opened: Deborah had not looked at whether the RFQ screen already shows a markup percentage over cost; Kaushal began t...
 - 2026-09-30 Q-034 opened: Why did JP's RFQs, by upload and by email, still end in the error section? Kaushal said he would have to look...
 - 2026-09-25 D-047 agreed: The pack (for example 25 by 1 kg) goes into the client-visible remarks automatically, only on quote lines priced by cas... [src: 2026-09-25-vendor-invoice-quotation-demo-review L496-498, L541-546] D-048 agreed: Quotes get an extra internal profit line that excludes the transport amount, so the real profit is visible. [src: 2026-09-25-vendor-invoice-quotation-demo-review L655-658, L679-683] D-049 agreed: The quote keeps the transport amount that was added (for example 100 USD) so it can be seen later. It showed as zero af... [src: 2026-09-25-vendor-invoice-quotation-demo-review L665-669] D-050 agreed: The quote profit figure is labelled as profit against the cost price. The margin stays as the percent against the selli... [src: 2026-09-25-vendor-invoice-quotation-demo-review L603-609] D-051 agreed: Amounts in USD on the quote are labelled USD so staff do not read them as TT amounts. [src: 2026-09-25-vendor-invoice-quotation-demo-review L561-566] R-095 raised: The client must be able to see the pack on each quote line so they know what they will receive. R-096 raised: For case lines the pack remark should spell out the case, for example 'case of 24 by 200 gram', so the ship d... R-097 raised: In the price summary the USD amount should show right under the TT amount. R-099 raised: Quotes must work with transport included in the unit price and with transport charged separately, as the same... Q-031 opened: Should item profit show in both TT and USD or only one currency? The answer in the transcript is garbled.
 - 2026-09-24 D-044 replaces D-036. [src: 2026-09-24-quotation-price-vat-bill-status L321-323] D-046 agreed: Next priority: make the quotation fetch master catalog price, packaging and supplier correctly. [src: 2026-09-24-quotation-price-vat-bill-status L273-274] R-082 raised: Changing the item price or pack on a quote line must not change the item description or quotation name. R-083 raised: The cost price on the quote must be the final VAT-inclusive price. R-084 raised: What is chosen in the master catalog must carry across to the quotation line (price, supplier, packaging). R-085 raised: Supplier cost prices on the quote should show in TT dollars, not US dollars. R-086 raised: The packaging column on the quotation should be wider.

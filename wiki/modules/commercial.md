@@ -6,15 +6,23 @@
 - A quotation is valid one month; after 30 days the supplier price may have changed. [src: 2026-08-03-vendor-invoice-price-list-demo L340-344]
 - Margin is worked from the selling price and markup from the cost. [src: 2026-09-25-vendor-invoice-quotation-demo-review L592]
 - Competing chandlers sometimes make a price look cheaper by quoting a case of fewer pieces. [src: 2026-09-25-vendor-invoice-quotation-demo-review L220]
+- The IFS price list was issued last December and has not been refreshed since. [src: 2026-10-05-live-rfq-ifs-pricing-plan L202]
+- USC's IFS price list markup is around 35 percent. [src: 2026-10-05-live-rfq-ifs-pricing-plan L182]
+- For a large IFS order USC quoted at about 20 something percent markup instead of the list level. [src: 2026-10-05-live-rfq-ifs-pricing-plan L182]
+- The IFS price list changes only each quarter; mid-quarter, USC flags in the quote items it expects to lose money on. [src: 2026-10-05-live-rfq-ifs-pricing-plan L224]
 
 ## Requirements
 - R-010 VAT must remain possible for local Trinidad-registered vessels, though it is never shown to international clients. (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L223-229]
 - R-011 Quotations are valid for one month. (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L340-342]
+- R-110 USC wants the system to produce a price list for IFS that is updated every quarter. (first raised 2026-10-05, last 2026-10-05, 1 meeting) [src: 2026-10-05-live-rfq-ifs-pricing-plan L218]
+- R-113 Load IFS fixed prices into the competitor price field automatically instead of typing them in. (first raised 2026-10-05, last 2026-10-05, 1 meeting) [src: 2026-10-05-live-rfq-ifs-pricing-plan L286]
 
 ## Open
 - None recorded yet.
+- P-098 Add automatic loading of IFS fixed prices into the competitor price field, after the 12-module test. (status in open.md)
 
 ## History
+- 2026-10-05 R-110 raised: USC wants the system to produce a price list for IFS that is updated every quarter. R-113 raised: Load IFS fixed prices into the competitor price field automatically instead of typing them in.
 - 2026-08-03 First meeting: VAT rules and quotation validity stated. [src: 2026-08-03-vendor-invoice-price-list-demo L213-231, L340-344]
 
 ## Related

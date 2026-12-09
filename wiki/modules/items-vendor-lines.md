@@ -51,6 +51,7 @@
 - Example price mismatch: case price 319 with unit price 53; Kaushal says case price per unit should be 39 (Deborah worked it as 319 divided by 8). [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L52-58]
 - New vendors created without invoices include Camacho Brothers, Associative Brands Limited and LJ Williams. [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L126, L133]
 - Placeholder vendor emails use a local.invalid address. [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L131]
+- About 20 to 30 items in the live quote have no price in Tidal's catalogue yet. [src: 2026-10-05-live-rfq-ifs-pricing-plan L85]
 
 ## Requirements
 - R-001 Assorted items are one item in stock, on the client invoice and in the generator, even though supplier lines carry flavours (example: 10 vanilla, 10 chocolate, 5 other = 30 packs shown as one line). (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L149-153, L158-160]

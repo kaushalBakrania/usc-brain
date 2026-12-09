@@ -15,3 +15,4 @@
 2026-12-09 ingest | 2026-09-24-quotation-price-vat-bill-status
 2026-12-09 ingest | 2026-09-25-vendor-invoice-quotation-demo-review
 2026-12-09 ingest | 2026-09-30-price-list-credit-notes-rfq-walkthrough
+2026-12-09 ingest | 2026-10-05-live-rfq-ifs-pricing-plan

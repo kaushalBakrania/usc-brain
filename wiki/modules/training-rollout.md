@@ -7,9 +7,14 @@
 - A deploy takes about 5 to 6 minutes and the server is not working during that time. [src: 2026-09-08-master-catalog-vegetables-pack-conversions L105]
 - USC can test the new build over the weekend after the Friday push. [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L256]
 - A chatbot will be available in the app to explain how to use it. [src: 2026-09-22-quotation-picker-catalog-approval-returns L341]
+- D-057 2026-10-05 USC and Agility will run two RFQs through the full process live on Friday 2026-10-09. [src: 2026-10-05-live-rfq-ifs-pricing-plan L326-327]
+- D-060 2026-10-05 USC will hold its own RFQ testing until the Friday session while Agility cleans the system; Deborah agreed. [src: 2026-10-05-live-rfq-ifs-pricing-plan L323-324]
+- Tidal has 12 modules: eight core ones plus four admin settings. [src: 2026-10-05-live-rfq-ifs-pricing-plan L115]
+- Review, accounts and reports are the parts not ready yet; the rest is ready but untested on real USC data. [src: 2026-10-05-live-rfq-ifs-pricing-plan L115-119]
 
 ## Requirements
 - R-019 Deborah wants a status column on her Google Sheet showing which issues are completed. (first raised 2026-08-20, last 2026-08-20, 1 meeting) [src: 2026-08-20-vendor-bill-units-per-case-review L598]
+- R-115 Deborah wants the system live as soon as possible so USC depends less on individual staff. (first raised 2026-10-05, last 2026-10-05, 1 meeting) [src: 2026-10-05-live-rfq-ifs-pricing-plan L132]
 
 ## Open
 - P-012 Most of the changes discussed this week go live in production the next day. (status in open.md)
@@ -24,8 +29,10 @@
 - P-058 Upload invoices on the new build and try it out. (status in open.md)
 - P-065 Give USC a demo and documents on using each module once the functions are done. (status in open.md)
 - P-083 Send the templates, and PriceSmart bills and codes, to the Agility team (recipient inferred). Jp keeps forgetting; matt said to try today (garbled). (status in open.md)
+- P-101 Organize two RFQs to run live on Friday. (status in open.md)
 
 ## History
+- 2026-10-05 D-057 agreed: USC and Agility will run two RFQs through the full process live on Friday 2026-10-09. [src: 2026-10-05-live-rfq-ifs-pricing-plan L326-327] D-060 agreed: USC will hold its own RFQ testing until the Friday session while Agility cleans the system; Deborah agreed. [src: 2026-10-05-live-rfq-ifs-pricing-plan L323-324] R-115 raised: Deborah wants the system live as soon as possible so USC depends less on individual staff.
 - 2026-08-20 R-019 raised: Deborah wants a status column on her Google Sheet showing which issues are completed.
 
 ## Related

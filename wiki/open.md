@@ -37,6 +37,10 @@
 - Q-034 2026-09-30 OPEN Why did JP's RFQs, by upload and by email, still end in the error section? Kaushal said he would have to look into it; the cause was not stated clearly. Asked by JP. [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L170-175]
 - Q-035 2026-09-30 OPEN When the vendor's credit note arrives as well as USC's own debit note, are the two merged or attached together? Asked by JP. [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L549]
 - Q-036 2026-09-30 OPEN JP was unsure whether, once the real vendor invoice arrives from the supplier, it still has to be uploaded to inventory; the answer given was only about test invoices. Asked by JP. [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L777]
+- Q-037 2026-10-05 OPEN How will purchases that are not for the ship (office, vehicles, online grocery) be handled? Deborah did not know and asked Agility to create something. Asked by Deborah. [src: 2026-10-05-live-rfq-ifs-pricing-plan L22]
+- Q-038 2026-10-05 OPEN If Deborah enters prices for the missing items, will they go on the review so USC can compare them? Asked by Deborah. [src: 2026-10-05-live-rfq-ifs-pricing-plan L90]
+- Q-039 2026-10-05 OPEN On Friday, check whether the vendor POs use the supplier's preferred units, and the same for client documents (wording garbled). Asked by Kaushal. [src: 2026-10-05-live-rfq-ifs-pricing-plan L307-309]
+- Q-040 2026-10-05 OPEN Deborah had not looked at whether the RFQ screen already shows a markup percentage over cost; Kaushal began to say it is in the RFQ (cut off). Asked by Deborah. [src: 2026-10-05-live-rfq-ifs-pricing-plan L252-253]
 
 ## Promises: Agility owes USC
 - P-001 2026-08-03 Agility to USC: plan for assorted items, tomorrow (2026-08-04). Kaushal. OPEN [src: 2026-08-03-vendor-invoice-price-list-demo L167-169]
@@ -103,6 +107,10 @@
 - P-091 2026-09-30 Agility to USC: Kaushal Bakrania: Link credit notes into accounts payable, do internal testing, then give it to USC. OPEN [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L699]
 - P-092 2026-09-30 Agility to USC: Kaushal Bakrania: Finish client invoices first, then build the accounts for client invoices. OPEN [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L708]
 - P-093 2026-09-30 Agility to USC: Kaushal Bakrania: Vendor invoice fixes to be done by Friday; Deborah stated it and Kaushal said yeah. Due 2026-10-02. OPEN [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L758-760]
+- P-096 2026-10-05 Agility to USC: Kaushal: Delete all demo data and old data before the Friday session. Due 2026-10-09. OPEN [src: 2026-10-05-live-rfq-ifs-pricing-plan L327]
+- P-097 2026-10-05 Agility to USC: Kaushal: Stop incoming inboxes and quotations until Friday. Due 2026-10-09. OPEN [src: 2026-10-05-live-rfq-ifs-pricing-plan L303]
+- P-098 2026-10-05 Agility to USC: Kaushal: Add automatic loading of IFS fixed prices into the competitor price field, after the 12-module test. OPEN [src: 2026-10-05-live-rfq-ifs-pricing-plan L287]
+- P-099 2026-10-05 Agility to USC: Kaushal: Set up a new instance with the 30 to 35 vendors from Deborah's invoices and the item and packaging data from JP. OPEN [src: 2026-10-05-live-rfq-ifs-pricing-plan L123-125]
 
 ## Promises: USC owes Agility
 - P-008 2026-08-03 USC to Agility: Deborah to use the vendor invoice module for two or three days and send any additions. OPEN [src: 2026-08-03-vendor-invoice-price-list-demo L174-175]
@@ -124,7 +132,7 @@
 - P-067 2026-09-22 USC to Agility: Deborah: Show Agility USC's standard client invoice with items so the format can be built. OPEN [src: 2026-09-22-quotation-picker-catalog-approval-returns L380]
 - P-072 2026-09-24 USC to Agility: JP: Send the quotation format (PDF and Excel) and logos for configuration. Deborah assigned this to JP. OPEN [src: 2026-09-24-quotation-price-vat-bill-status L550-551]
 - P-073 2026-09-24 USC to Agility: JP: Send the PriceSmart item list with codes once he has added the remaining items. OPEN [src: 2026-09-24-quotation-price-vat-bill-status L584-586]
-- P-074 2026-09-24 USC to Agility: JP: Send a copy of a PriceSmart bill (the long narrow one) so Agility can see its layout. OPEN [src: 2026-09-24-quotation-price-vat-bill-status L590-591]
+- P-074 2026-09-24 USC to Agility: JP: Send a copy of a PriceSmart bill (the long narrow one) so Agility can see its layout. DONE 2026-10-05 [src: 2026-09-24-quotation-price-vat-bill-status L590-591; 2026-10-05-live-rfq-ifs-pricing-plan L11-13]
 - P-080 2026-09-25 USC to Agility: matt: Upload new Lawrence invoices for testing. OPEN [src: 2026-09-25-vendor-invoice-quotation-demo-review L460-464]
 - P-081 2026-09-25 USC to Agility: matt: Go through the Lawrence bill later and look for why the total was flagged off. OPEN [src: 2026-09-25-vendor-invoice-quotation-demo-review L330]
 - P-082 2026-09-25 USC to Agility: Jp: Test the quotation generator. OPEN [src: 2026-09-25-vendor-invoice-quotation-demo-review L572-574]
@@ -136,3 +144,6 @@
 - P-089 2026-09-30 USC to Agility: Deborah: Send USC's own format for the client; the document type is not clear in the transcript. OPEN [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L491]
 - P-094 2026-09-30 USC to Agility: Deborah: Concentrate testing on RFQs, then confirm orders and vendor purchase orders. OPEN [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L715]
 - P-095 2026-09-30 USC to Agility: JP: Try the RFQ upload again and check the quotation Kaushal generated, the next day. Due 2026-10-01. OPEN [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L740, L809]
+- P-100 2026-10-05 USC to Agility: Deborah: Compare Tidal's quote for the live RFQ with the live quote USC made and report which prices differ. OPEN [src: 2026-10-05-live-rfq-ifs-pricing-plan L88]
+- P-101 2026-10-05 USC to Agility: Deborah: Organize two RFQs to run live on Friday. Due 2026-10-09. OPEN [src: 2026-10-05-live-rfq-ifs-pricing-plan L326]
+- P-102 2026-10-05 USC to Agility: Deborah: Send Agility the information on JP's vessel quotations (what exactly is unclear). OPEN [src: 2026-10-05-live-rfq-ifs-pricing-plan L140]

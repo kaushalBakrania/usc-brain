@@ -79,8 +79,10 @@
 - P-037 Investigate why the pound unit entered on a vendor invoice did not reach the master catalog. (status in open.md)
 - Q-025 Can the system alert Deborah to check the master file when a vendor invoice lacks proper case packaging? No answer was given. (status in open.md)
 - Q-026 Whether a case of plain ripple cups is 20 packs of 25 is not confirmed. Deborah says she is not 100% sure, then later states it as 20 by 25. (status in open.md)
+- Q-039 On Friday, check whether the vendor POs use the supplier's preferred units, and the same for client documents (wording garbled). (status in open.md)
 
 ## History
+- 2026-10-05 Q-039 opened: On Friday, check whether the vendor POs use the supplier's preferred units, and the same for client documents...
 - 2026-09-17 D-033 agreed: An item bought in rolls is entered with roll as the case unit and one roll as the pack unit, so one case equals one rol... [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L146-153] D-034 agreed: For cups, per kg, per pound and per ounce prices are shown but not used for pricing. [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L182-190] R-065 raised: When an item is not bought in a case, the actual unit bought (for example roll) must be specified. R-066 raised: Cups need no per kg or per pound price. The ounce size only identifies the cup size, because a 6 ounce reques... Q-026 opened: Whether a case of plain ripple cups is 20 packs of 25 is not confirmed. Deborah says she is not 100% sure, th...
 - 2026-09-14 R-061 raised: The system should alert Deborah when an invoice lacks case packaging so she can check the master file packing. R-062 raised: Staff should not have to open each conversion to check it. Deborah wants conversions remembered. Q-025 opened: Can the system alert Deborah to check the master file when a vendor invoice lacks proper case packaging? No a...
 - 2026-09-14 D-023 replaces D-015. [src: 2026-09-14-bug-review-bills-returns-pricing L42-44] D-024 agreed: 1 gallon is fixed at 4 liters, with no option to change it. [src: 2026-09-14-bug-review-bills-returns-pricing L143-146] R-054 raised: Show item prices per kg, pound, liter and gallon.

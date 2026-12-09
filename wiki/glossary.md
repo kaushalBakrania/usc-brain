@@ -53,6 +53,7 @@
 - Debit note: document USC gives a vendor to cut the amount of returned goods; the vendor replies with a credit note. [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L458-469]
 - Payment run: accounts payable screen where unpaid invoices due by a date are ticked and paid together. [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L612-655]
 - Vendor return: a return of goods or money against a vendor invoice, made from the vendor side. [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L421-428]
+- Competitor price: a field on the quote screen where USC wants IFS fixed prices (L279) [src: 2026-10-05-live-rfq-ifs-pricing-plan L279]
 
 ## USC terms
 - Assorted yoghurt, assorted cookies: items ordered without flavour; the supplier mixes flavours. [src: 2026-08-03-vendor-invoice-price-list-demo L151-153, L158, L164]
@@ -83,6 +84,10 @@
 - Oceanic: a client (as transcribed) that asks USC to include transport in unit prices. [src: 2026-09-25-vendor-invoice-quotation-demo-review L509, L704]
 - Goods Return Form: USC's office form for goods that do not match the order; the supplier signs it as evidence of the return. [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L231-240]
 - Charge account vendors and cash vendors: Deborah's two groups of vendors; she starts invoice samples with charge account vendors (as transcribed). [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L819]
+- Ship chandlery division: the USC division that supplies vessels, the focus of Tidal for now (L18, L24) [src: 2026-10-05-live-rfq-ifs-pricing-plan L18, L24]
+- Pantry: a separate USC area with its own stock and invoices (L18-20, L148) [src: 2026-10-05-live-rfq-ifs-pricing-plan L18-20, L148]
+- IFS: a USC client that buys from a fixed price list refreshed every three months (L168-172) [src: 2026-10-05-live-rfq-ifs-pricing-plan L168-172]
+- Fixed prices: the prices USC gave IFS on its price list (L202-204) [src: 2026-10-05-live-rfq-ifs-pricing-plan L202-204]
 
 ## Suppliers
 - LJ Williams: supplies yoghurt (transcript also reads "LG" at L164). [src: 2026-08-03-vendor-invoice-price-list-demo L147, L153, L164]
@@ -107,6 +112,7 @@
 - West code: supplier name as transcribed, shown on three quote lines; real spelling unknown. [src: 2026-09-24-quotation-price-vat-bill-status L314]
 - Blue Waters: water supplier used in the return example. [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L498-502]
 - Camacho Brothers, Associative Brands Limited, LJ Williams: new vendors created without invoices. [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L126, L133]
+- PriceSmart (spoken as Price Smart or PriceMart): a major supplier USC buys from (L10-14) [src: 2026-10-05-live-rfq-ifs-pricing-plan L10-14]
 
 ## Vessels and ports
 - Corn ship: vessel name read as a bill line, spelled 'count ship', 'can't ship' and 'conship' elsewhere in the transcript [src: 2026-09-14-bug-review-bills-returns-pricing L127, L131, L188, L192]

@@ -16,6 +16,7 @@
 - D-049 2026-09-25 The quote keeps the transport amount that was added (for example 100 USD) so it can be seen later. It showed as zero after reopening. [src: 2026-09-25-vendor-invoice-quotation-demo-review L665-669]
 - D-050 2026-09-25 The quote profit figure is labelled as profit against the cost price. The margin stays as the percent against the selling price. [src: 2026-09-25-vendor-invoice-quotation-demo-review L603-609]
 - D-051 2026-09-25 Amounts in USD on the quote are labelled USD so staff do not read them as TT amounts. [src: 2026-09-25-vendor-invoice-quotation-demo-review L561-566]
+- D-058 2026-10-05 The two Friday test quotes will be small, around 40 to 50 lines, not the 203 line quote. [src: 2026-10-05-live-rfq-ifs-pricing-plan L305-307]
 
 ## vendor-bill
 - D-002 2026-08-03 Vendor invoice upload asks whether the goods go to inventory or to a vessel, and for a vessel whether one or several. Any quantity not assigned to a vessel goes to inventory. [src: 2026-08-03-vendor-invoice-price-list-demo L91-95, L102-103]
@@ -49,6 +50,7 @@
 - D-009 2026-08-20 For meat, the exact billed weight (38.7 kg), not the nominal 40 kg, goes into inventory. [src: 2026-08-20-vendor-bill-units-per-case-review L314-315]
 - D-019 2026-09-08 Items from the vegetable supplier (transcribed as Dylan Martinez, DM vegetables) are assigned straight to a ship and bypass inventory. [src: 2026-09-08-master-catalog-vegetables-pack-conversions L156-160]
 - D-054 2026-09-30 Once stock is in inventory the quantity is locked; to change it, make a vendor return. [src: 2026-09-30-price-list-credit-notes-rfq-walkthrough L478-481]
+- D-059 2026-10-05 Pantry and ship chandlery stock will be kept as two separate inventories. Deborah agreed. [src: 2026-10-05-live-rfq-ifs-pricing-plan L25-26]
 
 ## items-vendor-lines
 - D-011 2026-08-31 The same item in different packaging is kept as separate rows, and the quotation generator shows the other packaging as an option. [src: 2026-08-31-vendor-invoice-units-meat-boxes L220]
@@ -74,3 +76,10 @@
 
 ## users-roles
 - D-045 2026-09-24 Changes by non-admin users go to Review for admin approval. Admin changes apply directly to the master catalog. [src: 2026-09-24-quotation-price-vat-bill-status L349]
+
+## data-migration
+- D-056 2026-10-05 Agility will delete the stale quotations, confirm orders and vendor POs and keep the master catalog, removing its double and wrong entries. Deborah agreed. [src: 2026-10-05-live-rfq-ifs-pricing-plan L297-300]
+
+## training-rollout
+- D-057 2026-10-05 USC and Agility will run two RFQs through the full process live on Friday 2026-10-09. [src: 2026-10-05-live-rfq-ifs-pricing-plan L326-327]
+- D-060 2026-10-05 USC will hold its own RFQ testing until the Friday session while Agility cleans the system; Deborah agreed. [src: 2026-10-05-live-rfq-ifs-pricing-plan L323-324]
