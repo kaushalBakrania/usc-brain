@@ -26,6 +26,9 @@
 - Inventory work is on hold pending a decision on case conversion changes. [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L175]
 - Confirming the vendor invoices syncs them to inventory. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L548]
 - USC has no inventory system; stock is held physically. [src: 2026-11-06-vendor-invoice-auto-matching-review L164]
+- Stock value before VAT is shown for today and at each month end. [src: 2026-11-09-supplier-bill-matching-test-plan L146-147]
+- The full inventory demo has not been given yet. [src: 2026-11-09-supplier-bill-matching-test-plan L145]
+- The purchase cost is remembered for stock because each purchase has its supplier invoice. [src: 2026-11-09-supplier-bill-matching-test-plan L155]
 
 ## Requirements
 - R-004 Weight lines: cases differ in weight (9.5 to 10.1 kg), so allocate to a vessel by the actual weighed quantity; the balance stays for the next vessel (100 kg: 50.1 to one ship, 49.9 to the next). (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L72-83]
@@ -38,6 +41,8 @@
 - R-151 Allow moving goods from one vessel to another vessel and replacing them later. (first raised 2026-10-16, last 2026-10-16, 1 meeting) [src: 2026-10-16-quote-to-invoice-test-walkthrough L488]
 - R-208 A pick list of items to take from inventory, to hand to the stock man. (first raised 2026-11-03, last 2026-11-03, 1 meeting) [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L305]
 - R-220 Inventory should be basic stock in and out, tracked by which vessel it went to. (first raised 2026-11-06, last 2026-11-06, 1 meeting) [src: 2026-11-06-vendor-invoice-auto-matching-review L164-166]
+- R-224 Stock must keep the price it was bought at so a special price can be used on a later client invoice. (first raised 2026-11-09, last 2026-11-09, 1 meeting) [src: 2026-11-09-supplier-bill-matching-test-plan L152]
+- R-225 USC wants a list of the main items in stock with their quantities. (first raised 2026-11-09, last 2026-11-09, 1 meeting) [src: 2026-11-09-supplier-bill-matching-test-plan L150]
 
 ## Open
 - None recorded yet.
@@ -48,8 +53,11 @@
 - P-161 Finish the inventory module, expected next week (stated as 'should'). (status in open.md)
 - Q-064 How will inventory connect to the invoices? Deborah wants it shown on its own when that part is built. (status in open.md)
 - P-171 Show Deborah how inventory connects to the invoices when that part is reached. (status in open.md)
+- Q-066 What does 'stock in and stock out by hand' mean? Kaushal said it needs the inventory demo first. (status in open.md)
+- P-178 Give USC a demo of the inventory. (status in open.md)
 
 ## History
+- 2026-11-09 R-224 raised: Stock must keep the price it was bought at so a special price can be used on a later client invoice. R-225 raised: USC wants a list of the main items in stock with their quantities. Q-066 opened: What does 'stock in and stock out by hand' mean? Kaushal said it needs the inventory demo first.
 - 2026-11-06 R-220 raised: Inventory should be basic stock in and out, tracked by which vessel it went to. Q-064 opened: How will inventory connect to the invoices? Deborah wants it shown on its own when that part is built.
 - 2026-11-03 R-208 raised: A pick list of items to take from inventory, to hand to the stock man.
 - 2026-10-29 D-089 agreed: Case conversion changes are allowed but apply only to goods that come in later, not to stock already in inventory. Debo... [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L187-188]

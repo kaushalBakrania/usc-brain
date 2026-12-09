@@ -66,6 +66,11 @@
 - USC bills the client from the vendor invoice, which shows the actual quantity billed and received. [src: 2026-11-06-vendor-invoice-auto-matching-review L56]
 - Staff enter 100 to 150 items by hand today when billing. [src: 2026-11-06-vendor-invoice-auto-matching-review L104]
 - Deborah sometimes takes paper invoices home and enters them overnight before an 8:00 morning ship. [src: 2026-11-06-vendor-invoice-auto-matching-review L136]
+- A captain signed invoice copy is uploaded to show the delivery was acknowledged; missing ones notify the user. [src: 2026-11-09-supplier-bill-matching-test-plan L137-139]
+- One customer payment can be split across invoices; this receivables work is still in build. [src: 2026-11-09-supplier-bill-matching-test-plan L167-168]
+- Supplier bill lines are sorted into client invoices automatically and problem lines are highlighted. [src: 2026-11-09-supplier-bill-matching-test-plan L170-171]
+- Jp's reported bugs are in vendor POs and client invoices. [src: 2026-11-09-supplier-bill-matching-test-plan L159]
+- Order quantity and billed quantity are both shown, and the billed cell fills only once the bill is uploaded; Kaushal said this is done. [src: 2026-11-09-supplier-bill-matching-test-plan L275-277]
 
 ## Requirements
 - R-002 The client invoice worksheet shows, per line, whether it came from stock or which vendor (short supplier code), so USC can trace quality problems back to a supplier. (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L120-124]
@@ -116,14 +121,14 @@
 - R-192 Show total profit margin amount and percent at the end of the client invoice, on current prices, before the invoice is closed. (first raised 2026-10-29, last 2026-10-29, 1 meeting) [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L51]
 - R-193 The billed quantity must equal the delivered quantity, not the ordered quantity. (first raised 2026-10-29, last 2026-10-29, 1 meeting) [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L145]
 - R-194 Alert when the supplied quantity does not match the confirmed order, so USC can choose between buying more or accepting the shortfall. (first raised 2026-10-29, last 2026-10-29, 1 meeting) [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L158]
-- R-206 Bill quantity should be blank until the actual vendor bill is entered. (first raised 2026-11-03, last 2026-11-03, 1 meeting) [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L173]
+- R-206 Bill quantity should be blank until the actual vendor bill is entered. (first raised 2026-11-03, last 2026-11-09, 2 meetings) [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L173; 2026-11-09-supplier-bill-matching-test-plan L277]
 - R-209 The invoice quantity must be editable to the weight actually picked from stock. (first raised 2026-11-03, last 2026-11-03, 1 meeting) [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L309]
 - R-210 Show the case count (17 cases) beside the liters on the client invoice. (first raised 2026-11-03, last 2026-11-03, 1 meeting) [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L583]
 - R-213 Client billing must be matched from the vendor invoice (actual billed quantity), not the vendor PO. (first raised 2026-11-06, last 2026-11-06, 1 meeting) [src: 2026-11-06-vendor-invoice-auto-matching-review L60]
 - R-217 The system should alert staff when a billed quantity is too high or too low. (first raised 2026-11-06, last 2026-11-06, 1 meeting) [src: 2026-11-06-vendor-invoice-auto-matching-review L128]
 - R-218 The screen must show staff what to check so 150 to 200 lines can be reviewed quickly. (first raised 2026-11-06, last 2026-11-06, 1 meeting) [src: 2026-11-06-vendor-invoice-auto-matching-review L130]
 - R-221 A summary of all order sections of a vessel (food, cabin, bonded) so nothing is left unsent. (first raised 2026-11-06, last 2026-11-06, 1 meeting) [src: 2026-11-06-vendor-invoice-auto-matching-review L190]
-- R-222 Track which invoice sections went to the vessel and which came back stamped and signed. (first raised 2026-11-06, last 2026-11-06, 1 meeting) [src: 2026-11-06-vendor-invoice-auto-matching-review L196]
+- R-222 Track which invoice sections went to the vessel and which came back stamped and signed. (first raised 2026-11-06, last 2026-11-09, 2 meetings) [src: 2026-11-06-vendor-invoice-auto-matching-review L196; 2026-11-09-supplier-bill-matching-test-plan L140]
 - R-223 A receivables summary that USC can send to the client to ask for payment, with nothing left out. (first raised 2026-11-06, last 2026-11-06, 1 meeting) [src: 2026-11-06-vendor-invoice-auto-matching-review L198]
 
 ## Open
@@ -152,8 +157,13 @@
 - P-157 Look into the client invoice billing the ordered quantity instead of the vendor invoice quantity. (status in open.md)
 - P-158 Agreed to the red/green cost colours on the client invoice (transcript reads 'definitely'); no date given. (status in open.md)
 - P-167 Replace the save button on invoice unit edits. (status in open.md)
+- Q-067 Does uploading the captain signed invoice mean scanning a file, or only marking it as received? The answer was about acknowledgement and stayed unclear. (status in open.md)
+- Q-068 Has the automatic sorting of bills into client invoices been tested or QA checked? Kaushal answered about team leave, not about testing. (status in open.md)
+- P-175 Look at Jp's Saturday queries right after the meeting and update him. (status in open.md)
+- P-176 Expects most of Jp's client invoice issues to be fixed in tomorrow morning's update. (status in open.md)
 
 ## History
+- 2026-11-09 Q-067 opened: Does uploading the captain signed invoice mean scanning a file, or only marking it as received? The answer wa... Q-068 opened: Has the automatic sorting of bills into client invoices been tested or QA checked? Kaushal answered about tea...
 - 2026-11-06 D-096 agreed: Agility confirms it works from vendor invoices, which Deborah asked for, rather than from the PO. [src: 2026-11-06-vendor-invoice-auto-matching-review L61] R-213 raised: Client billing must be matched from the vendor invoice (actual billed quantity), not the vendor PO. R-217 raised: The system should alert staff when a billed quantity is too high or too low. R-218 raised: The screen must show staff what to check so 150 to 200 lines can be reviewed quickly. R-221 raised: A summary of all order sections of a vessel (food, cabin, bonded) so nothing is left unsent. R-222 raised: Track which invoice sections went to the vessel and which came back stamped and signed. R-223 raised: A receivables summary that USC can send to the client to ask for payment, with nothing left out.
 - 2026-11-03 D-092 agreed: Edits will save automatically and the save button is replaced by an undo button. Deb agreed. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L240-241] D-095 agreed: The case count (17 cases of milk) will show on the client invoice through remarks carried forward from the quotation. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L583-584] R-206 raised: Bill quantity should be blank until the actual vendor bill is entered. R-209 raised: The invoice quantity must be editable to the weight actually picked from stock. R-210 raised: Show the case count (17 cases) beside the liters on the client invoice.
 - 2026-10-29 R-191 raised: Show cost from the quotation in red and cost from a vendor invoice in green on the client invoice, to spot li... R-192 raised: Show total profit margin amount and percent at the end of the client invoice, on current prices, before the i... R-193 raised: The billed quantity must equal the delivered quantity, not the ordered quantity. R-194 raised: Alert when the supplied quantity does not match the confirmed order, so USC can choose between buying more or... Q-061 opened: Who should see the profit margin on the client invoice: everyone, or only owners and managers?

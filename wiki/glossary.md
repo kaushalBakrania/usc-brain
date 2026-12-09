@@ -85,6 +85,9 @@
 - Show only this: button that filters lines to those needing human review. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L132, L152-154]
 - Short supply: vendor delivered less than the PO quantity. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L286]
 - Reconciliation button (heard as 'inverse reconciliation'): old-system button used to attach an invoice to a PO, once per PO [src: 2026-11-06-vendor-invoice-auto-matching-review L43]
+- Vessel call view: one view that lists all supplier invoices for one ship visit together. [src: 2026-11-09-supplier-bill-matching-test-plan L132-133]
+- Captain signed invoice copy: the invoice signed by the ship's captain on delivery, uploaded as acknowledgement. [src: 2026-11-09-supplier-bill-matching-test-plan L135-139]
+- Master file or master catalogue: the item catalogue that holds correct prices and suppliers. [src: 2026-11-09-supplier-bill-matching-test-plan L204-207]
 
 ## USC terms
 - Assorted yoghurt, assorted cookies: items ordered without flavour; the supplier mixes flavours. [src: 2026-08-03-vendor-invoice-price-list-demo L151-153, L158, L164]
@@ -145,6 +148,7 @@
 - Christophine / coyote (as heard): one vegetable with two names, suppliers bill it as Christophine [src: 2026-11-06-vendor-invoice-auto-matching-review L76]
 - Stamp and sign: the vessel captain stamps and signs the client invoice; the signed copy comes back to the office [src: 2026-11-06-vendor-invoice-auto-matching-review L192-194]
 - Trinidad rule: a public holiday that falls on a Sunday moves to the Monday [src: 2026-11-06-vendor-invoice-auto-matching-review L152-154]
+- Bonded items: goods that can come on their own PO within one vessel call, next to category orders. [src: 2026-11-09-supplier-bill-matching-test-plan L133]
 
 ## Suppliers
 - LJ Williams: supplies yoghurt (transcript also reads "LG" at L164). [src: 2026-08-03-vendor-invoice-price-list-demo L147, L153, L164]

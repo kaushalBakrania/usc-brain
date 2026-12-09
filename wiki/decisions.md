@@ -103,6 +103,7 @@
 
 ## data-migration
 - D-056 2026-10-05 Agility will delete the stale quotations, confirm orders and vendor POs and keep the master catalog, removing its double and wrong entries. Deborah agreed. [src: 2026-10-05-live-rfq-ifs-pricing-plan L297-300]
+- D-102 2026-11-09 Price and supplier updates before go-live are made in the master file, not through a vendor bill. [src: 2026-11-09-supplier-bill-matching-test-plan L204-205]
 
 ## training-rollout
 - D-057 2026-10-05 USC and Agility will run two RFQs through the full process live on Friday 2026-10-09. [src: 2026-10-05-live-rfq-ifs-pricing-plan L326-327]
@@ -111,6 +112,8 @@
 - D-082 2026-10-21 USC keeps testing the system before Friday; Agility agreed it helps both sides. [src: 2026-10-21-cost-price-order-flow-walkthrough L135-137]
 - D-091 2026-10-29 The Friday 2026-10-30 demo is moved 30 minutes earlier, to start at 9 o'clock. USC agreed. [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L313-322]
 - D-099 2026-11-06 Deborah does not test over the weekend; she waits for Kaushal to finish on Monday and show everything. [src: 2026-11-06-vendor-invoice-auto-matching-review L182-184]
+- D-100 2026-11-09 Agility uploads the new build on 2026-11-10 and USC tests it on Tuesday 2026-11-10 and Wednesday 2026-11-11. [src: 2026-11-09-supplier-bill-matching-test-plan L179-180]
+- D-101 2026-11-09 The next meeting is Thursday morning, 2026-11-12. [src: 2026-11-09-supplier-bill-matching-test-plan L192-193]
 
 ## order-workspace
 - D-065 2026-10-13 Build a one-page order view (RFQ email, quotation, confirmed order, POs, vendor invoices, client invoice at high level, detail pages separate). Deborah agreed in reply, though her lines are garbled. [src: 2026-10-13-client-invoice-feedback-confirm-test L81-82, L118-120]

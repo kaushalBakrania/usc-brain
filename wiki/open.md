@@ -65,6 +65,10 @@
 - Q-062 2026-11-03 OPEN Why did the confirmation reply from JP's Gmail still not auto-confirm? Kaushal asked whether the file was attached and the cause was not settled in the call. Asked by Kaushal Bakrania. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L461-463]
 - Q-063 2026-11-03 OPEN Why was an item matched to the wrong catalogue entry, giving a wrong PO pack quantity, even after the check step? Cause not found in the call. Asked by Kaushal Bakrania. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L529-531, L537]
 - Q-064 2026-11-06 OPEN How will inventory connect to the invoices? Deborah wants it shown on its own when that part is built. Asked by Deborah Abraham. [src: 2026-11-06-vendor-invoice-auto-matching-review L164]
+- Q-065 2026-11-09 OPEN Will test data be erased at go-live? Kaushal replied that current data is reviewed for prices first and kept only if prices are current, otherwise new prices and suppliers are uploaded. Not settled. Asked by Deborah Abraham. [src: 2026-11-09-supplier-bill-matching-test-plan L196-203]
+- Q-066 2026-11-09 OPEN What does 'stock in and stock out by hand' mean? Kaushal said it needs the inventory demo first. Asked by Deborah Abraham. [src: 2026-11-09-supplier-bill-matching-test-plan L144-145]
+- Q-067 2026-11-09 OPEN Does uploading the captain signed invoice mean scanning a file, or only marking it as received? The answer was about acknowledgement and stayed unclear. Asked by Deborah Abraham. [src: 2026-11-09-supplier-bill-matching-test-plan L138-139]
+- Q-068 2026-11-09 OPEN Has the automatic sorting of bills into client invoices been tested or QA checked? Kaushal answered about team leave, not about testing. Asked by Deborah Abraham. [src: 2026-11-09-supplier-bill-matching-test-plan L172-173]
 
 ## Promises: Agility owes USC
 - P-001 2026-08-03 Agility to USC: plan for assorted items, tomorrow (2026-08-04). Kaushal. OPEN [src: 2026-08-03-vendor-invoice-price-list-demo L167-169]
@@ -185,10 +189,15 @@
 - P-161 2026-10-29 Agility to USC: Kaushal Bakrania: Finish the inventory module, expected next week (stated as 'should'). OPEN [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L213]
 - P-162 2026-10-29 Agility to USC: Kaushal Bakrania: Record the walkthrough video and share it so USC can show it to employees. OPEN [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L295]
 - P-165 2026-11-03 Agility to USC: Kaushal Bakrania: Freeze the top information block on the review screen. OPEN [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L156]
-- P-166 2026-11-03 Agility to USC: Kaushal Bakrania: Try to show the real-time profitability based on actual bills the next day. Due 2026-11-04. OPEN [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L266]
+- P-166 2026-11-03 Agility to USC: Kaushal Bakrania: Try to show the real-time profitability based on actual bills the next day. Due 2026-11-04. DONE 2026-11-09 [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L266; 2026-11-09-supplier-bill-matching-test-plan L276]
 - P-167 2026-11-03 Agility to USC: Kaushal Bakrania: Replace the save button on invoice unit edits. OPEN [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L314]
 - P-170 2026-11-06 Agility to USC: Kaushal Bakrania: Finish matching for one PO with several invoices and show it to Deborah on Monday. Due 2026-11-09. OPEN [src: 2026-11-06-vendor-invoice-auto-matching-review L117-119]
 - P-171 2026-11-06 Agility to USC: Kaushal Bakrania: Show Deborah how inventory connects to the invoices when that part is reached. OPEN [src: 2026-11-06-vendor-invoice-auto-matching-review L164-165]
+- P-174 2026-11-09 Agility to USC: Kaushal Bakrania: Finish the four remaining points today, upload everything tomorrow, and notify USC on the WhatsApp group. Due 2026-11-10. OPEN [src: 2026-11-09-supplier-bill-matching-test-plan L181-183]
+- P-175 2026-11-09 Agility to USC: Kaushal Bakrania: Look at Jp's Saturday queries right after the meeting and update him. Due 2026-11-09. OPEN [src: 2026-11-09-supplier-bill-matching-test-plan L226-228]
+- P-176 2026-11-09 Agility to USC: Kaushal Bakrania: Expects most of Jp's client invoice issues to be fixed in tomorrow morning's update. Due 2026-11-10. OPEN [src: 2026-11-09-supplier-bill-matching-test-plan L226-228]
+- P-177 2026-11-09 Agility to USC: Kaushal Bakrania: Put the seafood price list together on the live app tomorrow morning. Due 2026-11-10. OPEN [src: 2026-11-09-supplier-bill-matching-test-plan L189]
+- P-178 2026-11-09 Agility to USC: Kaushal Bakrania: Give USC a demo of the inventory. OPEN [src: 2026-11-09-supplier-bill-matching-test-plan L145]
 
 ## Promises: USC owes Agility
 - P-008 2026-08-03 USC to Agility: Deborah to use the vendor invoice module for two or three days and send any additions. OPEN [src: 2026-08-03-vendor-invoice-price-list-demo L174-175]
@@ -242,3 +251,5 @@
 - P-169 2026-11-03 USC to Agility: JP: Work on a video explaining what the service has done for USC. Agility asked for one each from Matthew, Deborah and JP. OPEN [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L601-602]
 - P-172 2026-11-06 USC to Agility: JP: Upload testimonial videos and send them to Nihar. This is a reminder of an earlier ask; Kaushal says JP is mostly free on Saturday 2026-11-07. OPEN [src: 2026-11-06-vendor-invoice-auto-matching-review L173-175]
 - P-173 2026-11-06 USC to Agility: Deborah Abraham: Test the new matching on Tuesday and Wednesday after Monday's walkthrough. Due 2026-11-11. OPEN [src: 2026-11-06-vendor-invoice-auto-matching-review L184]
+- P-179 2026-11-09 USC to Agility: Deborah Abraham: USC tests the uploaded features on Tuesday and Wednesday. Due 2026-11-11. OPEN [src: 2026-11-09-supplier-bill-matching-test-plan L242]
+- P-180 2026-11-09 USC to Agility: Jp: Record the testimonial video, possibly today. OPEN [src: 2026-11-09-supplier-bill-matching-test-plan L250-254]

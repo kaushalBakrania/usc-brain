@@ -73,6 +73,8 @@
 - D-097 2026-11-06 A manual option to match items whose names differ will be provided. [src: 2026-11-06-vendor-invoice-auto-matching-review L67]
 - USC and suppliers name some items differently, so matching by name alone fails. [src: 2026-11-06-vendor-invoice-auto-matching-review L68]
 - One vegetable has two names in Trinidad (Christophine and coyote, spelling as heard); suppliers bill it as Christophine. [src: 2026-11-06-vendor-invoice-auto-matching-review L76]
+- The app remembers a supplier's name for our item, per supplier. [src: 2026-11-09-supplier-bill-matching-test-plan L140]
+- The seafood price list Deborah sent is done on Agility's side but not on the live app. [src: 2026-11-09-supplier-bill-matching-test-plan L189]
 
 ## Requirements
 - R-001 Assorted items are one item in stock, on the client invoice and in the generator, even though supplier lines carry flavours (example: 10 vanilla, 10 chocolate, 5 other = 30 packs shown as one line). (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L149-153, L158-160]
@@ -95,7 +97,7 @@
 - R-116 Clicking the source invoice shown on a master catalog price should open that vendor invoice directly, instead of copying the number and searching. (first raised 2026-10-12, last 2026-10-12, 1 meeting) [src: 2026-10-12-test-quote-po-client-invoice-review L154-156]
 - R-118 Pack size should not be written in catalogue item names. (first raised 2026-10-12, last 2026-10-12, 1 meeting) [src: 2026-10-12-test-quote-po-client-invoice-review L258]
 - R-202 Keep every vendor pack option and its cost in the master file. (first raised 2026-11-03, last 2026-11-03, 1 meeting) [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L83]
-- R-214 Staff need a manual way to say that two differently named items are the same item. (first raised 2026-11-06, last 2026-11-06, 1 meeting) [src: 2026-11-06-vendor-invoice-auto-matching-review L68]
+- R-214 Staff need a manual way to say that two differently named items are the same item. (first raised 2026-11-06, last 2026-11-09, 2 meetings) [src: 2026-11-06-vendor-invoice-auto-matching-review L68; 2026-11-09-supplier-bill-matching-test-plan L86]
 - R-215 The system should learn from manual matches over time. (first raised 2026-11-06, last 2026-11-06, 1 meeting) [src: 2026-11-06-vendor-invoice-auto-matching-review L80]
 
 ## Open
@@ -126,6 +128,7 @@
 - P-149 Enter the Hako vendor manually for now and report the vendor creation glitch as a bug. (status in open.md)
 - P-155 Push all the changes (including the name match change) on Friday. (status in open.md)
 - Q-063 Why was an item matched to the wrong catalogue entry, giving a wrong PO pack quantity, even after the check step? Cause not found in the call. (status in open.md)
+- P-177 Put the seafood price list together on the live app tomorrow morning. (status in open.md)
 
 ## History
 - 2026-11-06 D-097 agreed: A manual option to match items whose names differ will be provided. [src: 2026-11-06-vendor-invoice-auto-matching-review L67] R-214 raised: Staff need a manual way to say that two differently named items are the same item. R-215 raised: The system should learn from manual matches over time.

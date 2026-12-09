@@ -100,6 +100,12 @@
 - Matching works when each PO has its own invoice. [src: 2026-11-06-vendor-invoice-auto-matching-review L97-99]
 - One PO with several invoices is not matched automatically yet and is being tested. [src: 2026-11-06-vendor-invoice-auto-matching-review L101]
 - One PO can get several invoices because a vendor delivers in parts. [src: 2026-11-06-vendor-invoice-auto-matching-review L99]
+- Linking a supplier bill needs only the vessel name or order number; the system finds which of the vessel's POs it belongs to. [src: 2026-11-09-supplier-bill-matching-test-plan L81]
+- A low confidence match is flagged and can be fixed by the user. [src: 2026-11-09-supplier-bill-matching-test-plan L89]
+- Deborah noted some supplier bills carry no PO number; the vessel name is then what the system has. [src: 2026-11-09-supplier-bill-matching-test-plan L84]
+- The bill check screen shows only problem lines. [src: 2026-11-09-supplier-bill-matching-test-plan L94]
+- One bill covering several POs counts each line once and is split across the POs. [src: 2026-11-09-supplier-bill-matching-test-plan L96-100]
+- The vessel call view groups all supplier invoices for one ship visit. [src: 2026-11-09-supplier-bill-matching-test-plan L132-133]
 
 ## Requirements
 - R-003 USC wants vendor invoices linked to client invoice numbers (U0001 and up), shown both ways, so it can see where a purchase went. (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L65-70, L130-134]

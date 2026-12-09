@@ -21,6 +21,9 @@
 - In the bug report page, the details tab holds the screenshot and the conversation tab holds the replies. [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L34]
 - D-099 2026-11-06 Deborah does not test over the weekend; she waits for Kaushal to finish on Monday and show everything. [src: 2026-11-06-vendor-invoice-auto-matching-review L182-184]
 - If the client invoice is finished by Monday, only the inventory part remains. [src: 2026-11-06-vendor-invoice-auto-matching-review L185]
+- D-100 2026-11-09 Agility uploads the new build on 2026-11-10 and USC tests it on Tuesday 2026-11-10 and Wednesday 2026-11-11. [src: 2026-11-09-supplier-bill-matching-test-plan L179-180]
+- D-101 2026-11-09 The next meeting is Thursday morning, 2026-11-12. [src: 2026-11-09-supplier-bill-matching-test-plan L192-193]
+- Testimonial videos from USC are still outstanding; Jp had planned to film with a family member but had not yet. [src: 2026-11-09-supplier-bill-matching-test-plan L250]
 
 ## Requirements
 - R-019 Deborah wants a status column on her Google Sheet showing which issues are completed. (first raised 2026-08-20, last 2026-08-20, 1 meeting) [src: 2026-08-20-vendor-bill-units-per-case-review L598]
@@ -59,8 +62,12 @@
 - P-164 Be available for the Friday demo; Jp said that sounds good. (status in open.md)
 - P-172 Upload testimonial videos and send them to Nihar. This is a reminder of an earlier ask; Kaushal says JP is mostly free on Saturday 2026-11-07. (status in open.md)
 - P-173 Test the new matching on Tuesday and Wednesday after Monday's walkthrough. (status in open.md)
+- P-174 Finish the four remaining points today, upload everything tomorrow, and notify USC on the WhatsApp group. (status in open.md)
+- P-179 USC tests the uploaded features on Tuesday and Wednesday. (status in open.md)
+- P-180 Record the testimonial video, possibly today. (status in open.md)
 
 ## History
+- 2026-11-09 D-100 agreed: Agility uploads the new build on 2026-11-10 and USC tests it on Tuesday 2026-11-10 and Wednesday 2026-11-11. [src: 2026-11-09-supplier-bill-matching-test-plan L179-180] D-101 agreed: The next meeting is Thursday morning, 2026-11-12. [src: 2026-11-09-supplier-bill-matching-test-plan L192-193]
 - 2026-11-06 D-099 agreed: Deborah does not test over the weekend; she waits for Kaushal to finish on Monday and show everything. [src: 2026-11-06-vendor-invoice-auto-matching-review L182-184]
 - 2026-11-03 R-212 raised: Deb needs to learn how to make fake (test) client invoices.
 - 2026-10-29 D-091 agreed: The Friday 2026-10-30 demo is moved 30 minutes earlier, to start at 9 o'clock. USC agreed. [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L313-322] R-200 raised: A walkthrough video once the app is finished, so staff can learn from it.

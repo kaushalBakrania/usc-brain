@@ -86,6 +86,7 @@
 - The review section is still being built. [src: 2026-10-29-client-invoice-cost-quantity-inventory-review L191]
 - An RFQ can run to 150 to 200 items. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L125]
 - Deb entered a customs charge in the quote. It goes in as an added item below the lines. [src: 2026-11-03-pack-choice-profitability-confirm-order-demo L380]
+- Deborah recalls from Jp that RFQ, quotation and vendor invoice testing went fine; this is second hand. [src: 2026-11-09-supplier-bill-matching-test-plan L158]
 
 ## Requirements
 - R-008 The client sees description, unit of measure, quantity, unit price, extension and remarks. Staff also see source (which supplier's price) and last updated. (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L281-295]
