@@ -31,6 +31,8 @@
 - Q-028 2026-09-22 OPEN Kaushal asked whether to remove the historical quote data pulled from the invoices USC gave, because it is not clean enough. No answer was given in the meeting. Asked by Kaushal Bakrania. [src: 2026-09-22-quotation-picker-catalog-approval-returns L48-50]
 - Q-029 2026-09-22 OPEN Deborah raised a concern about long multi-page invoices (a store named 'Massey stores' in the transcript). The sentence is garbled and cut off by the goodbyes, and no answer was given. Asked by Deborah. [src: 2026-09-22-quotation-picker-catalog-approval-returns L401]
 - Q-030 2026-09-24 OPEN Can the pack size be entered once from the Review page when a price is approved? Kaushal answered that Review shows only what changed, and the conversion is added in the master catalog afterwards. Asked by JP. [src: 2026-09-24-quotation-price-vat-bill-status L368-373]
+- Q-031 2026-09-25 OPEN Should item profit show in both TT and USD or only one currency? The answer in the transcript is garbled. Asked by Kaushal. [src: 2026-09-25-vendor-invoice-quotation-demo-review L125]
+- Q-032 2026-09-25 OPEN Why does review flag the grand total of one Lawrence invoice off by about 300 when the lines look right? Kaushal said the invoice predates the code change, so a re-test with a new invoice is pending. Asked by matt. [src: 2026-09-25-vendor-invoice-quotation-demo-review L336]
 
 ## Promises: Agility owes USC
 - P-001 2026-08-03 Agility to USC: plan for assorted items, tomorrow (2026-08-04). Kaushal. OPEN [src: 2026-08-03-vendor-invoice-price-list-demo L167-169]
@@ -87,6 +89,11 @@
 - P-069 2026-09-24 Agility to USC: Kaushal Bakrania: Fix the quotation so master catalog prices that carry VAT come through correctly. OPEN [src: 2026-09-24-quotation-price-vat-bill-status L308]
 - P-070 2026-09-24 Agility to USC: Kaushal Bakrania: Add a highlighted row on the quote to show which supplier and pack is selected. OPEN [src: 2026-09-24-quotation-price-vat-bill-status L194]
 - P-071 2026-09-24 Agility to USC: Kaushal Bakrania: Make the packaging column bigger. OPEN [src: 2026-09-24-quotation-price-vat-bill-status L91]
+- P-075 2026-09-25 Agility to USC: Kaushal: Change the code so all Lawrence invoices are read correctly once USC sends the new Lawrence bill. OPEN [src: 2026-09-25-vendor-invoice-quotation-demo-review L366-367]
+- P-076 2026-09-25 Agility to USC: Kaushal: Look into why the Lawrence invoice total is flagged off. OPEN [src: 2026-09-25-vendor-invoice-quotation-demo-review L355]
+- P-077 2026-09-25 Agility to USC: Kaushal: Put the pack automatically into the client-visible remarks on quote lines. OPEN [src: 2026-09-25-vendor-invoice-quotation-demo-review L496-498]
+- P-078 2026-09-25 Agility to USC: Kaushal: Add a true profit line that excludes transport and keep the transport amount on the quote. OPEN [src: 2026-09-25-vendor-invoice-quotation-demo-review L655]
+- P-079 2026-09-25 Agility to USC: Kaushal: Label USD amounts on the quote as USD. OPEN [src: 2026-09-25-vendor-invoice-quotation-demo-review L565]
 
 ## Promises: USC owes Agility
 - P-008 2026-08-03 USC to Agility: Deborah to use the vendor invoice module for two or three days and send any additions. OPEN [src: 2026-08-03-vendor-invoice-price-list-demo L174-175]
@@ -109,3 +116,8 @@
 - P-072 2026-09-24 USC to Agility: JP: Send the quotation format (PDF and Excel) and logos for configuration. Deborah assigned this to JP. OPEN [src: 2026-09-24-quotation-price-vat-bill-status L550-551]
 - P-073 2026-09-24 USC to Agility: JP: Send the PriceSmart item list with codes once he has added the remaining items. OPEN [src: 2026-09-24-quotation-price-vat-bill-status L584-586]
 - P-074 2026-09-24 USC to Agility: JP: Send a copy of a PriceSmart bill (the long narrow one) so Agility can see its layout. OPEN [src: 2026-09-24-quotation-price-vat-bill-status L590-591]
+- P-080 2026-09-25 USC to Agility: matt: Upload new Lawrence invoices for testing. OPEN [src: 2026-09-25-vendor-invoice-quotation-demo-review L460-464]
+- P-081 2026-09-25 USC to Agility: matt: Go through the Lawrence bill later and look for why the total was flagged off. OPEN [src: 2026-09-25-vendor-invoice-quotation-demo-review L330]
+- P-082 2026-09-25 USC to Agility: Jp: Test the quotation generator. OPEN [src: 2026-09-25-vendor-invoice-quotation-demo-review L572-574]
+- P-083 2026-09-25 USC to Agility: Jp: Send the templates, and PriceSmart bills and codes, to the Agility team (recipient inferred). Jp keeps forgetting; matt said to try today (garbled). OPEN [src: 2026-09-25-vendor-invoice-quotation-demo-review L739-744]
+- P-084 2026-09-25 USC to Agility: matt: Go through all the changes shown in the demo. OPEN [src: 2026-09-25-vendor-invoice-quotation-demo-review L734]

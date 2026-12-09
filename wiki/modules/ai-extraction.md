@@ -18,6 +18,9 @@
 - The invoice number was extracted wrongly on one invoice and Deborah did not notice it. [src: 2026-09-14-price-rule-keywords-pack-unit-review L90]
 - Cursive handwriting on vendor bills is hard for the AI to read, so block letters are being tried. [src: 2026-09-24-quotation-price-vat-bill-status L46-48]
 - On the live test the AI read item codes, total units and unit size, and flagged a tax mismatch and a missing expiry date. [src: 2026-09-24-quotation-price-vat-bill-status L501-507]
+- Review refuses to confirm totals when it cannot read the bottom total figures to compare against. [src: 2026-09-25-vendor-invoice-quotation-demo-review L307]
+- Lawrence's invoice gives a line total (extension) but no unit price per pound or case. [src: 2026-09-25-vendor-invoice-quotation-demo-review L318]
+- A button per vendor lists all remembered items for that vendor. [src: 2026-09-25-vendor-invoice-quotation-demo-review L409]
 
 ## Requirements
 - None recorded yet.
@@ -29,6 +32,7 @@
 - Q-016 Where should the weight and the case count go on Lawrence's invoice (left column or other column)? Preet has no definite answer yet. (status in open.md)
 - P-033 Run tests to find the best invoice format for Lawrence, discuss with Kaushal, and come back with a solid answer. (status in open.md)
 - P-034 Talk to Lawrence about the invoice format (inferred from the combined label 'Deborah and Jp'). (status in open.md)
+- P-075 Change the code so all Lawrence invoices are read correctly once USC sends the new Lawrence bill. (status in open.md)
 
 ## History
 - 2026-09-14 R-051 raised: A vessel name must not become a bill line, and a wrong line must be deletable.

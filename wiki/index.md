@@ -1,12 +1,12 @@
-Next IDs: D-047 R-093 Q-031 P-075
+Next IDs: D-052 R-101 Q-033 P-085
 
 # Index
 
 ## Core pages
 - [overview.md](overview.md): current state of the project, one line per module and the top open issues.
 - [calendar.md](calendar.md): every meeting by month, newest first.
-- [decisions.md](decisions.md): every decision, grouped by module (D-001 to D-046).
-- [open.md](open.md): open questions and promises both ways (Q-001 to Q-030, P-001 to P-074).
+- [decisions.md](decisions.md): every decision, grouped by module (D-001 to D-051).
+- [open.md](open.md): open questions and promises both ways (Q-001 to Q-032, P-001 to P-084).
 - [people.md](people.md): everyone who speaks, side, role, speaker-label aliases.
 - [glossary.md](glossary.md): USC terms, product terms, supplier names.
 - [log.md](log.md): append-only list of operations.
@@ -24,6 +24,7 @@ Next IDs: D-047 R-093 Q-031 P-075
 - [meetings/2026-09-17-vendor-invoice-fixes-pricesmart-codes.md](meetings/2026-09-17-vendor-invoice-fixes-pricesmart-codes.md): Vendor invoice fixes, pack sizes and PriceSmart
 - [meetings/2026-09-22-quotation-picker-catalog-approval-returns.md](meetings/2026-09-22-quotation-picker-catalog-approval-returns.md): Quotation Item Picker, Catalog Approval and Returns
 - [meetings/2026-09-24-quotation-price-vat-bill-status.md](meetings/2026-09-24-quotation-price-vat-bill-status.md): Quotation price transfer and vendor bill review
+- [meetings/2026-09-25-vendor-invoice-quotation-demo-review.md](meetings/2026-09-25-vendor-invoice-quotation-demo-review.md): Vendor Invoice and Quotation Review With USC
 
 ## Modules
 - [modules/vendor-bill.md](modules/vendor-bill.md): vendor invoice upload, allocation to inventory or vessel, links to client invoices.

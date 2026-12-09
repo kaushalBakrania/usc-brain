@@ -23,6 +23,7 @@
 - P-055 Tell USC when the latest build is pushed so they can check over the weekend. (status in open.md)
 - P-058 Upload invoices on the new build and try it out. (status in open.md)
 - P-065 Give USC a demo and documents on using each module once the functions are done. (status in open.md)
+- P-083 Send the templates, and PriceSmart bills and codes, to the Agility team (recipient inferred). Jp keeps forgetting; matt said to try today (garbled). (status in open.md)
 
 ## History
 - 2026-08-20 R-019 raised: Deborah wants a status column on her Google Sheet showing which issues are completed.

@@ -11,6 +11,11 @@
 - D-041 2026-09-22 The number of price options stays next to the item so users can see how many options exist. [src: 2026-09-22-quotation-picker-catalog-approval-returns L282]
 - D-044 2026-09-24 The supplier dropdown on the quotation line is removed. The line shows only what was picked through the master catalog search. [src: 2026-09-24-quotation-price-vat-bill-status L321-323]
 - D-046 2026-09-24 Next priority: make the quotation fetch master catalog price, packaging and supplier correctly. [src: 2026-09-24-quotation-price-vat-bill-status L273-274]
+- D-047 2026-09-25 The pack (for example 25 by 1 kg) goes into the client-visible remarks automatically, only on quote lines priced by case, box or pack, not on lines priced per kg. Staff can delete it. [src: 2026-09-25-vendor-invoice-quotation-demo-review L496-498, L541-546]
+- D-048 2026-09-25 Quotes get an extra internal profit line that excludes the transport amount, so the real profit is visible. [src: 2026-09-25-vendor-invoice-quotation-demo-review L655-658, L679-683]
+- D-049 2026-09-25 The quote keeps the transport amount that was added (for example 100 USD) so it can be seen later. It showed as zero after reopening. [src: 2026-09-25-vendor-invoice-quotation-demo-review L665-669]
+- D-050 2026-09-25 The quote profit figure is labelled as profit against the cost price. The margin stays as the percent against the selling price. [src: 2026-09-25-vendor-invoice-quotation-demo-review L603-609]
+- D-051 2026-09-25 Amounts in USD on the quote are labelled USD so staff do not read them as TT amounts. [src: 2026-09-25-vendor-invoice-quotation-demo-review L561-566]
 
 ## vendor-bill
 - D-002 2026-08-03 Vendor invoice upload asks whether the goods go to inventory or to a vessel, and for a vessel whether one or several. Any quantity not assigned to a vessel goes to inventory. [src: 2026-08-03-vendor-invoice-price-list-demo L91-95, L102-103]

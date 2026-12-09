@@ -47,6 +47,8 @@
 - Search master catalog icon: barrel with a magnifying glass left of the item description; used to pick price, supplier and pack for a quote line. [src: 2026-09-24-quotation-price-vat-bill-status L260]
 - Review: planned page under the master catalog where non-admin changes wait for admin approval. [src: 2026-09-24-quotation-price-vat-bill-status L337, L375]
 - Cost price: the final VAT-inclusive price on the quote. [src: 2026-09-24-quotation-price-vat-bill-status L282]
+- Price from invoice: price source on a quote row showing which invoice the price came from. [src: 2026-09-25-vendor-invoice-quotation-demo-review L53, L174]
+- Reprice lines to cover charges: quote button that raises line selling prices to cover a transport amount (label garbled in transcript). [src: 2026-09-25-vendor-invoice-quotation-demo-review L626-628]
 
 ## USC terms
 - Assorted yoghurt, assorted cookies: items ordered without flavour; the supplier mixes flavours. [src: 2026-08-03-vendor-invoice-price-list-demo L151-153, L158, L164]
@@ -70,6 +72,11 @@
 - Hardware quotes: quotes with many items where the ship buys only a fraction. [src: 2026-09-22-quotation-picker-catalog-approval-returns L195]
 - Streaky bacon: example item used in the demo (the transcript also writes it as 'tricky bacon'). [src: 2026-09-22-quotation-picker-catalog-approval-returns L65]
 - Republic Day: Trinidad public holiday; Deborah says it is today (2026-09-24) and nobody is in the office. [src: 2026-09-24-quotation-price-vat-bill-status L440]
+- True profit: profit with the transport amount excluded. [src: 2026-09-25-vendor-invoice-quotation-demo-review L679]
+- Markup vs margin: markup is profit against cost, margin is profit against selling price. [src: 2026-09-25-vendor-invoice-quotation-demo-review L592-597]
+- TT: TT dollars. USD amounts show as plain dollars on the quote. [src: 2026-09-25-vendor-invoice-quotation-demo-review L560]
+- Chandlers: other ship suppliers that compete with USC on quotes. [src: 2026-09-25-vendor-invoice-quotation-demo-review L201-215]
+- Oceanic: a client (as transcribed) that asks USC to include transport in unit prices. [src: 2026-09-25-vendor-invoice-quotation-demo-review L509, L704]
 
 ## Suppliers
 - LJ Williams: supplies yoghurt (transcript also reads "LG" at L164). [src: 2026-08-03-vendor-invoice-price-list-demo L147, L153, L164]

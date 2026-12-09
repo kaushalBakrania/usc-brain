@@ -59,6 +59,10 @@
 - Payment status choices are not paid yet, paid in full and paid in part. [src: 2026-09-24-quotation-price-vat-bill-status L44]
 - Paid in full does not allow a future date today. [src: 2026-09-24-quotation-price-vat-bill-status L73]
 - The payment reference entered on a bill shows in accounts. [src: 2026-09-24-quotation-price-vat-bill-status L69]
+- The review page highlights per-kg and per-case prices so wrong unit prices are caught. [src: 2026-09-25-vendor-invoice-quotation-demo-review L45]
+- Update on a review row changes the master catalogue row. New item adds a new master catalogue row. [src: 2026-09-25-vendor-invoice-quotation-demo-review L55]
+- Review shows a credit terms mismatch when the invoice says zero days and the vendor file says 30. [src: 2026-09-25-vendor-invoice-quotation-demo-review L57]
+- The review has a view-only screen and an editable one. matt could not change fields until he left the view screen. [src: 2026-09-25-vendor-invoice-quotation-demo-review L90]
 
 ## Requirements
 - R-003 USC wants vendor invoices linked to client invoice numbers (U0001 and up), shown both ways, so it can see where a purchase went. (first raised 2026-08-03, last 2026-08-03, 1 meeting) [src: 2026-08-03-vendor-invoice-price-list-demo L65-70, L130-134]
@@ -75,6 +79,8 @@
 - R-063 Staff must be able to correct non-price details (name, invoice number, item description) from the invoice update screen, with the change showing in the master file, instead of going into the master file. (first raised 2026-09-17, last 2026-09-17, 1 meeting) [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L69-73]
 - R-089 Paid in full needs a future date because cheques are often collected about a week later when nobody is in to sign. (first raised 2026-09-24, last 2026-09-24, 1 meeting) [src: 2026-09-24-quotation-price-vat-bill-status L84]
 - R-090 Charge account vendors should be told apart from vendors paid when goods arrive. (first raised 2026-09-24, last 2026-09-24, 1 meeting) [src: 2026-09-24-quotation-price-vat-bill-status L54]
+- R-093 When the vendor file credit terms are correct (30 days) and the invoice shows none, the reviewer must be able to accept the vendor file value so the mismatch message does not keep returning. (first raised 2026-09-25, last 2026-09-25, 1 meeting) [src: 2026-09-25-vendor-invoice-quotation-demo-review L66-68]
+- R-094 The line total (extension) should recalculate automatically when the reviewer changes the unit price, to cut mistakes. (first raised 2026-09-25, last 2026-09-25, 1 meeting) [src: 2026-09-25-vendor-invoice-quotation-demo-review L360]
 
 ## Open
 - Q-001 OPEN Very long receipts. See [open.md](../open.md).
@@ -96,8 +102,13 @@
 - P-054 Push the latest build to production on Friday morning, with the fixes discussed. (status in open.md)
 - Q-029 Deborah raised a concern about long multi-page invoices (a store named 'Massey stores' in the transcript). The sentence is garbled and cut off by the goodbyes, and no answer was given. (status in open.md)
 - P-066 Send Agility sample Price Smart invoices and the quotes. (status in open.md)
+- Q-032 Why does review flag the grand total of one Lawrence invoice off by about 300 when the lines look right? Kaushal said the invoice predates the code change, so a re-test with a new invoice is pending. (status in open.md)
+- P-076 Look into why the Lawrence invoice total is flagged off. (status in open.md)
+- P-080 Upload new Lawrence invoices for testing. (status in open.md)
+- P-081 Go through the Lawrence bill later and look for why the total was flagged off. (status in open.md)
 
 ## History
+- 2026-09-25 R-093 raised: When the vendor file credit terms are correct (30 days) and the invoice shows none, the reviewer must be able... R-094 raised: The line total (extension) should recalculate automatically when the reviewer changes the unit price, to cut ... Q-032 opened: Why does review flag the grand total of one Lawrence invoice off by about 300 when the lines look right? Kaus...
 - 2026-09-24 D-042 agreed: Charge account purchases use Not paid yet with a date and a reference note. No separate charge account status is added. [src: 2026-09-24-quotation-price-vat-bill-status L65-70] D-043 agreed: Paid in full will accept a payment date up to one week in the future. [src: 2026-09-24-quotation-price-vat-bill-status L77-78] R-089 raised: Paid in full needs a future date because cheques are often collected about a week later when nobody is in to ... R-090 raised: Charge account vendors should be told apart from vendors paid when goods arrive.
 - 2026-09-22 Q-029 opened: Deborah raised a concern about long multi-page invoices (a store named 'Massey stores' in the transcript). Th...
 - 2026-09-17 D-031 agreed: After confirm and sync, staff can edit invoice fields that do not change prices (date, name, invoice number, email, add... [src: 2026-09-17-vendor-invoice-fixes-pricesmart-codes L76-79] R-063 raised: Staff must be able to correct non-price details (name, invoice number, item description) from the invoice upd...
